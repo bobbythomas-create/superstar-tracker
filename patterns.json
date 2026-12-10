@@ -39365,7 +39365,585 @@
       }
     ]
   },
-  "new_entrants": [],
+  "new_entrants": [
+    {
+      "ticker": "ESDS",
+      "stock": "ESDS Software Solution",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "ashish-kacholia",
+        "mukul-agrawal",
+        "suresh-kumar-agarwal",
+        "vanaja-sundar-iyer"
+      ],
+      "owner_count": 4
+    },
+    {
+      "ticker": "LCL",
+      "stock": "Lohia Corp",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "owner_count": 2
+    },
+    {
+      "ticker": "PRAVEG",
+      "stock": "Praveg",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "owner_count": 2
+    },
+    {
+      "ticker": "FROG",
+      "stock": "Frog Innovations",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "owner_count": 2
+    },
+    {
+      "ticker": "MHLXMIRU",
+      "stock": "Mahalaxmi Rubtech",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "owner_count": 2
+    },
+    {
+      "ticker": "HEROMOTORS",
+      "stock": "Hero Motors",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "amit-gupta"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "CREDENT",
+      "stock": "Credent Connect N Care",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "amit-gupta"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "AGL",
+      "stock": "Allcargo Global",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "ashish-dhawan"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "AEGEUS",
+      "stock": "Aegeus Technologies",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "atim-kabra"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "RAIN",
+      "stock": "Rain Industries",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "dolly-khanna"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "RPPL",
+      "stock": "Rajshree Polypack",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "dolly-khanna"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "WHEELS",
+      "stock": "Wheels India",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "hitesh-satishchandra-doshi"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "HUHTAMAKI",
+      "stock": "Huhtamaki India",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "hitesh-satishchandra-doshi"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "MPIMANIPAL",
+      "stock": "Manipal Payment and Identity",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "mukul-agrawal"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "TEGA",
+      "stock": "Tega Industries",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "mukul-agrawal"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "POOJAAPRECIS",
+      "stock": "Poojaa Precision Engg",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "mukul-agrawal"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "PERNIASPOP",
+      "stock": "Purple Style Labs",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "mukul-agrawal"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "ANAWIL",
+      "stock": "Anawil Wire Engineering",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "mukul-agrawal"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "RECODESTUDIO",
+      "stock": "Recode Studios",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "mukul-agrawal"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "INNOMET",
+      "stock": "Innomet Advanced Materials",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "mukul-agrawal"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "APSISAERO",
+      "stock": "Apsis Aerocom",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "mukul-agrawal"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "SAFETYCONTRO",
+      "stock": "Safety Controls Devices",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "mukul-agrawal"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "VEEGALAND",
+      "stock": "Veegaland Developers",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "porinju-v-veliyath"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "LATIMMETAL",
+      "stock": "La Tim Metal & Industries",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "sanjay-gupta"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "SUNFLAG",
+      "stock": "Sunflag Iron & Steel",
+      "sector": "Metals/Steel",
+      "quarter": "Sep 2026",
+      "investors": [
+        "vallabh-roopchand-bhanshali"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "AXISCADES",
+      "stock": "AXISCADES Tech",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "vanaja-sundar-iyer"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "TBZ",
+      "stock": "Tribhovandas Bhimji Zaveri",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "vanaja-sundar-iyer"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "IWARE",
+      "stock": "Iware Supplychain Services",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "vijay-kishanlal-kedia"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "ZAGGLE",
+      "stock": "Zaggle Prepaid Ocean",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "vijay-kishanlal-kedia"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "SATTRIX",
+      "stock": "Sattrix Information",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "vijay-kishanlal-kedia"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "ASHUTOSH",
+      "stock": "Ashutosh Fibre",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "vijay-kishanlal-kedia"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "NSEUNLISTED",
+      "stock": "National Stock Exchange",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "radhakishan-damani"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "HORIZONIND",
+      "stock": "Horizon Industrial Parks",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "radhakishan-damani"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "TIIL",
+      "stock": "Technocraft Industries",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "sunil-singhania"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "SEJALLTD",
+      "stock": "Sejal Glass",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "sunil-singhania"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "PARACABLES",
+      "stock": "Paramount Comm",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "sunil-singhania"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "DHABRIYA",
+      "stock": "Dhabriya Polywood",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "sunil-singhania"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "GUFICBIO",
+      "stock": "Gufic BioSciences",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "girish-gulati"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "MVELECTRO",
+      "stock": "MV Electrosystems",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "madhusudan-kela"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "FREDUN",
+      "stock": "Fredun Pharmaceuticals",
+      "sector": "Pharma",
+      "quarter": "Sep 2026",
+      "investors": [
+        "nikhil-vora"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "AVGLOG",
+      "stock": "AVG Logistics",
+      "sector": "Logistics",
+      "quarter": "Sep 2026",
+      "investors": [
+        "nikhil-vora"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "MARVELDEC",
+      "stock": "Marvel Decor",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "nikhil-vora"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "KALYANKJIL",
+      "stock": "Kalyan Jewellers",
+      "sector": "Retail",
+      "quarter": "Sep 2026",
+      "investors": [
+        "new-world-fund"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "HAVELLS",
+      "stock": "Havells India",
+      "sector": "Consumer Durables",
+      "quarter": "Sep 2026",
+      "investors": [
+        "nalanda-india-fund"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "MRF",
+      "stock": "MRF",
+      "sector": "Auto Components",
+      "quarter": "Sep 2026",
+      "investors": [
+        "nalanda-india-fund"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "PAGEIND",
+      "stock": "Page Industries",
+      "sector": "Apparel",
+      "quarter": "Sep 2026",
+      "investors": [
+        "nalanda-india-fund"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "THERMAX",
+      "stock": "Thermax",
+      "sector": "Capital Goods",
+      "quarter": "Sep 2026",
+      "investors": [
+        "nalanda-india-fund"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "VMART",
+      "stock": "V-Mart Retail",
+      "sector": "Retail",
+      "quarter": "Sep 2026",
+      "investors": [
+        "amansa-holdings"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "COHANCE",
+      "stock": "Cohance Lifesciences",
+      "sector": "Pharma",
+      "quarter": "Sep 2026",
+      "investors": [
+        "amansa-holdings"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "GMMPFAUDLR",
+      "stock": "GMM Pfaudler",
+      "sector": "Capital Goods",
+      "quarter": "Sep 2026",
+      "investors": [
+        "amansa-holdings"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "CHEMPLASTS",
+      "stock": "Chemplast Sanmar",
+      "sector": "Chemicals",
+      "quarter": "Sep 2026",
+      "investors": [
+        "amansa-holdings"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "SAMMAANCAP",
+      "stock": "Sammaan Capital",
+      "sector": "Financials",
+      "quarter": "Sep 2026",
+      "investors": [
+        "amansa-holdings"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "V2RETAIL",
+      "stock": "V2 Retail",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "malabar-investments"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "ABDL",
+      "stock": "Allied Blenders & Distillers",
+      "sector": "Beverages",
+      "quarter": "Sep 2026",
+      "investors": [
+        "abu-dhabi-investment-authority"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "SHRIPISTON",
+      "stock": "SPR Auto Technologies",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "investors": [
+        "abu-dhabi-investment-authority"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "JLHL",
+      "stock": "Jupiter Life Line",
+      "sector": "Healthcare",
+      "quarter": "Sep 2026",
+      "investors": [
+        "abu-dhabi-investment-authority"
+      ],
+      "owner_count": 1
+    },
+    {
+      "ticker": "EPL",
+      "stock": "EPL",
+      "sector": "Packaging",
+      "quarter": "Sep 2026",
+      "investors": [
+        "abu-dhabi-investment-authority"
+      ],
+      "owner_count": 1
+    }
+  ],
   "promoter_alignment": [],
   "mcap_lens": [
     {
