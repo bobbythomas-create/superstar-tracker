@@ -49,7 +49,119 @@
         "count": 2
       },
       {
-        "stock": "Lancor Holdings",
+        "stock": "Kerala Ayurveda",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Superhouse",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "delaPlex",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Prima Innovation",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Praveg",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Homesfy Realty",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Panchsheel Organics",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Milton Industries",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Lohia Corp",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Digikore Studios",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Shree Pacetronix",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Aditya Consumer Mktg",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Hanman Fit",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Cadsys",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Frog Innovations",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -73,22 +185,6 @@
         "count": 2
       },
       {
-        "stock": "Deep Polymers",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Prima Innovation",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
         "stock": "Mohini Health",
         "investors": [
           "dheeraj-kumar-lohia",
@@ -97,79 +193,7 @@
         "count": 2
       },
       {
-        "stock": "Panchsheel Organics",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "delaPlex",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Lohia Corp",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Superhouse",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Aditya Consumer Mktg",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Kerala Ayurveda",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Milton Industries",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Digikore Studios",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Praveg",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Shree Pacetronix",
+        "stock": "Lancor Holdings",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -185,31 +209,7 @@
         "count": 2
       },
       {
-        "stock": "Cadsys",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Homesfy Realty",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Hanman Fit",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Frog Innovations",
+        "stock": "Deep Polymers",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -284,14 +284,6 @@
         "count": 2
       },
       {
-        "stock": "Kwality Pharma",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
         "stock": "Modern Dairies",
         "investors": [
           "dheeraj-kumar-lohia",
@@ -300,7 +292,7 @@
         "count": 2
       },
       {
-        "stock": "TAAL Tech",
+        "stock": "Kwality Pharma",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -309,6 +301,14 @@
       },
       {
         "stock": "Jeevan Scientific",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "TAAL Tech",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
