@@ -1,7 +1,7 @@
 name: render-dashboard
 on:
   push:
-    paths: [ 'data/**', 'scripts/**' ]   # rebuild when Claude pushes a new snapshot
+    paths: [ 'data/**', 'scripts/**', 'snapshots/**' ]   # rebuild when Claude pushes a new snapshot
   workflow_dispatch: {}
 permissions:
   contents: write
