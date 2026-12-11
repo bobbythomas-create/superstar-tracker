@@ -11,11 +11,12 @@ SITE = os.path.join(ROOT, "site"); SNAP = os.path.join(DATA, "latest_snapshot.js
 def run(*c, **k): print("+"," ".join(c)); return subprocess.run(c, check=k.get("check",True), cwd=ROOT)
 os.makedirs(SITE, exist_ok=True)
 run(sys.executable, "-I", "scripts/patterns.py", "data/latest_snapshot.json", "-o", "patterns.json")
-# previous quarter = second-newest archived snapshot, for the change view
+# previous quarter = newest archived snapshot (the live latest is in data/, not snapshots/),
+# so the most recent archive is the prior quarter for a true QoQ change view.
 dated = sorted(glob.glob(os.path.join(SNAPDIR, "superstar_snapshot_*.json")))
 changes = []
-if len(dated) >= 2:
-    run(sys.executable, "-I", "scripts/diff_snapshots.py", dated[-2], SNAP, "-o", "changes.json", check=False)
+if len(dated) >= 1:
+    run(sys.executable, "-I", "scripts/diff_snapshots.py", dated[-1], SNAP, "-o", "changes.json", check=False)
     if os.path.exists(os.path.join(ROOT, "changes.json")): changes = ["-c", "changes.json"]
 run(sys.executable, "-I", "scripts/render_dashboard.py", "data/latest_snapshot.json",
     "-p", "patterns.json", *changes, "-o", "site/index.html")

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-11T07:55:12.718925+05:30",
+  "generated_at": "2026-12-11T18:52:41.264909+05:30",
   "quarter_label": "Q2 FY27 (Sep 2026 filings)",
   "filing_quarter": "Sep 2026",
   "quarters": [
@@ -116,6 +116,7 @@
    "AURUM",
    "AUTORIDERS",
    "AVADHSUGAR",
+   "AVALON",
    "AVANTEL",
    "AVG",
    "AVL",
@@ -208,6 +209,7 @@
    "DILIGENT",
    "DISHTV",
    "DITCO",
+   "DIVGIITTS",
    "DIVISLAB",
    "DLINK",
    "DMART",
@@ -230,15 +232,18 @@
    "EQUITASBNK",
    "ESCORTS",
    "ESSARSEC",
+   "ETHOSLTD",
    "EVERESTIND",
    "FAIRCHEMOR",
    "FAZE3Q",
    "FCL",
    "FEDERALBNK",
+   "FEDFINA",
    "FIBERWEB",
    "FINEORG",
    "FINPIPE",
    "FIRSTCRY",
+   "FIVESTAR",
    "FLUIDOM",
    "FLUOROCHEM",
    "FORTIS",
@@ -328,6 +333,7 @@
    "JIOFIN",
    "JKIL",
    "JKTYRE",
+   "JMFINANCIL",
    "JOCIL",
    "JOSTS",
    "JSFB",
@@ -338,6 +344,7 @@
    "JYOTHYLAB",
    "KALPACOMME",
    "KALYANICAST",
+   "KALYANKJIL",
    "KAMAHOLD",
    "KAMATHOTEL",
    "KAMDHENU",
@@ -355,8 +362,10 @@
    "KGDENIM",
    "KHADIM",
    "KILITCH",
+   "KIMS",
    "KINGFA",
    "KIRLFER",
+   "KIRLOSENG",
    "KMEW",
    "KOPRAN",
    "KOTAKBANK",
@@ -371,7 +380,9 @@
    "LALPATHLAB",
    "LANCORHOL",
    "LAURUSLABS",
+   "LAXMIDENTL",
    "LAXMIINDIA",
+   "LEMONTREE",
    "LENSKART",
    "LGBBROSLTD",
    "LIBERTSHOE",
@@ -405,6 +416,7 @@
    "MEIL",
    "METROBRAND",
    "MFSL",
+   "MGL",
    "MHRIL",
    "MINFY",
    "MITSU",
@@ -461,6 +473,7 @@
    "PGIL",
    "PHOENIXLTD",
    "PHOTOQUP",
+   "PINELABS",
    "PLAZACABLE",
    "PNBHOUSING",
    "POCL",
@@ -493,6 +506,7 @@
    "RAYMONDLSL",
    "RBLBANK",
    "REDINGTON",
+   "REDTAPE",
    "REGENCY",
    "RELIANCE",
    "RELIGARE",
@@ -543,6 +557,7 @@
    "SHRERAJSYN",
    "SHRIRAMFIN",
    "SICAL",
+   "SIGNATURE",
    "SIICL",
    "SILINV",
    "SIMPLEXINF",
@@ -665,8 +680,12 @@
    "ZODIACLOTH",
    "ZOTA"
   ],
-  "history_depth": "21 quarters (Sep 2021 - Sep 2026); Sep2024 & Sep2022 as-filed anchors, in-between reconstructed",
-  "new_entrant_basis": "Jun 2026 (prior quarter): radar flags stocks new to the superstar universe this quarter, since first-ever is ~0 across 21q history"
+  "classes": {
+   "active": 74,
+   "sovereign": 6,
+   "passive": 6,
+   "promoter": 2
+  }
  },
  "investors": [
   {
@@ -1207,7 +1226,8 @@
      "stock": "Kirloskar Electric",
      "change_pct": -0.2
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "akash-bhanshali",
@@ -1754,7 +1774,8 @@
      "stock": "Sudarshan Chemical",
      "change_pct": -0.1
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "amit-gupta",
@@ -2109,7 +2130,8 @@
      "change_pct": null
     }
    ],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "anil-kumar-goel",
@@ -3157,7 +3179,8 @@
      "stock": "Uttam Sugar Mills",
      "change_pct": -0.1
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "anuj-anantrai-sheth",
@@ -3347,7 +3370,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "ashish-dhawan",
@@ -3838,7 +3862,8 @@
      "change_pct": null
     }
    ],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "ashish-kacholia",
@@ -4838,7 +4863,8 @@
      "stock": "Yasho Industries",
      "change_pct": -0.6
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "ashok-kumar-jain",
@@ -5217,7 +5243,8 @@
      "change_pct": 0.2
     }
    ],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "atim-kabra",
@@ -5349,7 +5376,8 @@
      "stock": "Astra Microwave",
      "change_pct": -0.4
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "bharat-jayantilal-patel",
@@ -5667,7 +5695,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "dheeraj-kumar-lohia",
@@ -7879,7 +7908,8 @@
      "stock": "HCKK Ventures",
      "change_pct": -0.1
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "dilipkumar-lakhi",
@@ -8225,7 +8255,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "dipak-kanayalal-shah",
@@ -8588,7 +8619,8 @@
      "change_pct": 0.1
     }
    ],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "dolly-khanna",
@@ -8792,7 +8824,8 @@
      "stock": "Prakash Industries",
      "change_pct": -0.3
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "harsha-hitesh-javeri",
@@ -9070,7 +9103,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "hiten-anantrai-sheth",
@@ -9160,7 +9194,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "hitesh-ramji-javeri",
@@ -9543,7 +9578,8 @@
      "change_pct": 1.0
     }
    ],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "hitesh-satishchandra-doshi",
@@ -9979,7 +10015,8 @@
      "stock": "EID Parry India",
      "change_pct": -0.2
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "keswani-haresh",
@@ -10069,7 +10106,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "lata-bhanshali",
@@ -10168,7 +10206,8 @@
      "stock": "Sudarshan Chemical",
      "change_pct": -0.1
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "lincoln-p-coelho",
@@ -10350,7 +10389,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "madhukar-sheth",
@@ -10473,7 +10513,8 @@
      "change_pct": null
     }
    ],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "mahendra-girdharilal",
@@ -10852,7 +10893,8 @@
      "change_pct": null
     }
    ],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "minal-bharat-patel",
@@ -11184,7 +11226,8 @@
      "stock": "Centum Electronics",
      "change_pct": -0.2
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "mukul-agrawal",
@@ -13848,7 +13891,8 @@
      "stock": "Vasa Denticity",
      "change_pct": -0.1
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "nemish-s-shah",
@@ -14038,7 +14082,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "porinju-v-veliyath",
@@ -14414,7 +14459,8 @@
      "stock": "Kerala Ayurveda",
      "change_pct": -0.2
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "raj-kumar-lohia",
@@ -16626,7 +16672,8 @@
      "stock": "HCKK Ventures",
      "change_pct": -0.1
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "rakesh-jhunjhunwala",
@@ -17456,7 +17503,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "rekha-jhunjhunwala",
@@ -18318,7 +18366,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "ricky-ishwardas-kirpalani",
@@ -18444,7 +18493,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "sangeetha-s",
@@ -18855,7 +18905,8 @@
      "stock": "Remi Edelstahl Tubulars",
      "change_pct": -0.1
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "sanjay-gupta",
@@ -19310,7 +19361,8 @@
      "change_pct": null
     }
    ],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "sanjeev-vinodchandra-parekh",
@@ -19468,7 +19520,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "sanjiv-dhireshbhai-shah",
@@ -19832,7 +19885,8 @@
      "stock": "Datamatics Global",
      "change_pct": -0.3
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "satpal-khattar",
@@ -20018,7 +20072,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "sharad-kanayalal-shah",
@@ -20422,7 +20477,8 @@
      "stock": "Arrow Greentech",
      "change_pct": -0.2
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "shaunak-jagdish-shah",
@@ -20645,7 +20701,8 @@
      "change_pct": null
     }
    ],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "shivani-tejas-trivedi",
@@ -20981,7 +21038,8 @@
      "stock": "K G Denim",
      "change_pct": -0.5
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "sunil-kumar",
@@ -21112,7 +21170,8 @@
      "change_pct": null
     }
    ],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "suresh-kumar-agarwal",
@@ -21376,7 +21435,8 @@
      "stock": "Man Industries",
      "change_pct": -0.2
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "vallabh-roopchand-bhanshali",
@@ -21543,7 +21603,8 @@
      "change_pct": null
     }
    ],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "vanaja-sundar-iyer",
@@ -21942,7 +22003,8 @@
      "change_pct": 0.1
     }
    ],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "vijay-kishanlal-kedia",
@@ -22834,7 +22896,8 @@
      "stock": "Affordable Robotic",
      "change_pct": -0.4
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "vinodchandra-mansukhlal-parekh",
@@ -23120,7 +23183,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "ramesh-damani",
@@ -23270,7 +23334,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "mohnish-pabrai",
@@ -23282,7 +23347,8 @@
    "sources": [
     "trendlyne-index",
     "trendlyne-detail"
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "radhakishan-damani",
@@ -23773,7 +23839,8 @@
      "change_pct": null
     }
    ],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "sunil-singhania",
@@ -24665,7 +24732,8 @@
      "stock": "Indogulf Cropsciences",
      "change_pct": -0.5
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "girish-gulati",
@@ -25061,7 +25129,8 @@
      "stock": "Remi Edelstahl Tubulars",
      "change_pct": -0.2
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "madhusudan-kela",
@@ -25749,7 +25818,8 @@
      "stock": "Bombay Dyeing",
      "change_pct": -0.2
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "shankar-sharma",
@@ -25844,7 +25914,8 @@
      "stock": "Thomas Scott",
      "change_pct": -0.1
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "urjita-master",
@@ -25898,7 +25969,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "nikhil-vora",
@@ -26174,7 +26246,8 @@
      "stock": "Suditi Industries",
      "change_pct": -0.1
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "bhavook-tripathi",
@@ -26296,7 +26369,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "amal-parikh",
@@ -26454,7 +26528,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "jayesh-patel",
@@ -26466,7 +26541,8 @@
    "sources": [
     "trendlyne-index",
     "trendlyne-detail"
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "premji",
@@ -26520,7 +26596,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "promoter"
   },
   {
    "id": "mukesh-ambani",
@@ -26610,7 +26687,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "promoter"
   },
   {
    "id": "govindlal-m-parikh",
@@ -26937,7 +27015,8 @@
      "change_pct": 0.1
     }
    ],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "government-of-singapore",
@@ -26968,10 +27047,10 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      2.3,
+      2.3,
+      2.3,
+      2.1,
       2.4,
       2.6,
       2.7,
@@ -26992,18 +27071,18 @@
      "qoq_change_pct": -0.1,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.1,
+      3.1,
+      3.3,
+      3.6,
+      3.7,
+      3.7,
+      3.4,
+      3.4,
+      3.2,
+      3.2,
+      3.2,
+      2.9,
       2.5,
       2.5,
       2.3,
@@ -27024,18 +27103,18 @@
      "qoq_change_pct": -0.1,
      "signal": "trimmed",
      "history": [
+      1.4,
+      1.4,
+      1.5,
+      1.5,
+      1.2,
+      1.2,
+      1.0,
+      1.0,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.4,
+      1.3,
       1.3,
       1.2,
       1.3,
@@ -27088,18 +27167,18 @@
      "qoq_change_pct": -0.1,
      "signal": "trimmed",
      "history": [
+      2.5,
+      2.5,
+      2.5,
+      2.8,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.2,
+      3.4,
+      3.4,
+      3.3,
+      3.4,
+      2.9,
+      2.4,
       2.3,
       2.2,
       2.2,
@@ -27123,15 +27202,15 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.1,
+      1.5,
+      1.9,
+      1.8,
+      2.1,
+      2.2,
+      2.3,
+      2.1,
+      2.4,
       2.5,
       1.9,
       1.9,
@@ -27152,18 +27231,18 @@
      "qoq_change_pct": -0.3,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.2,
+      1.6,
+      1.9,
+      2.5,
+      2.3,
+      2.4,
+      2.2,
+      2.1,
+      2.2,
+      2.2,
+      2.2,
+      1.9,
       2.3,
       2.0,
       2.2,
@@ -27184,18 +27263,18 @@
      "qoq_change_pct": -0.1,
      "signal": "trimmed",
      "history": [
+      2.6,
+      2.6,
+      2.7,
+      2.8,
       null,
+      3.1,
+      3.3,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      4.0,
+      4.1,
+      3.2,
+      2.4,
       2.5,
       2.5,
       2.5,
@@ -27225,9 +27304,9 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
+      1.4,
+      1.7,
+      1.8,
       2.4,
       2.3,
       2.4,
@@ -27248,18 +27327,18 @@
      "qoq_change_pct": -0.3,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.0,
+      2.3,
+      2.4,
+      2.4,
+      2.4,
+      2.8,
+      2.5,
+      2.4,
+      2.4,
+      2.5,
+      2.8,
+      2.1,
       2.3,
       2.5,
       2.6,
@@ -27323,7 +27402,7 @@
       null,
       null,
       null,
-      null,
+      1.1,
       null,
       1.3,
       null,
@@ -27344,18 +27423,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
+      4.3,
+      4.3,
+      4.4,
+      4.3,
+      4.3,
+      4.3,
+      3.0,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.2,
+      2.8,
       2.9,
       3.0,
       3.0,
@@ -27408,18 +27487,18 @@
      "qoq_change_pct": -0.1,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.4,
+      2.5,
+      2.5,
+      2.5,
+      2.6,
+      2.6,
+      2.6,
+      2.6,
+      2.7,
+      2.6,
+      2.6,
+      2.6,
       2.8,
       3.1,
       3.0,
@@ -27441,17 +27520,17 @@
      "signal": "new",
      "history": [
       null,
+      1.5,
+      1.4,
+      1.3,
+      1.2,
+      1.3,
       null,
       null,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.2,
       2.1,
       2.1,
       2.0,
@@ -27472,18 +27551,18 @@
      "qoq_change_pct": -0.1,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.9,
+      2.3,
+      2.3,
+      2.3,
+      2.3,
+      2.3,
+      2.3,
+      2.3,
+      2.3,
+      2.3,
+      2.3,
+      2.3,
       2.3,
       1.9,
       1.8,
@@ -27541,7 +27620,8 @@
      "stock": "Larsen & Toubro",
      "change_pct": -0.1
     }
-   ]
+   ],
+   "invclass": "sovereign"
   },
   {
    "id": "government-pension-fund-global",
@@ -27573,9 +27653,9 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
+      1.3,
+      1.3,
+      1.5,
       1.6,
       1.7,
       1.9,
@@ -27606,8 +27686,8 @@
       null,
       null,
       null,
-      null,
-      null,
+      1.4,
+      1.6,
       1.5,
       1.5,
       1.4,
@@ -27628,18 +27708,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.4,
+      1.5,
+      1.7,
+      1.8,
+      1.8,
+      1.9,
+      1.8,
+      1.8,
+      1.9,
+      2.0,
+      1.7,
+      1.7,
       1.7,
       1.7,
       2.2,
@@ -27696,13 +27776,13 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.1,
+      1.1,
+      1.1,
+      1.2,
+      1.0,
+      1.1,
+      1.0,
       null,
       1.0,
       1.0,
@@ -27724,18 +27804,18 @@
      "qoq_change_pct": -0.1,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.3,
+      1.5,
+      1.6,
+      1.6,
+      1.6,
+      1.7,
+      1.6,
+      1.7,
+      1.5,
+      1.5,
+      1.4,
+      1.4,
       1.3,
       1.2,
       1.2,
@@ -27766,8 +27846,8 @@
       null,
       null,
       null,
-      null,
-      null,
+      1.1,
+      1.0,
       1.2,
       null,
       1.1,
@@ -27788,18 +27868,18 @@
      "qoq_change_pct": -0.1,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.3,
+      1.3,
+      1.3,
+      1.3,
+      1.2,
+      1.2,
+      1.2,
+      1.2,
+      1.2,
+      1.2,
+      1.2,
+      1.6,
       1.5,
       1.3,
       1.3,
@@ -27820,18 +27900,18 @@
      "qoq_change_pct": -0.1,
      "signal": "trimmed",
      "history": [
+      1.8,
+      2.0,
+      2.0,
+      2.0,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.3,
+      2.3,
+      2.3,
+      3.1,
+      3.3,
       3.3,
       3.3,
       3.3,
@@ -27857,13 +27937,13 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.8,
+      3.1,
+      3.3,
+      3.3,
+      3.4,
+      3.0,
+      3.0,
       3.0,
       3.0,
       3.0,
@@ -27916,18 +27996,18 @@
      "qoq_change_pct": 0.1,
      "signal": "added",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.3,
+      2.3,
+      2.3,
+      2.3,
+      2.4,
+      1.9,
+      2.1,
+      2.2,
+      2.4,
+      2.3,
+      1.7,
+      1.3,
       1.2,
       1.1,
       null,
@@ -27948,18 +28028,18 @@
      "qoq_change_pct": 0.1,
      "signal": "added",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.9,
+      2.9,
+      2.9,
+      2.9,
+      3.0,
+      3.1,
+      2.9,
+      2.6,
+      2.6,
+      2.5,
+      2.5,
+      2.4,
       2.0,
       2.1,
       2.2,
@@ -27980,18 +28060,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.4,
+      1.4,
+      1.9,
+      2.4,
+      2.5,
+      2.5,
+      2.5,
+      2.4,
+      2.5,
+      2.6,
+      2.3,
+      2.1,
       1.9,
       2.3,
       2.7,
@@ -28017,13 +28097,13 @@
       null,
       null,
       null,
+      1.3,
+      1.5,
+      1.4,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.2,
+      1.2,
+      1.2,
       1.1,
       1.6,
       1.4,
@@ -28054,8 +28134,8 @@
       null,
       null,
       null,
-      null,
-      null,
+      1.3,
+      1.3,
       1.3,
       1.1,
       1.1,
@@ -28086,8 +28166,8 @@
       null,
       null,
       null,
-      null,
-      null,
+      1.3,
+      1.3,
       1.3,
       1.3,
       null,
@@ -28117,9 +28197,9 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
+      1.4,
+      2.1,
+      2.3,
       2.3,
       3.0,
       3.2,
@@ -28140,18 +28220,18 @@
      "qoq_change_pct": -0.6,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.3,
+      1.6,
+      1.6,
+      1.6,
+      1.7,
+      2.2,
+      2.3,
+      2.2,
+      2.4,
+      2.8,
+      2.8,
+      2.8,
       2.8,
       2.8,
       2.6,
@@ -28172,18 +28252,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.2,
+      1.7,
+      1.7,
+      1.8,
+      2.0,
+      2.1,
+      2.0,
+      2.1,
+      2.1,
+      2.2,
+      2.0,
+      2.0,
       2.0,
       2.0,
       2.1,
@@ -28212,10 +28292,10 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      1.3,
+      1.4,
+      1.6,
+      1.8,
       1.9,
       2.1,
       2.2,
@@ -28236,18 +28316,18 @@
      "qoq_change_pct": -0.1,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.4,
+      2.3,
+      2.6,
+      2.5,
+      2.5,
+      2.3,
+      2.9,
+      3.0,
+      2.8,
+      2.9,
+      2.4,
+      2.1,
       2.1,
       2.7,
       2.5,
@@ -28276,10 +28356,10 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      1.1,
+      2.5,
+      2.7,
+      2.8,
       2.6,
       2.6,
       2.4,
@@ -28349,7 +28429,8 @@
      "stock": "Multi Commodity Exchange",
      "change_pct": -0.3
     }
-   ]
+   ],
+   "invclass": "sovereign"
   },
   {
    "id": "vanguard-fund",
@@ -28361,7 +28442,8 @@
    "sources": [
     "trendlyne-index",
     "trendlyne-detail"
-   ]
+   ],
+   "invclass": "passive"
   },
   {
    "id": "gqg-partners",
@@ -28390,12 +28472,12 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.8,
+      3.1,
+      3.5,
+      3.8,
+      4.1,
+      4.1,
       4.1,
       4.0,
       3.9,
@@ -28419,15 +28501,15 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.1,
+      1.2,
+      1.3,
+      1.4,
+      1.5,
+      1.6,
+      2.8,
+      2.8,
+      2.9,
       3.0,
       3.1,
       3.5,
@@ -28454,12 +28536,12 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.4,
+      3.5,
+      3.6,
+      3.7,
+      4.2,
+      4.2,
       4.2,
       4.2,
       4.5,
@@ -28486,12 +28568,12 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.4,
+      2.7,
+      2.7,
+      3.0,
+      3.4,
+      3.4,
       3.5,
       3.7,
       3.8,
@@ -28520,10 +28602,10 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      1.3,
+      1.3,
+      1.8,
+      1.7,
       1.8,
       1.8,
       1.8,
@@ -28552,10 +28634,10 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      2.5,
+      2.5,
+      4.5,
+      4.6,
       4.7,
       5.1,
       5.2,
@@ -28585,9 +28667,9 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
+      1.6,
+      1.8,
+      1.8,
       1.6,
       1.6,
       1.8,
@@ -28616,10 +28698,10 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      1.4,
+      1.4,
+      1.4,
+      1.3,
       1.3,
       1.2,
       1.8,
@@ -28648,10 +28730,10 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      3.3,
+      3.3,
+      3.2,
+      3.2,
       4.7,
       3.7,
       3.9,
@@ -28700,7 +28782,8 @@
      "stock": "Adani Power",
      "change_pct": -0.3
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "smallcap-world-fund",
@@ -28723,18 +28806,18 @@
      "qoq_change_pct": -0.5,
      "signal": "trimmed",
      "history": [
+      2.3,
+      3.1,
+      3.4,
+      3.4,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.5,
+      3.6,
+      4.1,
+      4.1,
+      4.1,
       4.1,
       4.3,
       4.3,
@@ -28755,18 +28838,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      5.8,
+      5.9,
+      6.1,
+      6.0,
+      6.2,
+      5.7,
+      5.7,
+      5.7,
+      6.2,
+      5.3,
+      5.4,
+      5.4,
       5.4,
       5.4,
       5.4,
@@ -28819,18 +28902,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      8.0,
+      8.0,
+      7.1,
+      6.8,
+      6.3,
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      5.5,
       5.4,
       5.4,
       null,
@@ -28851,18 +28934,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.8,
+      3.8,
+      4.1,
+      4.1,
+      4.6,
+      4.8,
+      4.8,
+      4.8,
+      4.8,
+      4.8,
+      4.4,
+      3.4,
       3.4,
       3.4,
       2.5,
@@ -28889,12 +28972,12 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.8,
+      1.8,
+      1.8,
+      2.0,
+      1.7,
+      1.7,
       1.7,
       1.9,
       1.6,
@@ -28958,7 +29041,7 @@
       null,
       null,
       null,
-      null,
+      2.1,
       3.5,
       3.0,
       6.1,
@@ -28979,18 +29062,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
+      1.5,
       null,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.6,
+      1.8,
+      1.8,
+      2.2,
+      1.4,
+      1.4,
+      1.2,
       1.2,
       1.1,
       1.1,
@@ -29140,17 +29223,17 @@
      "signal": "hold",
      "history": [
       null,
+      2.8,
+      5.0,
+      5.0,
+      5.0,
+      4.6,
       null,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.7,
+      3.1,
       2.6,
       2.2,
       2.1,
@@ -29181,8 +29264,8 @@
       null,
       null,
       null,
-      null,
-      null,
+      8.0,
+      8.0,
       8.0,
       8.0,
       7.8,
@@ -29244,9 +29327,9 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
+      2.3,
+      2.6,
+      3.7,
       3.9,
       3.9,
       5.2,
@@ -29276,9 +29359,9 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
+      2.8,
+      3.6,
+      4.0,
       6.7,
       6.7,
       7.8,
@@ -29340,7 +29423,8 @@
      "stock": "Ramkrishna Forgings",
      "change_pct": -4.8
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "pi-opportunities-fund-i",
@@ -29363,18 +29447,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.9,
+      3.9,
+      3.9,
+      3.9,
+      3.9,
+      3.9,
+      3.9,
+      3.6,
+      3.6,
+      3.6,
+      3.1,
+      3.1,
       3.1,
       3.0,
       3.0,
@@ -29459,18 +29543,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      4.4,
+      4.4,
+      4.4,
+      4.4,
+      4.4,
+      4.4,
+      4.4,
+      4.4,
+      4.4,
+      4.4,
+      4.4,
+      4.4,
       4.4,
       4.4,
       4.4,
@@ -29498,11 +29582,11 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.1,
+      4.1,
+      4.6,
+      4.9,
+      4.9,
       5.2,
       5.3,
       5.3,
@@ -29619,18 +29703,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.3,
+      3.3,
+      3.3,
+      3.2,
+      3.2,
+      3.2,
+      3.2,
+      3.2,
+      3.1,
+      3.1,
+      3.1,
+      3.1,
       2.9,
       2.8,
       2.9,
@@ -29686,15 +29770,15 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      10.1,
+      10.1,
+      10.1,
+      10.1,
+      10.1,
+      10.1,
+      10.1,
+      10.1,
+      10.1,
       10.1,
       10.1,
       10.1,
@@ -29796,7 +29880,8 @@
      "stock": "Usha Martin",
      "change_pct": -0.4
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "new-world-fund",
@@ -29851,18 +29936,18 @@
      "qoq_change_pct": -0.8,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      4.2,
+      4.8,
+      4.8,
+      4.8,
+      5.2,
+      5.3,
+      5.3,
+      5.4,
+      5.5,
+      6.5,
+      6.5,
+      6.5,
       6.5,
       6.5,
       6.5,
@@ -29884,17 +29969,17 @@
      "signal": "added",
      "history": [
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.2,
+      2.3,
+      2.5,
+      2.8,
+      4.0,
+      4.0,
+      4.0,
+      3.7,
+      3.6,
+      3.8,
+      3.6,
       3.6,
       3.7,
       4.6,
@@ -29919,14 +30004,14 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      6.9,
+      7.1,
+      7.3,
+      6.7,
+      6.6,
+      6.6,
+      5.5,
+      6.0,
       6.2,
       6.1,
       5.3,
@@ -29953,12 +30038,12 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.4,
+      2.0,
+      1.2,
+      1.2,
+      1.5,
+      1.5,
       1.8,
       1.5,
       1.6,
@@ -29989,8 +30074,8 @@
       null,
       null,
       null,
-      null,
-      null,
+      3.3,
+      3.7,
       3.8,
       3.8,
       3.8,
@@ -30020,9 +30105,9 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
+      1.4,
+      1.7,
+      1.9,
       1.9,
       2.0,
       1.9,
@@ -30075,18 +30160,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.7,
+      2.0,
+      2.0,
+      3.5,
+      3.8,
+      4.3,
+      4.3,
+      4.3,
+      4.3,
+      4.3,
+      4.3,
+      3.9,
       3.9,
       3.9,
       2.8,
@@ -30236,7 +30321,8 @@
      "stock": "Laurus Labs",
      "change_pct": -0.8
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "nalanda-india-fund",
@@ -30259,19 +30345,19 @@
      "qoq_change_pct": null,
      "signal": "new",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      5.3,
+      5.3,
+      5.3,
+      5.3,
+      5.3,
+      5.3,
+      5.3,
+      5.3,
+      5.3,
+      5.3,
+      5.3,
+      4.4,
+      4.1,
       null,
       null,
       null,
@@ -30291,19 +30377,19 @@
      "qoq_change_pct": -0.1,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      9.7,
+      9.7,
+      9.7,
+      9.7,
+      9.7,
+      9.7,
+      9.7,
+      9.7,
+      9.7,
+      9.7,
+      9.7,
+      9.2,
+      9.3,
       null,
       null,
       null,
@@ -30323,19 +30409,19 @@
      "qoq_change_pct": null,
      "signal": "new",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0,
+      2.8,
+      2.8,
       null,
       null,
       null,
@@ -30355,19 +30441,19 @@
      "qoq_change_pct": null,
      "signal": "new",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.0,
+      3.0,
+      4.3,
+      4.3,
+      4.3,
+      4.3,
+      4.3,
+      4.3,
+      4.3,
+      4.3,
+      4.3,
+      4.1,
+      4.1,
       null,
       null,
       null,
@@ -30387,19 +30473,19 @@
      "qoq_change_pct": null,
      "signal": "new",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      7.6,
+      7.6,
+      7.6,
+      7.6,
+      7.6,
+      7.6,
+      7.6,
+      7.6,
+      7.6,
+      6.9,
+      6.9,
+      6.9,
+      6.9,
       null,
       null,
       null,
@@ -30419,19 +30505,19 @@
      "qoq_change_pct": null,
      "signal": "new",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      6.9,
+      6.9,
+      6.9,
+      6.9,
+      6.9,
+      6.9,
+      6.9,
+      6.9,
+      6.9,
+      6.9,
+      6.9,
+      5.5,
+      5.1,
       null,
       null,
       null,
@@ -30451,19 +30537,19 @@
      "qoq_change_pct": null,
      "signal": "new",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.6,
+      3.6,
       null,
       null,
       null,
@@ -30517,17 +30603,17 @@
      "history": [
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.4,
+      5.2,
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      6.0,
+      5.7,
+      5.7,
       null,
       null,
       null,
@@ -30580,7 +30666,8 @@
      "stock": "AIA Engineering",
      "change_pct": -0.1
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "amansa-holdings",
@@ -30676,10 +30763,10 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
       null,
       null,
       null,
@@ -30699,19 +30786,19 @@
      "qoq_change_pct": null,
      "signal": "new",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      5.6,
+      6.0,
+      5.9,
+      6.0,
+      6.0,
+      5.8,
+      5.4,
+      5.4,
+      5.4,
+      5.3,
+      5.3,
+      5.2,
+      5.2,
       null,
       null,
       null,
@@ -30731,19 +30818,19 @@
      "qoq_change_pct": null,
      "signal": "new",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      5.0,
+      4.2,
+      3.8,
+      3.7,
+      3.7,
+      3.6,
+      3.6,
+      3.5,
+      3.4,
+      3.4,
+      3.3,
+      3.3,
+      3.3,
       null,
       null,
       null,
@@ -30799,15 +30886,15 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.0,
+      4.2,
+      6.8,
+      9.1,
+      9.1,
+      9.1,
+      9.1,
+      9.1,
+      9.1,
       null,
       null,
       null,
@@ -30833,10 +30920,10 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      2.6,
+      2.6,
+      2.4,
+      2.4,
       null,
       null,
       null,
@@ -30871,7 +30958,7 @@
       null,
       null,
       null,
-      null,
+      1.0,
       null,
       null,
       null,
@@ -30898,12 +30985,12 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      4.9,
+      5.1,
+      5.1,
+      5.1,
+      5.2,
+      7.0,
       null,
       null,
       null,
@@ -30955,19 +31042,19 @@
      "qoq_change_pct": -1.2,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      7.3,
+      7.3,
+      7.1,
+      7.1,
+      7.7,
+      9.0,
+      8.9,
+      8.9,
+      8.8,
+      8.8,
+      8.8,
+      8.4,
+      8.2,
       null,
       null,
       null,
@@ -31020,7 +31107,8 @@
      "stock": "Intellect Design Arena",
      "change_pct": -1.2
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "master-capital-services",
@@ -31032,7 +31120,8 @@
    "sources": [
     "trendlyne-index",
     "trendlyne-detail"
-   ]
+   ],
+   "invclass": "passive"
   },
   {
    "id": "oppenheimer-developing-markets",
@@ -31044,7 +31133,8 @@
    "sources": [
     "trendlyne-index",
     "trendlyne-detail"
-   ]
+   ],
+   "invclass": "passive"
   },
   {
    "id": "steadview-capital-mauritius",
@@ -31234,7 +31324,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "active"
   },
   {
    "id": "international-finance-corporation",
@@ -31257,18 +31348,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.4,
+      3.9,
+      3.9,
+      3.9,
       3.9,
       3.9,
       3.9,
@@ -31428,7 +31519,7 @@
       null,
       null,
       null,
-      null,
+      3.2,
       3.2,
       3.2,
       3.2,
@@ -31545,18 +31636,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      7.1,
+      7.1,
+      7.1,
+      7.1,
+      6.3,
+      5.8,
+      5.8,
+      5.8,
+      5.8,
+      5.8,
+      3.5,
+      1.2,
       null,
       null,
       null,
@@ -31583,12 +31674,12 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.0,
+      3.0,
+      3.0,
+      2.9,
+      2.9,
+      2.9,
       2.9,
       2.9,
       2.9,
@@ -31625,7 +31716,8 @@
      "stock": "Equitas Small Finance Bank",
      "change_pct": -0.1
     }
-   ]
+   ],
+   "invclass": "sovereign"
   },
   {
    "id": "goldman-sachs-india",
@@ -31656,10 +31748,10 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      1.7,
+      2.3,
+      2.7,
+      2.8,
       3.0,
       3.1,
       3.1,
@@ -31689,9 +31781,9 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
+      1.0,
+      1.5,
+      1.6,
       1.8,
       2.1,
       1.7,
@@ -31723,7 +31815,7 @@
       null,
       null,
       null,
-      null,
+      1.1,
       1.1,
       1.6,
       1.6,
@@ -31781,13 +31873,13 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.6,
+      1.6,
+      1.6,
+      1.7,
+      1.7,
+      2.0,
+      2.0,
       2.0,
       2.2,
       2.2,
@@ -31817,9 +31909,9 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
+      2.2,
+      3.7,
+      3.8,
       4.1,
       4.2,
       4.2,
@@ -31872,18 +31964,18 @@
      "qoq_change_pct": -0.2,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      4.8,
+      4.8,
+      4.8,
+      4.7,
+      4.7,
+      4.7,
+      4.7,
+      4.7,
+      5.0,
+      5.1,
+      5.2,
+      5.7,
       5.7,
       5.8,
       5.8,
@@ -31904,18 +31996,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.5,
+      3.2,
+      3.1,
+      3.3,
+      3.2,
       3.3,
       2.9,
       2.4,
@@ -31944,10 +32036,10 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      1.1,
+      1.5,
+      1.6,
+      2.0,
       2.1,
       2.2,
       2.2,
@@ -32011,7 +32103,7 @@
       null,
       null,
       null,
-      null,
+      2.0,
       2.1,
       2.2,
       2.2,
@@ -32074,8 +32166,8 @@
       null,
       null,
       null,
-      null,
-      null,
+      2.7,
+      2.8,
       2.9,
       3.0,
       3.0,
@@ -32096,18 +32188,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.2,
+      1.2,
+      1.9,
+      1.9,
+      1.9,
+      1.9,
+      1.9,
+      1.9,
+      2.5,
+      2.7,
+      2.0,
+      3.5,
       3.7,
       3.8,
       3.8,
@@ -32152,7 +32244,8 @@
      "stock": "Gokaldas Exports",
      "change_pct": -0.2
     }
-   ]
+   ],
+   "invclass": "passive"
   },
   {
    "id": "malabar-investments",
@@ -32175,18 +32268,18 @@
      "qoq_change_pct": -0.7,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      14.1,
+      14.1,
+      14.0,
+      13.9,
+      13.6,
+      13.6,
+      13.6,
+      12.9,
+      12.6,
+      11.6,
+      10.0,
+      8.9,
       6.1,
       5.8,
       5.8,
@@ -32207,18 +32300,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      4.5,
+      3.9,
+      3.6,
+      3.5,
+      3.1,
+      3.1,
+      3.1,
+      3.1,
+      2.9,
+      2.7,
+      2.7,
+      2.7,
       2.5,
       2.5,
       2.5,
@@ -32239,18 +32332,18 @@
      "qoq_change_pct": 0.1,
      "signal": "added",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.0,
+      1.9,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
       1.7,
       1.7,
       1.7,
@@ -32271,18 +32364,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      7.7,
+      7.7,
+      7.7,
+      7.7,
+      7.6,
+      7.6,
+      7.6,
+      7.6,
+      7.6,
+      6.6,
+      6.4,
+      6.4,
       3.9,
       3.9,
       4.2,
@@ -32303,18 +32396,18 @@
      "qoq_change_pct": 0.4,
      "signal": "added",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      11.0,
+      10.8,
+      9.7,
+      9.4,
+      8.6,
+      8.6,
+      8.5,
+      7.6,
+      7.4,
+      7.0,
+      6.8,
+      6.0,
       5.4,
       4.9,
       4.9,
@@ -32335,18 +32428,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      4.2,
+      3.7,
+      3.6,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.5,
+      3.4,
+      3.4,
+      3.4,
+      3.3,
       3.2,
       3.0,
       3.0,
@@ -32375,10 +32468,10 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      11.9,
+      11.9,
+      11.2,
+      11.2,
       11.2,
       11.1,
       11.0,
@@ -32410,7 +32503,7 @@
       null,
       null,
       null,
-      null,
+      5.6,
       5.6,
       5.5,
       5.5,
@@ -32527,18 +32620,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      5.6,
+      5.6,
+      5.4,
+      5.4,
+      5.4,
+      5.4,
+      5.4,
+      5.4,
+      5.4,
+      5.4,
+      5.5,
+      5.5,
       5.5,
       5.7,
       5.7,
@@ -32591,18 +32684,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      4.4,
+      4.2,
+      3.8,
+      3.7,
+      3.2,
+      3.0,
+      3.0,
+      2.8,
+      2.7,
+      2.5,
+      2.5,
+      2.5,
       1.9,
       1.9,
       1.8,
@@ -32631,10 +32724,10 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      3.3,
+      3.6,
+      3.3,
+      3.3,
       2.1,
       2.1,
       2.1,
@@ -32662,11 +32755,11 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.5,
+      1.5,
+      1.5,
+      5.6,
+      9.2,
       9.2,
       9.2,
       9.2,
@@ -32815,18 +32908,18 @@
      "qoq_change_pct": -0.6,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.1,
+      4.4,
+      4.4,
+      4.4,
+      4.1,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
+      4.0,
       3.9,
       3.9,
       3.9,
@@ -32896,7 +32989,8 @@
      "stock": "HLE Glascoat",
      "change_pct": -0.6
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "jwalamukhi-investment-holdings",
@@ -32908,7 +33002,8 @@
    "sources": [
     "trendlyne-index",
     "trendlyne-detail"
-   ]
+   ],
+   "invclass": "passive"
   },
   {
    "id": "monetary-authority-of-singapore",
@@ -32935,14 +33030,14 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.3,
+      1.3,
+      1.3,
+      1.3,
+      1.4,
+      1.4,
+      1.4,
+      1.5,
       1.4,
       1.4,
       1.4,
@@ -32973,9 +33068,9 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
+      1.0,
+      1.3,
+      1.3,
       null,
       1.0,
       1.3,
@@ -32995,18 +33090,18 @@
      "qoq_change_pct": 0.1,
      "signal": "added",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.9,
+      1.9,
+      1.9,
+      1.8,
+      1.7,
+      1.8,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
       1.5,
       1.5,
       1.5,
@@ -33065,12 +33160,12 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.3,
+      1.3,
+      1.4,
+      1.5,
+      1.5,
+      1.5,
       1.4,
       1.5,
       1.5,
@@ -33102,8 +33197,8 @@
       null,
       null,
       null,
-      null,
-      null,
+      1.2,
+      1.2,
       null,
       null,
       1.2,
@@ -33135,7 +33230,7 @@
       null,
       null,
       null,
-      null,
+      1.3,
       null,
       null,
       null,
@@ -33167,7 +33262,7 @@
       null,
       null,
       null,
-      null,
+      1.8,
       null,
       null,
       null,
@@ -33197,9 +33292,9 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
+      1.0,
+      1.1,
+      1.1,
       null,
       1.0,
       1.1,
@@ -33236,7 +33331,8 @@
      "stock": "Sona BLW Precision",
      "change_pct": -0.1
     }
-   ]
+   ],
+   "invclass": "sovereign"
   },
   {
    "id": "bank-muscat-india-fund",
@@ -33259,18 +33355,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.6,
+      1.6,
+      1.6,
+      1.6,
+      1.6,
+      1.6,
+      1.6,
+      1.6,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
       1.4,
       1.4,
       1.4,
@@ -33291,18 +33387,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
       3.3,
       3.3,
       3.3,
@@ -33323,18 +33419,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
       2.0,
       1.9,
       1.8,
@@ -33355,18 +33451,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.1,
+      2.1,
+      2.1,
+      2.1,
+      2.1,
+      2.1,
+      2.1,
+      2.1,
+      2.1,
+      2.1,
+      2.1,
+      2.1,
       2.1,
       2.1,
       2.1,
@@ -33387,18 +33483,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      4.2,
+      4.2,
+      4.2,
+      4.1,
+      4.1,
+      4.1,
+      4.1,
+      4.1,
+      4.1,
+      4.1,
+      4.1,
+      4.1,
       4.1,
       4.1,
       4.1,
@@ -33419,18 +33515,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.2,
+      1.2,
+      1.2,
+      1.2,
+      1.2,
+      1.2,
+      1.2,
+      1.2,
+      1.2,
+      1.2,
+      1.2,
+      1.2,
       1.2,
       1.2,
       1.2,
@@ -33451,18 +33547,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.4,
+      3.4,
+      3.4,
+      3.4,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
+      3.2,
+      3.2,
+      3.2,
       3.2,
       3.2,
       3.2,
@@ -33486,7 +33582,8 @@
     }
    ],
    "recent_buys": [],
-   "recent_sells": []
+   "recent_sells": [],
+   "invclass": "passive"
   },
   {
    "id": "mit",
@@ -33510,17 +33607,17 @@
      "signal": "hold",
      "history": [
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
       1.7,
       1.7,
       1.7,
@@ -33541,18 +33638,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.9,
+      1.9,
+      1.9,
+      1.9,
+      1.9,
+      1.9,
+      1.9,
+      1.9,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
       1.7,
       1.9,
       1.9,
@@ -33573,18 +33670,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.0,
+      2.0,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
+      3.3,
+      2.9,
+      2.7,
+      2.6,
+      2.6,
       2.5,
       2.3,
       2.3,
@@ -33605,18 +33702,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.6,
+      1.6,
+      1.6,
+      1.6,
+      4.2,
+      4.2,
+      4.2,
+      4.2,
+      4.2,
+      4.1,
+      4.1,
+      4.1,
       4.1,
       4.1,
       4.1,
@@ -33637,18 +33734,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
+      2.1,
+      1.4,
+      1.4,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.1,
+      1.2,
+      1.2,
+      1.2,
+      1.2,
+      1.4,
+      1.6,
       1.6,
       1.6,
       1.6,
@@ -33678,9 +33775,9 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
+      1.4,
+      1.4,
+      1.4,
       1.4,
       1.3,
       1.2,
@@ -33701,18 +33798,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.3,
+      3.9,
+      4.0,
+      4.0,
+      5.0,
+      5.5,
+      5.5,
+      5.5,
+      5.5,
+      5.3,
+      5.3,
+      5.3,
       5.3,
       5.3,
       5.3,
@@ -33733,18 +33830,18 @@
      "qoq_change_pct": -0.1,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      2.5,
+      1.8,
+      1.7,
+      1.7,
       1.3,
       1.3,
       1.3,
@@ -33767,16 +33864,16 @@
      "history": [
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      5.2,
+      5.6,
+      5.6,
+      5.6,
+      5.1,
+      5.1,
+      5.1,
+      5.1,
+      5.1,
+      5.1,
       5.1,
       5.1,
       5.1,
@@ -33798,17 +33895,17 @@
      "signal": "added",
      "history": [
       null,
+      3.9,
+      3.9,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
+      3.8,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.8,
+      3.8,
+      3.8,
       3.8,
       3.8,
       3.8,
@@ -33837,10 +33934,10 @@
       null,
       null,
       null,
+      5.8,
       null,
-      null,
-      null,
-      null,
+      5.7,
+      5.7,
       5.7,
       5.7,
       5.7,
@@ -33893,18 +33990,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      8.5,
+      8.5,
+      8.5,
+      8.5,
+      8.8,
+      8.8,
+      8.8,
+      8.8,
+      8.8,
+      8.8,
+      8.8,
+      8.8,
       8.8,
       7.8,
       7.8,
@@ -33925,18 +34022,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      7.0,
+      7.0,
+      7.0,
+      7.0,
+      7.0,
+      7.0,
+      7.0,
+      7.0,
+      7.0,
+      6.9,
+      6.9,
+      6.9,
       6.9,
       6.9,
       6.9,
@@ -33958,17 +34055,17 @@
      "signal": "hold",
      "history": [
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.7,
+      3.8,
+      5.0,
+      6.3,
+      9.4,
+      9.9,
+      9.9,
+      9.9,
+      9.9,
+      9.9,
+      9.9,
       9.9,
       9.9,
       9.9,
@@ -33989,18 +34086,18 @@
      "qoq_change_pct": -0.1,
      "signal": "trimmed",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      5.8,
+      5.8,
+      5.8,
+      5.8,
+      5.7,
+      5.7,
+      5.8,
+      5.8,
+      5.8,
+      5.7,
+      5.7,
+      5.7,
       5.7,
       5.7,
       5.7,
@@ -34026,13 +34123,13 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.0,
+      1.9,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
       2.0,
       2.0,
       2.3,
@@ -34064,7 +34161,7 @@
       null,
       null,
       null,
-      null,
+      1.1,
       2.2,
       2.8,
       3.0,
@@ -34086,17 +34183,17 @@
      "signal": "hold",
      "history": [
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      3.1,
+      3.2,
+      3.2,
+      3.2,
+      3.2,
+      3.2,
+      3.2,
+      3.2,
+      3.2,
+      3.2,
+      3.2,
       3.2,
       3.2,
       3.2,
@@ -34142,7 +34239,8 @@
      "stock": "NIIT",
      "change_pct": -0.1
     }
-   ]
+   ],
+   "invclass": "active"
   },
   {
    "id": "abu-dhabi-investment-authority",
@@ -34171,12 +34269,12 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.9,
+      1.9,
+      1.8,
+      1.8,
+      1.6,
+      1.8,
       1.5,
       1.5,
       1.5,
@@ -34202,13 +34300,13 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      2.1,
+      2.2,
+      2.2,
+      2.2,
+      2.2,
+      2.0,
+      2.0,
       1.9,
       1.9,
       2.1,
@@ -34230,6 +34328,7 @@
      "signal": "hold",
      "history": [
       null,
+      1.0,
       null,
       null,
       null,
@@ -34237,10 +34336,9 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
+      1.7,
+      1.6,
+      1.6,
       1.5,
       1.6,
       1.6,
@@ -34272,7 +34370,7 @@
       null,
       null,
       null,
-      null,
+      2.4,
       2.6,
       3.5,
       3.5,
@@ -34302,9 +34400,9 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
+      1.5,
+      2.2,
+      2.4,
       2.1,
       2.4,
       2.7,
@@ -34453,18 +34551,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
+      1.2,
+      1.2,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.0,
+      1.3,
+      2.0,
+      2.2,
+      2.5,
+      2.5,
+      2.5,
       2.1,
       2.1,
       1.4,
@@ -34581,6 +34679,8 @@
      "qoq_change_pct": -0.1,
      "signal": "trimmed",
      "history": [
+      1.5,
+      1.1,
       null,
       null,
       null,
@@ -34590,9 +34690,7 @@
       null,
       null,
       null,
-      null,
-      null,
-      null,
+      1.6,
       1.5,
       1.5,
       1.7,
@@ -34614,17 +34712,17 @@
      "signal": "hold",
      "history": [
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.8,
+      1.6,
+      1.2,
+      1.2,
+      1.2,
+      1.1,
+      1.1,
+      1.1,
+      1.1,
+      1.2,
+      1.6,
       1.6,
       1.6,
       1.6,
@@ -34677,19 +34775,19 @@
      "qoq_change_pct": -0.2,
      "signal": "trimmed",
      "history": [
+      1.1,
+      1.1,
+      1.1,
+      1.1,
       null,
       null,
       null,
       null,
       null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.3,
+      1.4,
+      1.3,
+      1.3,
       null,
       null,
       null,
@@ -34719,8 +34817,8 @@
       null,
       null,
       null,
-      null,
-      null,
+      2.8,
+      2.7,
       3.1,
       3.1,
       2.7,
@@ -34773,18 +34871,18 @@
      "qoq_change_pct": 0.0,
      "signal": "hold",
      "history": [
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
-      null,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
       1.3,
       1.4,
       1.4,
@@ -34854,7 +34952,995 @@
      "stock": "Crompton Greaves",
      "change_pct": -0.1
     }
-   ]
+   ],
+   "invclass": "sovereign"
+  },
+  {
+   "id": "nomura-india-investment-fund-mother-fund",
+   "name": "Nomura India Investment Fund Mother Fund",
+   "type": "fii",
+   "portfolio_value_cr": null,
+   "value_change_pct": null,
+   "num_stocks": 47,
+   "sources": [
+    "trendlyne-index",
+    "trendlyne-detail"
+   ],
+   "holdings": [
+    {
+     "stock": "Capri Global Capital",
+     "ticker": "CGCL",
+     "sector": "Unknown",
+     "value_cr": null,
+     "holding_pct": 1.5,
+     "qoq_change_pct": null,
+     "signal": "new",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1.5
+     ]
+    },
+    {
+     "stock": "Fedbank Financial",
+     "ticker": "FEDFINA",
+     "sector": "Unknown",
+     "value_cr": null,
+     "holding_pct": 6.9,
+     "qoq_change_pct": 3.0,
+     "signal": "added",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      3.9,
+      6.9
+     ]
+    },
+    {
+     "stock": "Five-Star Business Finance",
+     "ticker": "FIVESTAR",
+     "sector": "Unknown",
+     "value_cr": null,
+     "holding_pct": 1.2,
+     "qoq_change_pct": 0.1,
+     "signal": "added",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      2.5,
+      2.2,
+      2.1,
+      2.1,
+      2.1,
+      2.1,
+      1.1,
+      1.1,
+      1.2
+     ]
+    },
+    {
+     "stock": "Krishna Institute",
+     "ticker": "KIMS",
+     "sector": "Unknown",
+     "value_cr": null,
+     "holding_pct": 1.4,
+     "qoq_change_pct": -0.1,
+     "signal": "trimmed",
+     "history": [
+      1.6,
+      1.4,
+      1.3,
+      1.3,
+      1.2,
+      1.2,
+      1.7,
+      1.8,
+      1.7,
+      1.7,
+      1.8,
+      1.8,
+      1.8,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.7,
+      1.6,
+      1.5,
+      1.4
+     ]
+    },
+    {
+     "stock": "Signatureglobal",
+     "ticker": "SIGNATURE",
+     "sector": "Unknown",
+     "value_cr": null,
+     "holding_pct": 4.5,
+     "qoq_change_pct": -0.1,
+     "signal": "trimmed",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1.3,
+      1.3,
+      2.6,
+      3.7,
+      4.0,
+      4.6,
+      4.8,
+      4.8,
+      4.9,
+      4.8,
+      4.7,
+      4.6,
+      4.5
+     ]
+    },
+    {
+     "stock": "Lemon Tree Hotels",
+     "ticker": "LEMONTREE",
+     "sector": "Unknown",
+     "value_cr": null,
+     "holding_pct": 1.6,
+     "qoq_change_pct": -0.4,
+     "signal": "trimmed",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      1.8,
+      2.4,
+      2.4,
+      2.1,
+      2.1,
+      3.5,
+      3.8,
+      3.8,
+      2.4,
+      2.4,
+      2.4,
+      2.4,
+      3.8,
+      3.7,
+      2.0,
+      1.6
+     ]
+    },
+    {
+     "stock": "Kalyan Jewellers",
+     "ticker": "KALYANKJIL",
+     "sector": "Retail",
+     "value_cr": null,
+     "holding_pct": 1.3,
+     "qoq_change_pct": null,
+     "signal": "hold",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1.7,
+      1.4,
+      1.3,
+      1.2,
+      1.3,
+      1.3,
+      1.3,
+      1.3,
+      1.3,
+      1.3,
+      null
+     ]
+    },
+    {
+     "stock": "Avalon Technologies",
+     "ticker": "AVALON",
+     "sector": "Unknown",
+     "value_cr": null,
+     "holding_pct": 1.1,
+     "qoq_change_pct": null,
+     "signal": "hold",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1.7,
+      1.3,
+      null,
+      null,
+      null,
+      null,
+      1.1,
+      1.7,
+      1.7,
+      1.7,
+      1.6,
+      1.4,
+      1.1,
+      null
+     ]
+    },
+    {
+     "stock": "Azad Engineering",
+     "ticker": "AZAD",
+     "sector": "Defence",
+     "value_cr": null,
+     "holding_pct": 1.1,
+     "qoq_change_pct": null,
+     "signal": "hold",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1.5,
+      2.4,
+      2.3,
+      2.2,
+      2.2,
+      1.1,
+      null
+     ]
+    },
+    {
+     "stock": "Clean Max Enviro Energy",
+     "ticker": "CLEANMAX",
+     "sector": "Power",
+     "value_cr": null,
+     "holding_pct": 1.1,
+     "qoq_change_pct": null,
+     "signal": "hold",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1.2,
+      1.1,
+      null
+     ]
+    },
+    {
+     "stock": "AU SF Bank",
+     "ticker": "AUBANK",
+     "sector": "Banks",
+     "value_cr": null,
+     "holding_pct": 1.4,
+     "qoq_change_pct": -0.1,
+     "signal": "trimmed",
+     "history": [
+      2.7,
+      2.7,
+      2.7,
+      2.5,
+      2.4,
+      2.3,
+      2.3,
+      2.3,
+      2.3,
+      2.3,
+      2.2,
+      1.8,
+      1.7,
+      1.7,
+      1.7,
+      1.6,
+      1.6,
+      1.6,
+      1.6,
+      1.5,
+      1.4
+     ]
+    },
+    {
+     "stock": "BlackBuck",
+     "ticker": "BLACKBUCK",
+     "sector": "Logistics",
+     "value_cr": null,
+     "holding_pct": 2.2,
+     "qoq_change_pct": -0.1,
+     "signal": "trimmed",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      2.3,
+      2.3,
+      2.3,
+      2.3,
+      2.2
+     ]
+    }
+   ],
+   "top_sectors": [
+    {
+     "name": "Unknown",
+     "pct": 0.0
+    },
+    {
+     "name": "Retail",
+     "pct": 0.0
+    },
+    {
+     "name": "Defence",
+     "pct": 0.0
+    }
+   ],
+   "recent_buys": [
+    {
+     "stock": "Capri Global Capital",
+     "change_pct": null
+    },
+    {
+     "stock": "Fedbank Financial",
+     "change_pct": 3.0
+    },
+    {
+     "stock": "Five-Star Business Finance",
+     "change_pct": 0.1
+    }
+   ],
+   "recent_sells": [
+    {
+     "stock": "Krishna Institute",
+     "change_pct": -0.1
+    },
+    {
+     "stock": "Signatureglobal",
+     "change_pct": -0.1
+    },
+    {
+     "stock": "Lemon Tree Hotels",
+     "change_pct": -0.4
+    },
+    {
+     "stock": "AU SF Bank",
+     "change_pct": -0.1
+    },
+    {
+     "stock": "BlackBuck",
+     "change_pct": -0.1
+    }
+   ],
+   "invclass": "active"
+  },
+  {
+   "id": "europacific-growth-fund",
+   "name": "Europacific Growth Fund",
+   "type": "fii",
+   "portfolio_value_cr": null,
+   "value_change_pct": null,
+   "num_stocks": 13,
+   "sources": [
+    "trendlyne-index",
+    "trendlyne-detail"
+   ],
+   "invclass": "active"
+  },
+  {
+   "id": "baron-emerging-markets-fund",
+   "name": "Baron Emerging Markets Fund",
+   "type": "fii",
+   "portfolio_value_cr": null,
+   "value_change_pct": null,
+   "num_stocks": 17,
+   "sources": [
+    "trendlyne-index",
+    "trendlyne-detail"
+   ],
+   "holdings": [
+    {
+     "stock": "Astra Microwave",
+     "ticker": "ASTRAMICRO",
+     "sector": "Defence",
+     "value_cr": null,
+     "holding_pct": 1.2,
+     "qoq_change_pct": null,
+     "signal": "new",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1.2
+     ]
+    },
+    {
+     "stock": "JM Financial",
+     "ticker": "JMFINANCIL",
+     "sector": "Unknown",
+     "value_cr": null,
+     "holding_pct": 2.1,
+     "qoq_change_pct": -0.1,
+     "signal": "trimmed",
+     "history": [
+      4.8,
+      4.8,
+      4.8,
+      4.7,
+      4.7,
+      4.6,
+      4.6,
+      4.4,
+      4.4,
+      4.4,
+      4.0,
+      3.0,
+      3.0,
+      3.0,
+      2.9,
+      2.8,
+      2.3,
+      2.2,
+      2.2,
+      2.2,
+      2.1
+     ]
+    },
+    {
+     "stock": "Kirloskar Oil Engines",
+     "ticker": "KIRLOSENG",
+     "sector": "Unknown",
+     "value_cr": null,
+     "holding_pct": 1.0,
+     "qoq_change_pct": 0.0,
+     "signal": "hold",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1.0,
+      1.0
+     ]
+    },
+    {
+     "stock": "Pine Labs",
+     "ticker": "PINELABS",
+     "sector": "Unknown",
+     "value_cr": null,
+     "holding_pct": 1.2,
+     "qoq_change_pct": 0.0,
+     "signal": "hold",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1.2,
+      1.2,
+      1.2,
+      1.2
+     ]
+    }
+   ],
+   "top_sectors": [
+    {
+     "name": "Defence",
+     "pct": 0.0
+    },
+    {
+     "name": "Unknown",
+     "pct": 0.0
+    }
+   ],
+   "recent_buys": [
+    {
+     "stock": "Astra Microwave",
+     "change_pct": null
+    }
+   ],
+   "recent_sells": [
+    {
+     "stock": "JM Financial",
+     "change_pct": -0.1
+    }
+   ],
+   "invclass": "active"
+  },
+  {
+   "id": "fidelity-puritan-trust",
+   "name": "Fidelity Puritan Trust",
+   "type": "fii",
+   "portfolio_value_cr": null,
+   "value_change_pct": null,
+   "num_stocks": 8,
+   "sources": [
+    "trendlyne-index",
+    "trendlyne-detail"
+   ],
+   "holdings": [
+    {
+     "stock": "Redington",
+     "ticker": "REDINGTON",
+     "sector": "IT Distribution",
+     "value_cr": null,
+     "holding_pct": 2.7,
+     "qoq_change_pct": -0.1,
+     "signal": "trimmed",
+     "history": [
+      5.9,
+      5.9,
+      5.9,
+      5.9,
+      3.6,
+      3.6,
+      3.6,
+      3.7,
+      3.7,
+      3.7,
+      3.7,
+      3.7,
+      3.6,
+      3.4,
+      3.1,
+      2.8,
+      2.8,
+      2.8,
+      2.8,
+      2.8,
+      2.7
+     ]
+    }
+   ],
+   "top_sectors": [
+    {
+     "name": "IT Distribution",
+     "pct": 0.0
+    }
+   ],
+   "recent_buys": [],
+   "recent_sells": [
+    {
+     "stock": "Redington",
+     "change_pct": -0.1
+    }
+   ],
+   "invclass": "active"
+  },
+  {
+   "id": "matthews-pacific-tiger-fund",
+   "name": "Matthews Pacific Tiger Fund",
+   "type": "fii",
+   "portfolio_value_cr": null,
+   "value_change_pct": null,
+   "num_stocks": 3,
+   "sources": [
+    "trendlyne-index",
+    "trendlyne-detail"
+   ],
+   "invclass": "active"
+  },
+  {
+   "id": "eastspring-investments-india-infrastructure-equity-open-limi",
+   "name": "Eastspring Investments India Infrastructure Equity Open Limi",
+   "type": "fii",
+   "portfolio_value_cr": null,
+   "value_change_pct": null,
+   "num_stocks": 17,
+   "sources": [
+    "trendlyne-index",
+    "trendlyne-detail"
+   ],
+   "holdings": [
+    {
+     "stock": "Mahanagar Gas",
+     "ticker": "MGL",
+     "sector": "Unknown",
+     "value_cr": null,
+     "holding_pct": 1.1,
+     "qoq_change_pct": null,
+     "signal": "hold",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1.1,
+      1.3,
+      1.3,
+      1.1,
+      1.1,
+      null,
+      1.1,
+      null
+     ]
+    },
+    {
+     "stock": "Medi Assist Healthcare",
+     "ticker": "MEDIASSIST",
+     "sector": "Healthcare",
+     "value_cr": null,
+     "holding_pct": 1.9,
+     "qoq_change_pct": null,
+     "signal": "hold",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      2.4,
+      2.4,
+      2.0,
+      2.0,
+      1.9,
+      null
+     ]
+    },
+    {
+     "stock": "Laxmi Dental",
+     "ticker": "LAXMIDENTL",
+     "sector": "Unknown",
+     "value_cr": null,
+     "holding_pct": 1.2,
+     "qoq_change_pct": null,
+     "signal": "hold",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      2.1,
+      null,
+      2.1,
+      1.2,
+      null
+     ]
+    },
+    {
+     "stock": "Ethos",
+     "ticker": "ETHOSLTD",
+     "sector": "Unknown",
+     "value_cr": null,
+     "holding_pct": 3.3,
+     "qoq_change_pct": 0.0,
+     "signal": "hold",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      1.4,
+      1.6,
+      1.6,
+      1.6,
+      1.6,
+      3.4,
+      3.5,
+      3.5,
+      3.5,
+      3.3,
+      3.5,
+      3.6,
+      3.7,
+      3.7,
+      3.3,
+      3.3,
+      3.3
+     ]
+    },
+    {
+     "stock": "Divgi Torqtransfer",
+     "ticker": "DIVGIITTS",
+     "sector": "Unknown",
+     "value_cr": null,
+     "holding_pct": 1.4,
+     "qoq_change_pct": 0.0,
+     "signal": "hold",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      1.4
+     ]
+    },
+    {
+     "stock": "Redtape",
+     "ticker": "REDTAPE",
+     "sector": "Unknown",
+     "value_cr": null,
+     "holding_pct": 1.7,
+     "qoq_change_pct": 0.0,
+     "signal": "hold",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1.2,
+      1.3,
+      1.4,
+      1.6,
+      1.6,
+      1.7,
+      1.7,
+      1.7,
+      1.7
+     ]
+    }
+   ],
+   "top_sectors": [
+    {
+     "name": "Unknown",
+     "pct": 0.0
+    },
+    {
+     "name": "Healthcare",
+     "pct": 0.0
+    }
+   ],
+   "recent_buys": [],
+   "recent_sells": [],
+   "invclass": "active"
+  },
+  {
+   "id": "stichting-depositary-apg-emerging-markets-equity-pool",
+   "name": "Stichting Depositary Apg Emerging Markets Equity Pool",
+   "type": "fii",
+   "portfolio_value_cr": null,
+   "value_change_pct": null,
+   "num_stocks": 29,
+   "sources": [
+    "trendlyne-index",
+    "trendlyne-detail"
+   ],
+   "holdings": [
+    {
+     "stock": "PNB Housing Finance",
+     "ticker": "PNBHOUSING",
+     "sector": "Financials",
+     "value_cr": null,
+     "holding_pct": 1.0,
+     "qoq_change_pct": null,
+     "signal": "hold",
+     "history": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      1.5,
+      1.4,
+      1.3,
+      1.0,
+      null
+     ]
+    }
+   ],
+   "top_sectors": [
+    {
+     "name": "Financials",
+     "pct": 0.0
+    }
+   ],
+   "recent_buys": [],
+   "recent_sells": [],
+   "invclass": "sovereign"
+  },
+  {
+   "id": "jupiter-south-asia-investment-company-limited",
+   "name": "Jupiter South Asia Investment Company Limited",
+   "type": "fii",
+   "portfolio_value_cr": null,
+   "value_change_pct": null,
+   "num_stocks": 5,
+   "sources": [
+    "trendlyne-index",
+    "trendlyne-detail"
+   ],
+   "invclass": "active"
   }
  ],
  "stocks": {
@@ -34883,6 +35969,10 @@
     "Mar 2026": 6162.5,
     "Jun 2026": 7687.0,
     "Sep 2026": 8245.0
+   },
+   "liquidity": {
+    "adv_cr": 166.06,
+    "tier": "easy"
    }
   },
   "ELECON": {
@@ -34910,6 +36000,10 @@
     "Mar 2026": 354.75,
     "Jun 2026": 533.8,
     "Sep 2026": 461.8
+   },
+   "liquidity": {
+    "adv_cr": 75.36,
+    "tier": "easy"
    }
   },
   "GENUSPOWER": {
@@ -34937,6 +36031,10 @@
     "Mar 2026": 214.9,
     "Jun 2026": 299.4,
     "Sep 2026": 288.65
+   },
+   "liquidity": {
+    "adv_cr": 31.05,
+    "tier": "easy"
    }
   },
   "TIMETECHNO": {
@@ -34964,6 +36062,10 @@
     "Mar 2026": 158.42,
     "Jun 2026": 179.96,
     "Sep 2026": 182.36
+   },
+   "liquidity": {
+    "adv_cr": 53.79,
+    "tier": "easy"
    }
   },
   "SKIPPER": {
@@ -34991,6 +36093,10 @@
     "Mar 2026": 334.35,
     "Jun 2026": 532.65,
     "Sep 2026": 531.15
+   },
+   "liquidity": {
+    "adv_cr": 32.04,
+    "tier": "easy"
    }
   },
   "KECL": {
@@ -35018,6 +36124,10 @@
     "Mar 2026": 81.83,
     "Jun 2026": 136.93,
     "Sep 2026": 120.64
+   },
+   "liquidity": {
+    "adv_cr": 5.07,
+    "tier": "easy"
    }
   },
   "OMAXE": {
@@ -35045,6 +36155,10 @@
     "Mar 2026": 65.25,
     "Jun 2026": 80.85,
     "Sep 2026": 109.76
+   },
+   "liquidity": {
+    "adv_cr": 4.61,
+    "tier": "moderate"
    }
   },
   "ONMOBILE": {
@@ -35061,6 +36175,10 @@
     "Mar 2026": 40.53,
     "Jun 2026": 61.45,
     "Sep 2026": 75.58
+   },
+   "liquidity": {
+    "adv_cr": 3.48,
+    "tier": "moderate"
    }
   },
   "DCXINDIA": {
@@ -35083,6 +36201,10 @@
     "Mar 2026": 154.23,
     "Jun 2026": 198.72,
     "Sep 2026": 161.18
+   },
+   "liquidity": {
+    "adv_cr": 25.09,
+    "tier": "easy"
    }
   },
   "PRECAM": {
@@ -35110,6 +36232,10 @@
     "Mar 2026": 105.09,
     "Jun 2026": 149.03,
     "Sep 2026": 116.78
+   },
+   "liquidity": {
+    "adv_cr": 1.9,
+    "tier": "moderate"
    }
   },
   "VASCONEQ": {
@@ -35137,6 +36263,10 @@
     "Mar 2026": 27.06,
     "Jun 2026": 38.15,
     "Sep 2026": 33.67
+   },
+   "liquidity": {
+    "adv_cr": 9.16,
+    "tier": "easy"
    }
   },
   "CAMLINFINE": {
@@ -35164,6 +36294,10 @@
     "Mar 2026": 96.93,
     "Jun 2026": 133.38,
     "Sep 2026": 93.15
+   },
+   "liquidity": {
+    "adv_cr": 6.35,
+    "tier": "easy"
    }
   },
   "MAMATA": {
@@ -35178,6 +36312,10 @@
     "Mar 2026": 299.25,
     "Jun 2026": 415.3,
     "Sep 2026": 398.8
+   },
+   "liquidity": {
+    "adv_cr": 2.33,
+    "tier": "moderate"
    }
   },
   "DAMCAPITAL": {
@@ -35192,6 +36330,10 @@
     "Mar 2026": 123.26,
     "Jun 2026": 147.04,
     "Sep 2026": 151.08
+   },
+   "liquidity": {
+    "adv_cr": 10.35,
+    "tier": "easy"
    }
   },
   "SERVICE": {
@@ -35223,6 +36365,10 @@
     "Mar 2026": 3028.3,
     "Jun 2026": 3964.0,
     "Sep 2026": 4405.3
+   },
+   "liquidity": {
+    "adv_cr": 60.49,
+    "tier": "easy"
    }
   },
   "LAURUSLABS": {
@@ -35250,6 +36396,10 @@
     "Mar 2026": 992.7,
     "Jun 2026": 1517.4,
     "Sep 2026": 1980.0
+   },
+   "liquidity": {
+    "adv_cr": 510.13,
+    "tier": "easy"
    }
   },
   "PAYTM": {
@@ -35276,6 +36426,10 @@
     "Mar 2026": 959.0,
     "Jun 2026": 1141.5,
     "Sep 2026": 1678.0
+   },
+   "liquidity": {
+    "adv_cr": 746.09,
+    "tier": "easy"
    }
   },
   "SUDARSCHEM": {
@@ -35303,6 +36457,10 @@
     "Mar 2026": 747.6,
     "Jun 2026": 882.0,
     "Sep 2026": 1203.9
+   },
+   "liquidity": {
+    "adv_cr": 23.77,
+    "tier": "easy"
    }
   },
   "WELSPUNLIV": {
@@ -35330,6 +36488,10 @@
     "Mar 2026": 108.32,
     "Jun 2026": 158.84,
     "Sep 2026": 227.33
+   },
+   "liquidity": {
+    "adv_cr": 171.59,
+    "tier": "easy"
    }
   },
   "SCHNEIDER": {
@@ -35357,6 +36519,10 @@
     "Mar 2026": 914.45,
     "Jun 2026": 1360.2,
     "Sep 2026": 1203.4
+   },
+   "liquidity": {
+    "adv_cr": 25.93,
+    "tier": "easy"
    }
   },
   "RKFORGE": {
@@ -35384,6 +36550,10 @@
     "Mar 2026": 466.6,
     "Jun 2026": 564.9,
     "Sep 2026": 702.3
+   },
+   "liquidity": {
+    "adv_cr": 61.73,
+    "tier": "easy"
    }
   },
   "AMBER": {
@@ -35411,6 +36581,10 @@
     "Mar 2026": 6549.0,
     "Jun 2026": 7530.0,
     "Sep 2026": 6672.5
+   },
+   "liquidity": {
+    "adv_cr": 170.47,
+    "tier": "easy"
    }
   },
   "GREENLAM": {
@@ -35438,6 +36612,10 @@
     "Mar 2026": 204.26,
     "Jun 2026": 258.24,
     "Sep 2026": 212.85
+   },
+   "liquidity": {
+    "adv_cr": 3.73,
+    "tier": "moderate"
    }
   },
   "INOXWIND": {
@@ -35465,6 +36643,10 @@
     "Mar 2026": 75.49,
     "Jun 2026": 90.12,
     "Sep 2026": 69.51
+   },
+   "liquidity": {
+    "adv_cr": 82.01,
+    "tier": "easy"
    }
   },
   "NATCOPHARM": {
@@ -35492,6 +36674,10 @@
     "Mar 2026": 974.2,
     "Jun 2026": 931.3,
     "Sep 2026": 827.5
+   },
+   "liquidity": {
+    "adv_cr": 48.01,
+    "tier": "easy"
    }
   },
   "APTUS": {
@@ -35519,6 +36705,10 @@
     "Mar 2026": 194.57,
     "Jun 2026": 278.85,
     "Sep 2026": 232.53
+   },
+   "liquidity": {
+    "adv_cr": 67.13,
+    "tier": "easy"
    }
   },
   "DBL": {
@@ -35546,6 +36736,10 @@
     "Mar 2026": 387.2,
     "Jun 2026": 448.5,
     "Sep 2026": 406.2
+   },
+   "liquidity": {
+    "adv_cr": 14.89,
+    "tier": "easy"
    }
   },
   "GEECEE": {
@@ -35562,6 +36756,10 @@
     "Mar 2026": 221.25,
     "Jun 2026": 345.65,
     "Sep 2026": 344.65
+   },
+   "liquidity": {
+    "adv_cr": 0.15,
+    "tier": "thin"
    }
   },
   "PRAXIS": {
@@ -35589,6 +36787,10 @@
     "Mar 2026": 5.27,
     "Jun 2026": 7.91,
     "Sep 2026": 4.59
+   },
+   "liquidity": {
+    "adv_cr": 0.13,
+    "tier": "thin"
    }
   },
   "HEROMOTORS": {
@@ -35596,6 +36798,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 152.55
+   },
+   "liquidity": {
+    "adv_cr": 393.71,
+    "tier": "easy"
    }
   },
   "CREDENT": {
@@ -35628,6 +36834,10 @@
     "Mar 2026": 48.07,
     "Jun 2026": 72.11,
     "Sep 2026": 64.58
+   },
+   "liquidity": {
+    "adv_cr": 6.55,
+    "tier": "easy"
    }
   },
   "REGENCY": {
@@ -35679,6 +36889,10 @@
     "Mar 2026": 282.2,
     "Jun 2026": 375.25,
     "Sep 2026": 381.6
+   },
+   "liquidity": {
+    "adv_cr": 24.48,
+    "tier": "easy"
    }
   },
   "TCPLPACK": {
@@ -35706,6 +36920,10 @@
     "Mar 2026": 2279.2,
     "Jun 2026": 2966.6,
     "Sep 2026": 4102.6
+   },
+   "liquidity": {
+    "adv_cr": 5.26,
+    "tier": "easy"
    }
   },
   "DALMIASUG": {
@@ -35733,6 +36951,10 @@
     "Mar 2026": 394.35,
     "Jun 2026": 325.75,
     "Sep 2026": 408.8
+   },
+   "liquidity": {
+    "adv_cr": 21.12,
+    "tier": "easy"
    }
   },
   "TRIVENI": {
@@ -35760,6 +36982,10 @@
     "Mar 2026": 379.4,
     "Jun 2026": 422.55,
     "Sep 2026": 235.7
+   },
+   "liquidity": {
+    "adv_cr": 22.68,
+    "tier": "easy"
    }
   },
   "KTKBANK": {
@@ -35787,6 +37013,10 @@
     "Mar 2026": 222.96,
     "Jun 2026": 273.4,
     "Sep 2026": 329.0
+   },
+   "liquidity": {
+    "adv_cr": 65.99,
+    "tier": "easy"
    }
   },
   "SPORTKING": {
@@ -35810,6 +37040,10 @@
     "Mar 2026": 112.3,
     "Jun 2026": 174.26,
     "Sep 2026": 210.5
+   },
+   "liquidity": {
+    "adv_cr": 15.3,
+    "tier": "easy"
    }
   },
   "AVADHSUGAR": {
@@ -35837,6 +37071,10 @@
     "Mar 2026": 469.4,
     "Jun 2026": 478.55,
     "Sep 2026": 800.2
+   },
+   "liquidity": {
+    "adv_cr": 12.33,
+    "tier": "easy"
    }
   },
   "UTTAMSUGAR": {
@@ -35864,6 +37102,10 @@
     "Mar 2026": 249.86,
     "Jun 2026": 228.55,
     "Sep 2026": 288.4
+   },
+   "liquidity": {
+    "adv_cr": 20.75,
+    "tier": "easy"
    }
   },
   "VHL": {
@@ -35891,6 +37133,10 @@
     "Mar 2026": 2976.9,
     "Jun 2026": 3574.8,
     "Sep 2026": 3400.8
+   },
+   "liquidity": {
+    "adv_cr": 0.25,
+    "tier": "thin"
    }
   },
   "NAHARSPING": {
@@ -35918,6 +37164,10 @@
     "Mar 2026": 199.99,
     "Jun 2026": 238.15,
     "Sep 2026": 260.05
+   },
+   "liquidity": {
+    "adv_cr": 0.93,
+    "tier": "thin"
    }
   },
   "LGBBROSLTD": {
@@ -35945,6 +37195,10 @@
     "Mar 2026": 1639.6,
     "Jun 2026": 1595.8,
     "Sep 2026": 1730.1
+   },
+   "liquidity": {
+    "adv_cr": 3.66,
+    "tier": "moderate"
    }
   },
   "MAGADSUGAR": {
@@ -35972,6 +37226,10 @@
     "Mar 2026": 482.65,
     "Jun 2026": 461.65,
     "Sep 2026": 531.25
+   },
+   "liquidity": {
+    "adv_cr": 2.75,
+    "tier": "moderate"
    }
   },
   "GANESHBE": {
@@ -35988,6 +37246,10 @@
     "Mar 2026": 72.06,
     "Jun 2026": 103.25,
     "Sep 2026": 116.01
+   },
+   "liquidity": {
+    "adv_cr": 7.29,
+    "tier": "easy"
    }
   },
   "SANGHVIMOV": {
@@ -36015,6 +37277,10 @@
     "Mar 2026": 233.25,
     "Jun 2026": 438.4,
     "Sep 2026": 455.2
+   },
+   "liquidity": {
+    "adv_cr": 18.24,
+    "tier": "easy"
    }
   },
   "PRECOT": {
@@ -36042,6 +37308,10 @@
     "Mar 2026": 492.15,
     "Jun 2026": 745.8,
     "Sep 2026": 627.7
+   },
+   "liquidity": {
+    "adv_cr": 0.41,
+    "tier": "thin"
    }
   },
   "PANAMAPET": {
@@ -36069,6 +37339,10 @@
     "Mar 2026": 232.1,
     "Jun 2026": 420.55,
     "Sep 2026": 484.25
+   },
+   "liquidity": {
+    "adv_cr": 11.09,
+    "tier": "easy"
    }
   },
   "SARLAPOLY": {
@@ -36096,6 +37370,10 @@
     "Mar 2026": 69.68,
     "Jun 2026": 98.14,
     "Sep 2026": 93.96
+   },
+   "liquidity": {
+    "adv_cr": 0.45,
+    "tier": "thin"
    }
   },
   "KAMATHOTEL": {
@@ -36123,6 +37401,10 @@
     "Mar 2026": 143.06,
     "Jun 2026": 182.72,
     "Sep 2026": 237.2
+   },
+   "liquidity": {
+    "adv_cr": 1.19,
+    "tier": "moderate"
    }
   },
   "SIPAPER": {
@@ -36154,6 +37436,10 @@
     "Mar 2026": 194.77,
     "Jun 2026": 249.7,
     "Sep 2026": 244.9
+   },
+   "liquidity": {
+    "adv_cr": 0.07,
+    "tier": "thin"
    }
   },
   "AMARJOTHI": {
@@ -36161,6 +37447,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 149.0
+   },
+   "liquidity": {
+    "adv_cr": 0.04,
+    "tier": "thin"
    }
   },
   "DCMNVL": {
@@ -36188,6 +37478,10 @@
     "Mar 2026": 97.56,
     "Jun 2026": 148.19,
     "Sep 2026": 172.6
+   },
+   "liquidity": {
+    "adv_cr": 0.36,
+    "tier": "thin"
    }
   },
   "NAHARPOLY": {
@@ -36215,6 +37509,10 @@
     "Mar 2026": 203.33,
     "Jun 2026": 252.1,
     "Sep 2026": 225.27
+   },
+   "liquidity": {
+    "adv_cr": 0.12,
+    "tier": "thin"
    }
   },
   "DTIL": {
@@ -36231,6 +37529,10 @@
     "Mar 2026": 109.5,
     "Jun 2026": 138.39,
     "Sep 2026": 149.95
+   },
+   "liquidity": {
+    "adv_cr": 0.33,
+    "tier": "thin"
    }
   },
   "INDSILHYD": {
@@ -36251,6 +37553,10 @@
     "Mar 2026": 55.37,
     "Jun 2026": 92.89,
     "Sep 2026": 74.0
+   },
+   "liquidity": {
+    "adv_cr": 0.07,
+    "tier": "thin"
    }
   },
   "ECOPLAST": {
@@ -36282,6 +37588,10 @@
     "Mar 2026": 120.49,
     "Jun 2026": 137.83,
     "Sep 2026": 152.52
+   },
+   "liquidity": {
+    "adv_cr": 0.24,
+    "tier": "thin"
    }
   },
   "KGDENIM": {
@@ -36321,6 +37631,10 @@
     "Mar 2026": 784.4,
     "Jun 2026": 850.2,
     "Sep 2026": 958.85
+   },
+   "liquidity": {
+    "adv_cr": 16.93,
+    "tier": "easy"
    }
   },
   "FINPIPE": {
@@ -36348,6 +37662,10 @@
     "Mar 2026": 149.95,
     "Jun 2026": 174.87,
     "Sep 2026": 151.48
+   },
+   "liquidity": {
+    "adv_cr": 6.35,
+    "tier": "easy"
    }
   },
   "BANARISUG": {
@@ -36375,6 +37693,10 @@
     "Mar 2026": 3594.7,
     "Jun 2026": 3429.1,
     "Sep 2026": 3300.2
+   },
+   "liquidity": {
+    "adv_cr": 0.34,
+    "tier": "thin"
    }
   },
   "THEMISMED": {
@@ -36402,6 +37724,10 @@
     "Mar 2026": 66.07,
     "Jun 2026": 109.55,
     "Sep 2026": 116.46
+   },
+   "liquidity": {
+    "adv_cr": 0.66,
+    "tier": "thin"
    }
   },
   "ARIHANTCAP": {
@@ -36429,6 +37755,10 @@
     "Mar 2026": 58.19,
     "Jun 2026": 68.26,
     "Sep 2026": 89.74
+   },
+   "liquidity": {
+    "adv_cr": 6.88,
+    "tier": "easy"
    }
   },
   "RELIGARE": {
@@ -36456,6 +37786,10 @@
     "Mar 2026": 202.15,
     "Jun 2026": 270.26,
     "Sep 2026": 228.91
+   },
+   "liquidity": {
+    "adv_cr": 20.78,
+    "tier": "easy"
    }
   },
   "IIFL": {
@@ -36483,6 +37817,10 @@
     "Mar 2026": 430.45,
     "Jun 2026": 507.8,
     "Sep 2026": 600.75
+   },
+   "liquidity": {
+    "adv_cr": 247.51,
+    "tier": "easy"
    }
   },
   "QUESS": {
@@ -36510,6 +37848,10 @@
     "Mar 2026": 169.72,
     "Jun 2026": 267.61,
     "Sep 2026": 334.95
+   },
+   "liquidity": {
+    "adv_cr": 10.59,
+    "tier": "easy"
    }
   },
   "EQUITASBNK": {
@@ -36537,6 +37879,10 @@
     "Mar 2026": 51.73,
     "Jun 2026": 75.41,
     "Sep 2026": 68.93
+   },
+   "liquidity": {
+    "adv_cr": 59.86,
+    "tier": "easy"
    }
   },
   "AGI": {
@@ -36564,6 +37910,10 @@
     "Mar 2026": 468.55,
     "Jun 2026": 689.3,
     "Sep 2026": 804.4
+   },
+   "liquidity": {
+    "adv_cr": 8.44,
+    "tier": "easy"
    }
   },
   "BLUSPRING": {
@@ -36576,6 +37926,10 @@
     "Mar 2026": 50.93,
     "Jun 2026": 111.02,
     "Sep 2026": 141.74
+   },
+   "liquidity": {
+    "adv_cr": 8.64,
+    "tier": "easy"
    }
   },
   "RPSGVENT": {
@@ -36603,6 +37957,10 @@
     "Mar 2026": 800.2,
     "Jun 2026": 849.45,
     "Sep 2026": 850.5
+   },
+   "liquidity": {
+    "adv_cr": 6.71,
+    "tier": "easy"
    }
   },
   "NORTHARC": {
@@ -36618,6 +37976,10 @@
     "Mar 2026": 206.85,
     "Jun 2026": 298.1,
     "Sep 2026": 287.35
+   },
+   "liquidity": {
+    "adv_cr": 20.73,
+    "tier": "easy"
    }
   },
   "DIGITIDE": {
@@ -36630,6 +37992,10 @@
     "Mar 2026": 75.23,
     "Jun 2026": 84.89,
     "Sep 2026": 72.85
+   },
+   "liquidity": {
+    "adv_cr": 3.16,
+    "tier": "moderate"
    }
   },
   "AGL": {
@@ -36637,6 +38003,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 13.13
+   },
+   "liquidity": {
+    "adv_cr": 6.49,
+    "tier": "easy"
    }
   },
   "DISHTV": {
@@ -36664,6 +38034,10 @@
     "Mar 2026": 1.84,
     "Jun 2026": 3.69,
     "Sep 2026": 2.06
+   },
+   "liquidity": {
+    "adv_cr": 0.46,
+    "tier": "thin"
    }
   },
   "PALREDTEC": {
@@ -36691,6 +38065,10 @@
     "Mar 2026": 27.49,
     "Jun 2026": 39.23,
     "Sep 2026": 43.86
+   },
+   "liquidity": {
+    "adv_cr": 0.02,
+    "tier": "thin"
    }
   },
   "MMFIN": {
@@ -36719,6 +38097,10 @@
     "Mar 2026": 2084.4,
     "Jun 2026": 2895.5,
     "Sep 2026": 3063.0
+   },
+   "liquidity": {
+    "adv_cr": 52.18,
+    "tier": "easy"
    }
   },
   "ESDS": {
@@ -36726,6 +38108,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 1509.5
+   },
+   "liquidity": {
+    "adv_cr": 197.98,
+    "tier": "easy"
    }
   },
   "BETA": {
@@ -36753,6 +38139,10 @@
     "Mar 2026": 1189.3,
     "Jun 2026": 2184.7,
     "Sep 2026": 2053.0
+   },
+   "liquidity": {
+    "adv_cr": 8.34,
+    "tier": "easy"
    }
   },
   "MANINDS": {
@@ -36780,6 +38170,10 @@
     "Mar 2026": 318.35,
     "Jun 2026": 581.65,
     "Sep 2026": 907.35
+   },
+   "liquidity": {
+    "adv_cr": 90.89,
+    "tier": "easy"
    }
   },
   "TANFACIND": {
@@ -36811,6 +38205,10 @@
     "Mar 2026": 1431.0,
     "Jun 2026": 1594.0,
     "Sep 2026": 1429.6
+   },
+   "liquidity": {
+    "adv_cr": 10.57,
+    "tier": "easy"
    }
   },
   "BALUFORGE": {
@@ -36827,6 +38225,10 @@
     "Mar 2026": 386.2,
     "Jun 2026": 466.6,
     "Sep 2026": 496.35
+   },
+   "liquidity": {
+    "adv_cr": 35.05,
+    "tier": "easy"
    }
   },
   "SGFIN": {
@@ -36838,6 +38240,10 @@
     "Mar 2026": 414.7,
     "Jun 2026": 617.35,
     "Sep 2026": 604.35
+   },
+   "liquidity": {
+    "adv_cr": 55.11,
+    "tier": "easy"
    }
   },
   "VMARCIND": {
@@ -36864,6 +38270,10 @@
     "Mar 2026": 514.85,
     "Jun 2026": 598.95,
     "Sep 2026": 442.15
+   },
+   "liquidity": {
+    "adv_cr": 9.47,
+    "tier": "easy"
    }
   },
   "CARYSIL": {
@@ -36891,6 +38301,10 @@
     "Mar 2026": 753.4,
     "Jun 2026": 1198.2,
     "Sep 2026": 1036.1
+   },
+   "liquidity": {
+    "adv_cr": 8.33,
+    "tier": "easy"
    }
   },
   "YASHO": {
@@ -36910,6 +38324,10 @@
     "Mar 2026": 1259.4,
     "Jun 2026": 2923.9,
     "Sep 2026": 4005.4
+   },
+   "liquidity": {
+    "adv_cr": 14.89,
+    "tier": "easy"
    }
   },
   "XPROINDIA": {
@@ -36937,6 +38355,10 @@
     "Mar 2026": 1012.5,
     "Jun 2026": 1395.3,
     "Sep 2026": 1161.9
+   },
+   "liquidity": {
+    "adv_cr": 7.69,
+    "tier": "easy"
    }
   },
   "STOVEKRAFT": {
@@ -36964,6 +38386,10 @@
     "Mar 2026": 453.5,
     "Jun 2026": 775.5,
     "Sep 2026": 794.95
+   },
+   "liquidity": {
+    "adv_cr": 8.74,
+    "tier": "easy"
    }
   },
   "CONCORDCTRL": {
@@ -36982,6 +38408,10 @@
     "Mar 2026": 1466.2,
     "Jun 2026": 2291.9,
     "Sep 2026": 3041.5
+   },
+   "liquidity": {
+    "adv_cr": 43.7,
+    "tier": "easy"
    }
   },
   "BPLPHARMA": {
@@ -36989,6 +38419,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 1792.8
+   },
+   "liquidity": {
+    "adv_cr": 3.61,
+    "tier": "moderate"
    }
   },
   "AGARIND": {
@@ -37016,6 +38450,10 @@
     "Mar 2026": 362.6,
     "Jun 2026": 534.9,
     "Sep 2026": 391.95
+   },
+   "liquidity": {
+    "adv_cr": 1.35,
+    "tier": "moderate"
    }
   },
   "INFINIUM": {
@@ -37029,6 +38467,10 @@
     "Mar 2026": 1690.1,
     "Jun 2026": 2299.6,
     "Sep 2026": 1901.8
+   },
+   "liquidity": {
+    "adv_cr": 7.11,
+    "tier": "easy"
    }
   },
   "ASIANENE": {
@@ -37055,6 +38497,10 @@
     "Mar 2026": 238.85,
     "Jun 2026": 358.65,
     "Sep 2026": 471.85
+   },
+   "liquidity": {
+    "adv_cr": 10.53,
+    "tier": "easy"
    }
   },
   "DUGLOBAL": {
@@ -37086,6 +38532,10 @@
     "Mar 2026": 235.5,
     "Jun 2026": 333.55,
     "Sep 2026": 267.35
+   },
+   "liquidity": {
+    "adv_cr": 3.55,
+    "tier": "moderate"
    }
   },
   "GUJAPOLLO": {
@@ -37113,6 +38563,10 @@
     "Mar 2026": 396.15,
     "Jun 2026": 355.95,
     "Sep 2026": 330.0
+   },
+   "liquidity": {
+    "adv_cr": 0.42,
+    "tier": "thin"
    }
   },
   "SANJIVIN": {
@@ -37164,6 +38618,10 @@
     "Mar 2026": 992.0,
     "Jun 2026": 1666.2,
     "Sep 2026": 1529.8
+   },
+   "liquidity": {
+    "adv_cr": 8.15,
+    "tier": "easy"
    }
   },
   "JAYAGROGN": {
@@ -37191,6 +38649,10 @@
     "Mar 2026": 149.77,
     "Jun 2026": 203.95,
     "Sep 2026": 223.18
+   },
+   "liquidity": {
+    "adv_cr": 0.38,
+    "tier": "thin"
    }
   },
   "JOCIL": {
@@ -37218,6 +38680,10 @@
     "Mar 2026": 93.7,
     "Jun 2026": 148.83,
     "Sep 2026": 146.86
+   },
+   "liquidity": {
+    "adv_cr": 0.03,
+    "tier": "thin"
    }
   },
   "DARJEELING": {
@@ -37265,6 +38731,10 @@
     "Mar 2026": 855.7,
     "Jun 2026": 1761.6,
     "Sep 2026": 1636.7
+   },
+   "liquidity": {
+    "adv_cr": 57.55,
+    "tier": "easy"
    }
   },
   "AEGEUS": {
@@ -37288,6 +38758,10 @@
     "Mar 2026": 60.19,
     "Jun 2026": 72.44,
     "Sep 2026": 63.05
+   },
+   "liquidity": {
+    "adv_cr": 0.41,
+    "tier": "thin"
    }
   },
   "CENTUM": {
@@ -37315,6 +38789,10 @@
     "Mar 2026": 2764.2,
     "Jun 2026": 3784.0,
     "Sep 2026": 4797.9
+   },
+   "liquidity": {
+    "adv_cr": 50.49,
+    "tier": "easy"
    }
   },
   "BBL": {
@@ -37342,6 +38820,10 @@
     "Mar 2026": 2068.9,
     "Jun 2026": 2884.9,
     "Sep 2026": 2095.2
+   },
+   "liquidity": {
+    "adv_cr": 10.93,
+    "tier": "easy"
    }
   },
   "HIGHENE": {
@@ -37354,6 +38836,10 @@
    "prices": {
     "Jun 2026": 142.45,
     "Sep 2026": 117.54
+   },
+   "liquidity": {
+    "adv_cr": 0.59,
+    "tier": "thin"
    }
   },
   "RSWM": {
@@ -37370,6 +38856,10 @@
     "Mar 2026": 120.73,
     "Jun 2026": 193.12,
     "Sep 2026": 208.6
+   },
+   "liquidity": {
+    "adv_cr": 1.67,
+    "tier": "moderate"
    }
   },
   "NAGPI": {
@@ -37394,6 +38884,10 @@
     "Mar 2026": 9.76,
     "Jun 2026": 16.23,
     "Sep 2026": 19.82
+   },
+   "liquidity": {
+    "adv_cr": 0.18,
+    "tier": "thin"
    }
   },
   "LCL": {
@@ -37401,6 +38895,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 557.15
+   },
+   "liquidity": {
+    "adv_cr": 25.93,
+    "tier": "easy"
    }
   },
   "SBCL": {
@@ -37428,6 +38926,10 @@
     "Mar 2026": 387.85,
     "Jun 2026": 760.45,
     "Sep 2026": 1071.7
+   },
+   "liquidity": {
+    "adv_cr": 28.04,
+    "tier": "easy"
    }
   },
   "KPL": {
@@ -37436,6 +38938,10 @@
    "prices": {
     "Jun 2026": 2802.3,
     "Sep 2026": 3641.4
+   },
+   "liquidity": {
+    "adv_cr": 16.39,
+    "tier": "easy"
    }
   },
   "TAALTECH": {
@@ -37444,6 +38950,10 @@
    "prices": {
     "Jun 2026": 3086.0,
     "Sep 2026": 1001.0
+   },
+   "liquidity": {
+    "adv_cr": 5.86,
+    "tier": "easy"
    }
   },
   "LINC": {
@@ -37471,6 +38981,10 @@
     "Mar 2026": 86.57,
     "Jun 2026": 112.0,
     "Sep 2026": 88.63
+   },
+   "liquidity": {
+    "adv_cr": 0.3,
+    "tier": "thin"
    }
   },
   "LINCOLN": {
@@ -37498,6 +39012,10 @@
     "Mar 2026": 564.95,
     "Jun 2026": 623.5,
     "Sep 2026": 585.65
+   },
+   "liquidity": {
+    "adv_cr": 1.81,
+    "tier": "moderate"
    }
   },
   "IZMO": {
@@ -37525,6 +39043,10 @@
     "Mar 2026": 820.0,
     "Jun 2026": 1019.65,
     "Sep 2026": 874.8
+   },
+   "liquidity": {
+    "adv_cr": 14.84,
+    "tier": "easy"
    }
   },
   "OMINFRAL": {
@@ -37552,6 +39074,10 @@
     "Mar 2026": 80.54,
     "Jun 2026": 88.42,
     "Sep 2026": 77.11
+   },
+   "liquidity": {
+    "adv_cr": 0.64,
+    "tier": "thin"
    }
   },
   "JASCHIND": {
@@ -37564,6 +39090,10 @@
    "prices": {
     "Jun 2026": 37.49,
     "Sep 2026": 54.5
+   },
+   "liquidity": {
+    "adv_cr": 0.8,
+    "tier": "thin"
    }
   },
   "PRAVEG": {
@@ -37572,6 +39102,10 @@
    "prices": {
     "Jun 2026": 239.6,
     "Sep 2026": 241.8
+   },
+   "liquidity": {
+    "adv_cr": 0.81,
+    "tier": "thin"
    }
   },
   "LIBERTSHOE": {
@@ -37599,6 +39133,10 @@
     "Mar 2026": 213.11,
     "Jun 2026": 269.27,
     "Sep 2026": 221.01
+   },
+   "liquidity": {
+    "adv_cr": 1.12,
+    "tier": "moderate"
    }
   },
   "JSTL": {
@@ -37624,6 +39162,10 @@
     "Mar 2026": 30.0,
     "Jun 2026": 24.61,
     "Sep 2026": 38.02
+   },
+   "liquidity": {
+    "adv_cr": 0.81,
+    "tier": "thin"
    }
   },
   "RAMAVISION": {
@@ -37655,6 +39197,10 @@
     "Mar 2026": 131.04,
     "Jun 2026": 158.49,
     "Sep 2026": 160.05
+   },
+   "liquidity": {
+    "adv_cr": 0.08,
+    "tier": "thin"
    }
   },
   "ENIL": {
@@ -37682,6 +39228,10 @@
     "Mar 2026": 99.54,
     "Jun 2026": 105.15,
     "Sep 2026": 95.59
+   },
+   "liquidity": {
+    "adv_cr": 0.25,
+    "tier": "thin"
    }
   },
   "VETO": {
@@ -37698,6 +39248,10 @@
     "Mar 2026": 84.4,
     "Jun 2026": 138.67,
     "Sep 2026": 142.72
+   },
+   "liquidity": {
+    "adv_cr": 0.99,
+    "tier": "thin"
    }
   },
   "PANCHSHEEL": {
@@ -37706,7 +39260,11 @@
   },
   "MITSU": {
    "name": "Mitsu Chem Plast",
-   "sector": "Unknown"
+   "sector": "Unknown",
+   "liquidity": {
+    "adv_cr": 0.37,
+    "tier": "thin"
+   }
   },
   "KERALAYUR": {
    "name": "Kerala Ayurveda",
@@ -37738,6 +39296,10 @@
     "Mar 2026": 156.59,
     "Jun 2026": 121.13,
     "Sep 2026": 186.27
+   },
+   "liquidity": {
+    "adv_cr": 1.15,
+    "tier": "moderate"
    }
   },
   "FIBERWEB": {
@@ -37763,6 +39325,10 @@
     "Mar 2026": 43.55,
     "Jun 2026": 30.36,
     "Sep 2026": 27.41
+   },
+   "liquidity": {
+    "adv_cr": 0.07,
+    "tier": "thin"
    }
   },
   "RADIOCITY": {
@@ -37790,6 +39356,10 @@
     "Mar 2026": 4.66,
     "Jun 2026": 6.11,
     "Sep 2026": 5.99
+   },
+   "liquidity": {
+    "adv_cr": 0.04,
+    "tier": "thin"
    }
   },
   "EMMBI": {
@@ -37806,6 +39376,10 @@
     "Mar 2026": 60.59,
     "Jun 2026": 97.55,
     "Sep 2026": 94.58
+   },
+   "liquidity": {
+    "adv_cr": 0.23,
+    "tier": "thin"
    }
   },
   "MODAIRY": {
@@ -37829,6 +39403,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 46.72
+   },
+   "liquidity": {
+    "adv_cr": 0.2,
+    "tier": "thin"
    }
   },
   "RIBATEX": {
@@ -37860,6 +39438,10 @@
     "Mar 2026": 47.71,
     "Jun 2026": 50.11,
     "Sep 2026": 75.25
+   },
+   "liquidity": {
+    "adv_cr": 0.14,
+    "tier": "thin"
    }
   },
   "MEDICAPQ": {
@@ -37867,6 +39449,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 24.81
+   },
+   "liquidity": {
+    "adv_cr": 0.06,
+    "tier": "thin"
    }
   },
   "CONTPTR": {
@@ -37921,6 +39507,10 @@
     "Mar 2026": 27.38,
     "Jun 2026": 33.07,
     "Sep 2026": 20.08
+   },
+   "liquidity": {
+    "adv_cr": 0.02,
+    "tier": "thin"
    }
   },
   "PRIMAINNOVAT": {
@@ -37988,6 +39578,10 @@
     "Mar 2026": 11.08,
     "Jun 2026": 14.27,
     "Sep 2026": 12.39
+   },
+   "liquidity": {
+    "adv_cr": 0.03,
+    "tier": "thin"
    }
   },
   "STRGRENWO": {
@@ -38031,6 +39625,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 1057.1
+   },
+   "liquidity": {
+    "adv_cr": 0.33,
+    "tier": "thin"
    }
   },
   "WELENT": {
@@ -38058,6 +39656,10 @@
     "Mar 2026": 415.75,
     "Jun 2026": 601.45,
     "Sep 2026": 742.7
+   },
+   "liquidity": {
+    "adv_cr": 29.7,
+    "tier": "easy"
    }
   },
   "WELSPLSOL": {
@@ -38066,6 +39668,10 @@
    "prices": {
     "Jun 2026": 55.72,
     "Sep 2026": 53.98
+   },
+   "liquidity": {
+    "adv_cr": 4.42,
+    "tier": "moderate"
    }
   },
   "UNITECH": {
@@ -38093,6 +39699,10 @@
     "Mar 2026": 3.16,
     "Jun 2026": 4.72,
     "Sep 2026": 3.96
+   },
+   "liquidity": {
+    "adv_cr": 2.93,
+    "tier": "moderate"
    }
   },
   "GOCLCORP": {
@@ -38120,6 +39730,10 @@
     "Mar 2026": 252.9,
     "Jun 2026": 408.45,
     "Sep 2026": 362.45
+   },
+   "liquidity": {
+    "adv_cr": 4.37,
+    "tier": "moderate"
    }
   },
   "ALMONDZ": {
@@ -38147,6 +39761,10 @@
     "Mar 2026": 11.33,
     "Jun 2026": 12.9,
     "Sep 2026": 21.38
+   },
+   "liquidity": {
+    "adv_cr": 0.47,
+    "tier": "thin"
    }
   },
   "AVONMORE": {
@@ -38168,6 +39786,10 @@
     "Mar 2026": 10.14,
     "Jun 2026": 10.25,
     "Sep 2026": 12.94
+   },
+   "liquidity": {
+    "adv_cr": 0.26,
+    "tier": "thin"
    }
   },
   "NDLVENTURE": {
@@ -38195,6 +39817,10 @@
     "Mar 2026": 117.0,
     "Jun 2026": 131.59,
     "Sep 2026": 123.95
+   },
+   "liquidity": {
+    "adv_cr": 0.47,
+    "tier": "thin"
    }
   },
   "AROGRANITE": {
@@ -38222,6 +39848,10 @@
     "Mar 2026": 19.04,
     "Jun 2026": 25.75,
     "Sep 2026": 23.28
+   },
+   "liquidity": {
+    "adv_cr": 0.03,
+    "tier": "thin"
    }
   },
   "DILIGENT": {
@@ -38246,6 +39876,10 @@
     "Mar 2026": 124.45,
     "Jun 2026": 194.73,
     "Sep 2026": 196.99
+   },
+   "liquidity": {
+    "adv_cr": 2.09,
+    "tier": "moderate"
    }
   },
   "AMRUTANJAN": {
@@ -38273,6 +39907,10 @@
     "Mar 2026": 493.65,
     "Jun 2026": 547.95,
     "Sep 2026": 514.75
+   },
+   "liquidity": {
+    "adv_cr": 2.26,
+    "tier": "moderate"
    }
   },
   "BOROSCI": {
@@ -38289,6 +39927,10 @@
     "Mar 2026": 103.14,
     "Jun 2026": 173.52,
     "Sep 2026": 113.91
+   },
+   "liquidity": {
+    "adv_cr": 0.79,
+    "tier": "thin"
    }
   },
   "INDOBORAX": {
@@ -38314,6 +39956,10 @@
     "Mar 2026": 243.11,
     "Jun 2026": 378.9,
     "Sep 2026": 481.45
+   },
+   "liquidity": {
+    "adv_cr": 17.72,
+    "tier": "easy"
    }
   },
   "MAJESAUT": {
@@ -38322,6 +39968,10 @@
    "prices": {
     "Jun 2026": 337.4,
     "Sep 2026": 495.45
+   },
+   "liquidity": {
+    "adv_cr": 0.44,
+    "tier": "thin"
    }
   },
   "SUNSHIELD": {
@@ -38342,6 +39992,10 @@
     "Mar 2026": 459.0,
     "Jun 2026": 573.05,
     "Sep 2026": 856.05
+   },
+   "liquidity": {
+    "adv_cr": 3.71,
+    "tier": "moderate"
    }
   },
   "OMAXAUTO": {
@@ -38369,6 +40023,10 @@
     "Mar 2026": 92.03,
     "Jun 2026": 226.65,
     "Sep 2026": 200.32
+   },
+   "liquidity": {
+    "adv_cr": 2.79,
+    "tier": "moderate"
    }
   },
   "CHENNPETRO": {
@@ -38396,6 +40054,10 @@
     "Mar 2026": 967.35,
     "Jun 2026": 1156.3,
     "Sep 2026": 1436.3
+   },
+   "liquidity": {
+    "adv_cr": 302.7,
+    "tier": "easy"
    }
   },
   "RAIN": {
@@ -38423,6 +40085,10 @@
     "Mar 2026": 106.49,
     "Jun 2026": 181.82,
     "Sep 2026": 213.94
+   },
+   "liquidity": {
+    "adv_cr": 73.14,
+    "tier": "easy"
    }
   },
   "PRAKASH": {
@@ -38450,6 +40116,10 @@
     "Mar 2026": 111.18,
     "Jun 2026": 139.27,
     "Sep 2026": 123.72
+   },
+   "liquidity": {
+    "adv_cr": 6.17,
+    "tier": "easy"
    }
   },
   "SAVERA": {
@@ -38470,6 +40140,10 @@
     "Mar 2026": 15.58,
     "Jun 2026": 21.63,
     "Sep 2026": 26.11
+   },
+   "liquidity": {
+    "adv_cr": 0.37,
+    "tier": "thin"
    }
   },
   "CENTENKA": {
@@ -38497,6 +40171,10 @@
     "Mar 2026": 372.55,
     "Jun 2026": 520.05,
     "Sep 2026": 554.6
+   },
+   "liquidity": {
+    "adv_cr": 5.18,
+    "tier": "easy"
    }
   },
   "TNPETRO": {
@@ -38524,6 +40202,10 @@
     "Mar 2026": 79.98,
     "Jun 2026": 95.53,
     "Sep 2026": 124.08
+   },
+   "liquidity": {
+    "adv_cr": 10.77,
+    "tier": "easy"
    }
   },
   "DICIND": {
@@ -38551,6 +40233,10 @@
     "Mar 2026": 467.25,
     "Jun 2026": 513.8,
     "Sep 2026": 635.3
+   },
+   "liquidity": {
+    "adv_cr": 0.19,
+    "tier": "thin"
    }
   },
   "BEMHY": {
@@ -38582,6 +40268,10 @@
     "Mar 2026": 172.29,
     "Jun 2026": 199.79,
     "Sep 2026": 179.13
+   },
+   "liquidity": {
+    "adv_cr": 0.15,
+    "tier": "thin"
    }
   },
   "SHETRON": {
@@ -38621,6 +40311,10 @@
     "Mar 2026": 510.95,
     "Jun 2026": 1298.7,
     "Sep 2026": 1192.2
+   },
+   "liquidity": {
+    "adv_cr": 46.96,
+    "tier": "easy"
    }
   },
   "STEL": {
@@ -38648,6 +40342,10 @@
     "Mar 2026": 422.4,
     "Jun 2026": 572.1,
     "Sep 2026": 570.1
+   },
+   "liquidity": {
+    "adv_cr": 0.4,
+    "tier": "thin"
    }
   },
   "DHUNINV": {
@@ -38675,6 +40373,10 @@
     "Mar 2026": 690.3,
     "Jun 2026": 863.65,
     "Sep 2026": 955.65
+   },
+   "liquidity": {
+    "adv_cr": 0.13,
+    "tier": "thin"
    }
   },
   "ZENITHSTL": {
@@ -38702,6 +40404,10 @@
     "Mar 2026": 4.65,
     "Jun 2026": 5.61,
     "Sep 2026": 5.3
+   },
+   "liquidity": {
+    "adv_cr": 0.03,
+    "tier": "thin"
    }
   },
   "GUJPOLYA": {
@@ -38737,6 +40443,10 @@
     "Mar 2026": 775.5,
     "Jun 2026": 713.95,
     "Sep 2026": 685.9
+   },
+   "liquidity": {
+    "adv_cr": 19.19,
+    "tier": "easy"
    }
   },
   "ABREL": {
@@ -38764,6 +40474,10 @@
     "Mar 2026": 1123.0,
     "Jun 2026": 1323.6,
     "Sep 2026": 1130.7
+   },
+   "liquidity": {
+    "adv_cr": 31.73,
+    "tier": "easy"
    }
   },
   "FINEORG": {
@@ -38791,6 +40505,10 @@
     "Mar 2026": 3957.1,
     "Jun 2026": 5295.8,
     "Sep 2026": 5124.5
+   },
+   "liquidity": {
+    "adv_cr": 14.16,
+    "tier": "easy"
    }
   },
   "WHEELS": {
@@ -38818,6 +40536,10 @@
     "Mar 2026": 997.25,
     "Jun 2026": 1786.0,
     "Sep 2026": 2221.0
+   },
+   "liquidity": {
+    "adv_cr": 41.89,
+    "tier": "easy"
    }
   },
   "PRESIDENT": {
@@ -38849,6 +40571,10 @@
     "Mar 2026": 149.9,
     "Jun 2026": 197.18,
     "Sep 2026": 237.35
+   },
+   "liquidity": {
+    "adv_cr": 6.7,
+    "tier": "easy"
    }
   },
   "RAMCOIND": {
@@ -38876,6 +40602,10 @@
     "Mar 2026": 233.8,
     "Jun 2026": 338.85,
     "Sep 2026": 307.6
+   },
+   "liquidity": {
+    "adv_cr": 3.17,
+    "tier": "moderate"
    }
   },
   "UNIABEXAL": {
@@ -38907,6 +40637,10 @@
     "Mar 2026": 207.4,
     "Jun 2026": 319.4,
     "Sep 2026": 273.43
+   },
+   "liquidity": {
+    "adv_cr": 18.37,
+    "tier": "easy"
    }
   },
   "SWELECTES": {
@@ -38934,6 +40668,10 @@
     "Mar 2026": 499.1,
     "Jun 2026": 647.9,
     "Sep 2026": 597.9
+   },
+   "liquidity": {
+    "adv_cr": 0.93,
+    "tier": "thin"
    }
   },
   "BANSWRAS": {
@@ -38961,6 +40699,10 @@
     "Mar 2026": 96.09,
     "Jun 2026": 134.08,
     "Sep 2026": 108.61
+   },
+   "liquidity": {
+    "adv_cr": 0.24,
+    "tier": "thin"
    }
   },
   "DAICHI": {
@@ -38969,6 +40711,10 @@
    "prices": {
     "Jun 2026": 331.07,
     "Sep 2026": 364.8
+   },
+   "liquidity": {
+    "adv_cr": 0.31,
+    "tier": "thin"
    }
   },
   "KAMAHOLD": {
@@ -38977,6 +40723,10 @@
    "prices": {
     "Jun 2026": 2580.2,
     "Sep 2026": 2286.8
+   },
+   "liquidity": {
+    "adv_cr": 1.24,
+    "tier": "moderate"
    }
   },
   "NSIL": {
@@ -39004,6 +40754,10 @@
     "Mar 2026": 4730.5,
     "Jun 2026": 5496.5,
     "Sep 2026": 5324.0
+   },
+   "liquidity": {
+    "adv_cr": 1.37,
+    "tier": "moderate"
    }
   },
   "JAGSNPHARM": {
@@ -39031,6 +40785,10 @@
     "Mar 2026": 184.03,
     "Jun 2026": 238.1,
     "Sep 2026": 237.74
+   },
+   "liquidity": {
+    "adv_cr": 5.43,
+    "tier": "easy"
    }
   },
   "ALUFLUOR": {
@@ -39038,6 +40796,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 632.7
+   },
+   "liquidity": {
+    "adv_cr": 0.75,
+    "tier": "thin"
    }
   },
   "SUNSHIEL": {
@@ -39045,6 +40807,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 1054.0
+   },
+   "liquidity": {
+    "adv_cr": 0.26,
+    "tier": "thin"
    }
   },
   "AIMCOPEST": {
@@ -39059,6 +40825,10 @@
     "Mar 2026": 52.65,
     "Jun 2026": 66.7,
     "Sep 2026": 66.7
+   },
+   "liquidity": {
+    "adv_cr": 0.32,
+    "tier": "thin"
    }
   },
   "SPRING": {
@@ -39099,6 +40869,10 @@
    "prices": {
     "Jun 2026": 335.05,
     "Sep 2026": 519.55
+   },
+   "liquidity": {
+    "adv_cr": 0.11,
+    "tier": "thin"
    }
   },
   "RISHILASER": {
@@ -39130,6 +40904,10 @@
     "Mar 2026": 20.3,
     "Jun 2026": 29.13,
     "Sep 2026": 22.43
+   },
+   "liquidity": {
+    "adv_cr": 0.07,
+    "tier": "thin"
    }
   },
   "ASPINWALL": {
@@ -39157,6 +40935,10 @@
     "Mar 2026": 209.09,
     "Jun 2026": 247.1,
     "Sep 2026": 241.85
+   },
+   "liquidity": {
+    "adv_cr": 0.05,
+    "tier": "thin"
    }
   },
   "GLOBALSPACE": {
@@ -39196,6 +40978,10 @@
     "Mar 2026": 12027.0,
     "Jun 2026": 18579.0,
     "Sep 2026": 21350.0
+   },
+   "liquidity": {
+    "adv_cr": 105.72,
+    "tier": "easy"
    }
   },
   "NUVAMA": {
@@ -39215,6 +41001,10 @@
     "Mar 2026": 1161.1,
     "Jun 2026": 1806.4,
     "Sep 2026": 1652.5
+   },
+   "liquidity": {
+    "adv_cr": 66.86,
+    "tier": "easy"
    }
   },
   "PTCIL": {
@@ -39235,6 +41025,10 @@
     "Mar 2026": 14985.0,
     "Jun 2026": 17149.0,
     "Sep 2026": 22190.0
+   },
+   "liquidity": {
+    "adv_cr": 62.76,
+    "tier": "easy"
    }
   },
   "ZOTA": {
@@ -39262,6 +41056,10 @@
     "Mar 2026": 1064.8,
     "Jun 2026": 1416.8,
     "Sep 2026": 1294.7
+   },
+   "liquidity": {
+    "adv_cr": 10.49,
+    "tier": "easy"
    }
   },
   "J&KBANK": {
@@ -39289,6 +41087,10 @@
     "Mar 2026": 110.01,
     "Jun 2026": 154.74,
     "Sep 2026": 138.65
+   },
+   "liquidity": {
+    "adv_cr": 47.95,
+    "tier": "easy"
    }
   },
   "SUDEEPPHRM": {
@@ -39299,6 +41101,10 @@
     "Mar 2026": 592.55,
     "Jun 2026": 848.5,
     "Sep 2026": 1205.8
+   },
+   "liquidity": {
+    "adv_cr": 33.95,
+    "tier": "easy"
    }
   },
   "DEEPAKFERT": {
@@ -39326,6 +41132,10 @@
     "Mar 2026": 909.0,
     "Jun 2026": 1558.1,
     "Sep 2026": 1351.0
+   },
+   "liquidity": {
+    "adv_cr": 53.66,
+    "tier": "easy"
    }
   },
   "ICIL": {
@@ -39353,6 +41163,10 @@
     "Mar 2026": 249.55,
     "Jun 2026": 438.25,
     "Sep 2026": 460.4
+   },
+   "liquidity": {
+    "adv_cr": 48.64,
+    "tier": "easy"
    }
   },
   "ZELIOEMOBILI": {
@@ -39384,6 +41198,10 @@
     "Mar 2026": 2026.0,
     "Jun 2026": 3222.0,
     "Sep 2026": 3886.9
+   },
+   "liquidity": {
+    "adv_cr": 31.08,
+    "tier": "easy"
    }
   },
   "SARDAEN": {
@@ -39411,6 +41229,10 @@
     "Mar 2026": 510.65,
     "Jun 2026": 496.3,
     "Sep 2026": 497.3
+   },
+   "liquidity": {
+    "adv_cr": 13.0,
+    "tier": "easy"
    }
   },
   "MPIMANIPAL": {
@@ -39418,6 +41240,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 409.15
+   },
+   "liquidity": {
+    "adv_cr": 42.97,
+    "tier": "easy"
    }
   },
   "KINGFA": {
@@ -39445,6 +41271,10 @@
     "Mar 2026": 4229.6,
     "Jun 2026": 5162.5,
     "Sep 2026": 6482.5
+   },
+   "liquidity": {
+    "adv_cr": 7.24,
+    "tier": "easy"
    }
   },
   "MPSLTD": {
@@ -39472,6 +41302,10 @@
     "Mar 2026": 1491.2,
     "Jun 2026": 1888.5,
     "Sep 2026": 2699.0
+   },
+   "liquidity": {
+    "adv_cr": 4.26,
+    "tier": "moderate"
    }
   },
   "PDSL": {
@@ -39499,6 +41333,10 @@
     "Mar 2026": 261.65,
     "Jun 2026": 365.4,
     "Sep 2026": 352.3
+   },
+   "liquidity": {
+    "adv_cr": 27.9,
+    "tier": "easy"
    }
   },
   "LTFOODS": {
@@ -39526,6 +41364,10 @@
     "Mar 2026": 363.3,
     "Jun 2026": 367.0,
     "Sep 2026": 400.4
+   },
+   "liquidity": {
+    "adv_cr": 37.88,
+    "tier": "easy"
    }
   },
   "TEGA": {
@@ -39552,6 +41394,10 @@
     "Mar 2026": 1660.8,
     "Jun 2026": 1696.8,
     "Sep 2026": 2106.7
+   },
+   "liquidity": {
+    "adv_cr": 88.05,
+    "tier": "easy"
    }
   },
   "CONCORDCONTR": {
@@ -39575,6 +41421,10 @@
     "Mar 2026": 617.15,
     "Jun 2026": 858.6,
     "Sep 2026": 1032.5
+   },
+   "liquidity": {
+    "adv_cr": 52.23,
+    "tier": "easy"
    }
   },
   "POOJAAPRECIS": {
@@ -39606,6 +41456,10 @@
     "Mar 2026": 937.75,
     "Jun 2026": 1092.9,
     "Sep 2026": 1120.0
+   },
+   "liquidity": {
+    "adv_cr": 32.63,
+    "tier": "easy"
    }
   },
   "DCAL": {
@@ -39633,6 +41487,10 @@
     "Mar 2026": 129.97,
     "Jun 2026": 175.37,
     "Sep 2026": 157.47
+   },
+   "liquidity": {
+    "adv_cr": 5.94,
+    "tier": "easy"
    }
   },
   "MONOLITH": {
@@ -39664,6 +41522,10 @@
     "Mar 2026": 203.38,
     "Jun 2026": 253.73,
     "Sep 2026": 182.89
+   },
+   "liquidity": {
+    "adv_cr": 5.33,
+    "tier": "easy"
    }
   },
   "KRN": {
@@ -39678,6 +41540,10 @@
     "Mar 2026": 851.85,
     "Jun 2026": 1094.4,
     "Sep 2026": 1436.5
+   },
+   "liquidity": {
+    "adv_cr": 47.17,
+    "tier": "easy"
    }
   },
   "TATVA": {
@@ -39705,6 +41571,10 @@
     "Mar 2026": 1052.4,
     "Jun 2026": 1194.3,
     "Sep 2026": 1784.2
+   },
+   "liquidity": {
+    "adv_cr": 16.18,
+    "tier": "easy"
    }
   },
   "INTELLECT": {
@@ -39732,6 +41602,10 @@
     "Mar 2026": 598.55,
     "Jun 2026": 717.25,
     "Sep 2026": 613.65
+   },
+   "liquidity": {
+    "adv_cr": 59.11,
+    "tier": "easy"
    }
   },
   "JKIL": {
@@ -39759,6 +41633,10 @@
     "Mar 2026": 427.7,
     "Jun 2026": 492.65,
     "Sep 2026": 463.3
+   },
+   "liquidity": {
+    "adv_cr": 4.16,
+    "tier": "moderate"
    }
   },
   "HCC": {
@@ -39786,6 +41664,10 @@
     "Mar 2026": 13.73,
     "Jun 2026": 25.65,
     "Sep 2026": 20.41
+   },
+   "liquidity": {
+    "adv_cr": 31.48,
+    "tier": "easy"
    }
   },
   "APOLLOPIPE": {
@@ -39813,6 +41695,10 @@
     "Mar 2026": 414.65,
     "Jun 2026": 489.9,
     "Sep 2026": 507.85
+   },
+   "liquidity": {
+    "adv_cr": 14.84,
+    "tier": "easy"
    }
   },
   "DBREALTY": {
@@ -39840,6 +41726,10 @@
     "Mar 2026": 83.97,
     "Jun 2026": 114.34,
     "Sep 2026": 96.52
+   },
+   "liquidity": {
+    "adv_cr": 8.59,
+    "tier": "easy"
    }
   },
   "ARMANFIN": {
@@ -39867,6 +41757,10 @@
     "Mar 2026": 1343.5,
     "Jun 2026": 1694.0,
     "Sep 2026": 1744.2
+   },
+   "liquidity": {
+    "adv_cr": 6.33,
+    "tier": "easy"
    }
   },
   "WSTCSTPAPR": {
@@ -39894,6 +41788,10 @@
     "Mar 2026": 406.7,
     "Jun 2026": 534.35,
     "Sep 2026": 736.6
+   },
+   "liquidity": {
+    "adv_cr": 45.5,
+    "tier": "easy"
    }
   },
   "IFBIND": {
@@ -39921,6 +41819,10 @@
     "Mar 2026": 894.1,
     "Jun 2026": 1287.7,
     "Sep 2026": 1201.0
+   },
+   "liquidity": {
+    "adv_cr": 3.46,
+    "tier": "moderate"
    }
   },
   "AYMSYNTEX": {
@@ -39948,6 +41850,10 @@
     "Mar 2026": 181.06,
     "Jun 2026": 234.86,
     "Sep 2026": 292.15
+   },
+   "liquidity": {
+    "adv_cr": 2.87,
+    "tier": "moderate"
    }
   },
   "SIRCA": {
@@ -39975,6 +41881,10 @@
     "Mar 2026": 401.35,
     "Jun 2026": 402.4,
     "Sep 2026": 410.1
+   },
+   "liquidity": {
+    "adv_cr": 14.49,
+    "tier": "easy"
    }
   },
   "IMFA": {
@@ -40002,6 +41912,10 @@
     "Mar 2026": 1202.5,
     "Jun 2026": 1266.0,
     "Sep 2026": 1190.9
+   },
+   "liquidity": {
+    "adv_cr": 10.18,
+    "tier": "easy"
    }
   },
   "AJMERA": {
@@ -40029,6 +41943,10 @@
     "Mar 2026": 99.98,
     "Jun 2026": 130.0,
     "Sep 2026": 118.74
+   },
+   "liquidity": {
+    "adv_cr": 16.19,
+    "tier": "easy"
    }
   },
   "WPIL": {
@@ -40037,6 +41955,10 @@
    "prices": {
     "Jun 2026": 489.5,
     "Sep 2026": 438.85
+   },
+   "liquidity": {
+    "adv_cr": 2.24,
+    "tier": "moderate"
    }
   },
   "E2ERAIL": {
@@ -40068,6 +41990,10 @@
     "Mar 2026": 825.9,
     "Jun 2026": 1225.4,
     "Sep 2026": 1107.0
+   },
+   "liquidity": {
+    "adv_cr": 3.9,
+    "tier": "moderate"
    }
   },
   "PERNIASPOP": {
@@ -40075,6 +42001,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 547.9
+   },
+   "liquidity": {
+    "adv_cr": 5.34,
+    "tier": "easy"
    }
   },
   "INFOBEAN": {
@@ -40102,6 +42032,10 @@
     "Mar 2026": 123.74,
     "Jun 2026": 157.82,
     "Sep 2026": 143.5
+   },
+   "liquidity": {
+    "adv_cr": 7.07,
+    "tier": "easy"
    }
   },
   "SURYODAY": {
@@ -40129,6 +42063,10 @@
     "Mar 2026": 118.78,
     "Jun 2026": 175.61,
     "Sep 2026": 145.16
+   },
+   "liquidity": {
+    "adv_cr": 3.64,
+    "tier": "moderate"
    }
   },
   "HIRECT": {
@@ -40156,6 +42094,10 @@
     "Mar 2026": 660.1,
     "Jun 2026": 1159.2,
     "Sep 2026": 1147.2
+   },
+   "liquidity": {
+    "adv_cr": 4.93,
+    "tier": "moderate"
    }
   },
   "PROTEAN": {
@@ -40169,6 +42111,10 @@
     "Mar 2026": 446.4,
     "Jun 2026": 591.35,
     "Sep 2026": 659.3
+   },
+   "liquidity": {
+    "adv_cr": 58.23,
+    "tier": "easy"
    }
   },
   "UNIFIEDDATAT": {
@@ -40200,6 +42146,10 @@
     "Mar 2026": 7.18,
     "Jun 2026": 8.09,
     "Sep 2026": 10.13
+   },
+   "liquidity": {
+    "adv_cr": 4.98,
+    "tier": "moderate"
    }
   },
   "OSELDEVICE": {
@@ -40231,6 +42181,10 @@
     "Mar 2026": 1457.4,
     "Jun 2026": 1918.6,
     "Sep 2026": 2175.4
+   },
+   "liquidity": {
+    "adv_cr": 1.37,
+    "tier": "moderate"
    }
   },
   "ORIRAIL": {
@@ -40238,6 +42192,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 127.31
+   },
+   "liquidity": {
+    "adv_cr": 2.35,
+    "tier": "moderate"
    }
   },
   "WENDT": {
@@ -40265,6 +42223,10 @@
     "Mar 2026": 5924.5,
     "Jun 2026": 8246.0,
     "Sep 2026": 8351.5
+   },
+   "liquidity": {
+    "adv_cr": 7.72,
+    "tier": "easy"
    }
   },
   "RELTD": {
@@ -40280,6 +42242,10 @@
     "Mar 2026": 119.75,
     "Jun 2026": 165.28,
     "Sep 2026": 149.67
+   },
+   "liquidity": {
+    "adv_cr": 2.37,
+    "tier": "moderate"
    }
   },
   "ANAWIL": {
@@ -40296,6 +42262,10 @@
     "Mar 2026": 96.54,
     "Jun 2026": 106.08,
     "Sep 2026": 143.88
+   },
+   "liquidity": {
+    "adv_cr": 33.6,
+    "tier": "easy"
    }
   },
   "GAUDIUMIVF": {
@@ -40305,6 +42275,10 @@
     "Mar 2026": 71.53,
     "Jun 2026": 128.17,
     "Sep 2026": 111.15
+   },
+   "liquidity": {
+    "adv_cr": 3.49,
+    "tier": "moderate"
    }
   },
   "SAHASRA": {
@@ -40320,6 +42294,10 @@
     "Mar 2026": 71.65,
     "Jun 2026": 138.67,
     "Sep 2026": 121.1
+   },
+   "liquidity": {
+    "adv_cr": 1.53,
+    "tier": "moderate"
    }
   },
   "NRAIL": {
@@ -40347,6 +42325,10 @@
     "Mar 2026": 403.95,
     "Jun 2026": 441.75,
     "Sep 2026": 669.45
+   },
+   "liquidity": {
+    "adv_cr": 2.44,
+    "tier": "moderate"
    }
   },
   "BELLACASA": {
@@ -40358,6 +42340,10 @@
     "Mar 2026": 224.95,
     "Jun 2026": 274.83,
     "Sep 2026": 246.61
+   },
+   "liquidity": {
+    "adv_cr": 0.28,
+    "tier": "thin"
    }
   },
   "RECODESTUDIO": {
@@ -40370,6 +42356,10 @@
    "prices": {
     "Jun 2026": 990.6,
     "Sep 2026": 1232.6
+   },
+   "liquidity": {
+    "adv_cr": 1.69,
+    "tier": "moderate"
    }
   },
   "PPL": {
@@ -40386,6 +42376,10 @@
     "Mar 2026": 164.15,
     "Jun 2026": 323.58,
     "Sep 2026": 316.25
+   },
+   "liquidity": {
+    "adv_cr": 5.12,
+    "tier": "easy"
    }
   },
   "BRANDMAN": {
@@ -40432,6 +42426,10 @@
     "Mar 2026": 25.99,
     "Jun 2026": 30.35,
     "Sep 2026": 32.91
+   },
+   "liquidity": {
+    "adv_cr": 0.65,
+    "tier": "thin"
    }
   },
   "SAFETYCONTRO": {
@@ -40467,6 +42465,10 @@
     "Mar 2026": 275.2,
     "Jun 2026": 284.5,
     "Sep 2026": 357.6
+   },
+   "liquidity": {
+    "adv_cr": 0.63,
+    "tier": "thin"
    }
   },
   "KIRLFER": {
@@ -40494,6 +42496,10 @@
     "Mar 2026": 452.2,
     "Jun 2026": 462.25,
     "Sep 2026": 470.0
+   },
+   "liquidity": {
+    "adv_cr": 4.5,
+    "tier": "moderate"
    }
   },
   "RAYMONDLSL": {
@@ -40509,6 +42515,10 @@
     "Mar 2026": 755.65,
     "Jun 2026": 785.5,
     "Sep 2026": 642.05
+   },
+   "liquidity": {
+    "adv_cr": 13.42,
+    "tier": "easy"
    }
   },
   "LMW": {
@@ -40536,6 +42546,10 @@
     "Mar 2026": 11997.0,
     "Jun 2026": 15720.0,
     "Sep 2026": 16862.0
+   },
+   "liquidity": {
+    "adv_cr": 10.34,
+    "tier": "easy"
    }
   },
   "ELGIEQUIP": {
@@ -40563,6 +42577,10 @@
     "Mar 2026": 467.15,
     "Jun 2026": 598.1,
     "Sep 2026": 608.85
+   },
+   "liquidity": {
+    "adv_cr": 17.99,
+    "tier": "easy"
    }
   },
   "ZODIACLOTH": {
@@ -40590,6 +42608,10 @@
     "Mar 2026": 59.54,
     "Jun 2026": 80.65,
     "Sep 2026": 69.03
+   },
+   "liquidity": {
+    "adv_cr": 0.02,
+    "tier": "thin"
    }
   },
   "AURUM": {
@@ -40617,6 +42639,10 @@
     "Mar 2026": 154.87,
     "Jun 2026": 225.67,
     "Sep 2026": 232.37
+   },
+   "liquidity": {
+    "adv_cr": 9.32,
+    "tier": "easy"
    }
   },
   "GEOJITFSL": {
@@ -40644,6 +42670,10 @@
     "Mar 2026": 52.54,
     "Jun 2026": 77.63,
     "Sep 2026": 76.59
+   },
+   "liquidity": {
+    "adv_cr": 7.98,
+    "tier": "easy"
    }
   },
   "ORIENTBELL": {
@@ -40671,11 +42701,19 @@
     "Mar 2026": 252.35,
     "Jun 2026": 324.95,
     "Sep 2026": 398.55
+   },
+   "liquidity": {
+    "adv_cr": 1.21,
+    "tier": "moderate"
    }
   },
   "VEEGALAND": {
    "name": "Veegaland Developers",
-   "sector": "Unknown"
+   "sector": "Unknown",
+   "liquidity": {
+    "adv_cr": 37.51,
+    "tier": "easy"
+   }
   },
   "APOLSINHOT": {
    "name": "Apollo Sindoori Hotels",
@@ -40702,6 +42740,10 @@
     "Mar 2026": 952.8,
     "Jun 2026": 1263.0,
     "Sep 2026": 1162.6
+   },
+   "liquidity": {
+    "adv_cr": 0.12,
+    "tier": "thin"
    }
   },
   "SARDAPLY": {
@@ -40723,6 +42765,10 @@
     "Mar 2026": 69.02,
     "Jun 2026": 101.69,
     "Sep 2026": 90.09
+   },
+   "liquidity": {
+    "adv_cr": 0.2,
+    "tier": "thin"
    }
   },
   "ASHOKALCO": {
@@ -40754,6 +42800,10 @@
     "Mar 2026": 3951.4,
     "Jun 2026": 4404.0,
     "Sep 2026": 4587.0
+   },
+   "liquidity": {
+    "adv_cr": 449.32,
+    "tier": "easy"
    }
   },
   "IKS": {
@@ -40768,6 +42818,10 @@
     "Mar 2026": 1328.4,
     "Jun 2026": 1679.4,
     "Sep 2026": 1747.5
+   },
+   "liquidity": {
+    "adv_cr": 29.98,
+    "tier": "easy"
    }
   },
   "METROBRAND": {
@@ -40794,6 +42848,10 @@
     "Mar 2026": 896.1,
     "Jun 2026": 1004.8,
     "Sep 2026": 841.75
+   },
+   "liquidity": {
+    "adv_cr": 5.33,
+    "tier": "easy"
    }
   },
   "FORTIS": {
@@ -40821,6 +42879,10 @@
     "Mar 2026": 795.0,
     "Jun 2026": 956.95,
     "Sep 2026": 770.0
+   },
+   "liquidity": {
+    "adv_cr": 149.14,
+    "tier": "easy"
    }
   },
   "FEDERALBNK": {
@@ -40848,6 +42910,10 @@
     "Mar 2026": 259.4,
     "Jun 2026": 330.05,
     "Sep 2026": 317.4
+   },
+   "liquidity": {
+    "adv_cr": 267.95,
+    "tier": "easy"
    }
   },
   "CANBK": {
@@ -40875,6 +42941,10 @@
     "Mar 2026": 123.45,
     "Jun 2026": 125.52,
     "Sep 2026": 119.44
+   },
+   "liquidity": {
+    "adv_cr": 297.72,
+    "tier": "easy"
    }
   },
   "CRISIL": {
@@ -40902,6 +42972,10 @@
     "Mar 2026": 3761.2,
     "Jun 2026": 4079.0,
     "Sep 2026": 4450.8
+   },
+   "liquidity": {
+    "adv_cr": 19.94,
+    "tier": "easy"
    }
   },
   "CONCORDBIO": {
@@ -40921,6 +42995,10 @@
     "Mar 2026": 1018.4,
     "Jun 2026": 1280.2,
     "Sep 2026": 1373.6
+   },
+   "liquidity": {
+    "adv_cr": 21.97,
+    "tier": "easy"
    }
   },
   "KARURVYSYA": {
@@ -40948,6 +43026,10 @@
     "Mar 2026": 289.4,
     "Jun 2026": 296.1,
     "Sep 2026": 324.8
+   },
+   "liquidity": {
+    "adv_cr": 135.52,
+    "tier": "easy"
    }
   },
   "INDHOTEL": {
@@ -40975,6 +43057,10 @@
     "Mar 2026": 570.95,
     "Jun 2026": 713.95,
     "Sep 2026": 728.65
+   },
+   "liquidity": {
+    "adv_cr": 363.79,
+    "tier": "easy"
    }
   },
   "TMPV": {
@@ -41002,6 +43088,10 @@
     "Mar 2026": 296.2,
     "Jun 2026": 352.2,
     "Sep 2026": 283.5
+   },
+   "liquidity": {
+    "adv_cr": 304.33,
+    "tier": "easy"
    }
   },
   "STARHEALTH": {
@@ -41028,6 +43118,10 @@
     "Mar 2026": 457.5,
     "Jun 2026": 588.95,
     "Sep 2026": 534.65
+   },
+   "liquidity": {
+    "adv_cr": 38.65,
+    "tier": "easy"
    }
   },
   "JUBLPHARMA": {
@@ -41055,6 +43149,10 @@
     "Mar 2026": 816.45,
     "Jun 2026": 970.9,
     "Sep 2026": 1028.8
+   },
+   "liquidity": {
+    "adv_cr": 18.7,
+    "tier": "easy"
    }
   },
   "NCC": {
@@ -41082,6 +43180,10 @@
     "Mar 2026": 130.94,
     "Jun 2026": 148.21,
     "Sep 2026": 128.88
+   },
+   "liquidity": {
+    "adv_cr": 37.69,
+    "tier": "easy"
    }
   },
   "WABAG": {
@@ -41109,6 +43211,10 @@
     "Mar 2026": 1157.4,
     "Jun 2026": 2009.1,
     "Sep 2026": 2061.4
+   },
+   "liquidity": {
+    "adv_cr": 100.14,
+    "tier": "easy"
    }
   },
   "TATACOMM": {
@@ -41136,6 +43242,10 @@
     "Mar 2026": 1347.9,
     "Jun 2026": 1970.6,
     "Sep 2026": 1656.2
+   },
+   "liquidity": {
+    "adv_cr": 61.38,
+    "tier": "easy"
    }
   },
   "WOCKPHARMA": {
@@ -41163,6 +43273,10 @@
     "Mar 2026": 1175.7,
     "Jun 2026": 1941.4,
     "Sep 2026": 2116.3
+   },
+   "liquidity": {
+    "adv_cr": 209.24,
+    "tier": "easy"
    }
   },
   "ESCORTS": {
@@ -41190,6 +43304,10 @@
     "Mar 2026": 2740.3,
     "Jun 2026": 2935.9,
     "Sep 2026": 2715.2
+   },
+   "liquidity": {
+    "adv_cr": 27.94,
+    "tier": "easy"
    }
   },
   "JUBLINGREA": {
@@ -41217,6 +43335,10 @@
     "Mar 2026": 543.7,
     "Jun 2026": 608.2,
     "Sep 2026": 653.2
+   },
+   "liquidity": {
+    "adv_cr": 21.24,
+    "tier": "easy"
    }
   },
   "APTECHT": {
@@ -41233,6 +43355,10 @@
     "Mar 2026": 70.21,
     "Jun 2026": 119.72,
     "Sep 2026": 88.26
+   },
+   "liquidity": {
+    "adv_cr": 2.59,
+    "tier": "moderate"
    }
   },
   "STYLEBAAZA": {
@@ -41248,6 +43374,10 @@
     "Mar 2026": 272.9,
     "Jun 2026": 370.05,
     "Sep 2026": 384.75
+   },
+   "liquidity": {
+    "adv_cr": 75.99,
+    "tier": "easy"
    }
   },
   "SUNDROP": {
@@ -41275,6 +43405,10 @@
     "Mar 2026": 560.85,
     "Jun 2026": 638.1,
     "Sep 2026": 745.2
+   },
+   "liquidity": {
+    "adv_cr": 1.98,
+    "tier": "moderate"
    }
   },
   "SINGERIND": {
@@ -41284,6 +43418,10 @@
     "Mar 2026": 60.92,
     "Jun 2026": 70.5,
     "Sep 2026": 77.31
+   },
+   "liquidity": {
+    "adv_cr": 2.72,
+    "tier": "moderate"
    }
   },
   "TMCV": {
@@ -41294,6 +43432,10 @@
     "Mar 2026": 394.8,
     "Jun 2026": 422.95,
     "Sep 2026": 421.65
+   },
+   "liquidity": {
+    "adv_cr": 305.55,
+    "tier": "easy"
    }
   },
   "ADVENTHTL": {
@@ -41304,6 +43446,10 @@
     "Mar 2026": 125.11,
     "Jun 2026": 141.85,
     "Sep 2026": 126.32
+   },
+   "liquidity": {
+    "adv_cr": 1.44,
+    "tier": "moderate"
    }
   },
   "UFLEX": {
@@ -41331,6 +43477,10 @@
     "Mar 2026": 334.35,
     "Jun 2026": 419.9,
     "Sep 2026": 657.85
+   },
+   "liquidity": {
+    "adv_cr": 8.09,
+    "tier": "easy"
    }
   },
   "LOTUSEYE": {
@@ -41358,6 +43508,10 @@
     "Mar 2026": 98.22,
     "Jun 2026": 116.82,
     "Sep 2026": 115.89
+   },
+   "liquidity": {
+    "adv_cr": 0.25,
+    "tier": "thin"
    }
   },
   "POCL": {
@@ -41385,6 +43539,10 @@
     "Mar 2026": 1011.2,
     "Jun 2026": 1374.9,
     "Sep 2026": 452.65
+   },
+   "liquidity": {
+    "adv_cr": 16.41,
+    "tier": "easy"
    }
   },
   "INDOKEM": {
@@ -41392,6 +43550,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 600.45
+   },
+   "liquidity": {
+    "adv_cr": 1.93,
+    "tier": "moderate"
    }
   },
   "AJANTSOY": {
@@ -41423,6 +43585,10 @@
     "Mar 2026": 99.98,
     "Jun 2026": 107.95,
     "Sep 2026": 94.22
+   },
+   "liquidity": {
+    "adv_cr": 0.04,
+    "tier": "thin"
    }
   },
   "REMIEDEL": {
@@ -41454,6 +43620,10 @@
     "Mar 2026": 102.79,
     "Jun 2026": 136.67,
     "Sep 2026": 118.28
+   },
+   "liquidity": {
+    "adv_cr": 0.05,
+    "tier": "thin"
    }
   },
   "MADHAV": {
@@ -41481,6 +43651,10 @@
     "Mar 2026": 30.94,
     "Jun 2026": 36.47,
     "Sep 2026": 34.16
+   },
+   "liquidity": {
+    "adv_cr": 0.01,
+    "tier": "thin"
    }
   },
   "SGMART": {
@@ -41492,6 +43666,10 @@
     "Mar 2026": 463.7,
     "Jun 2026": 590.95,
     "Sep 2026": 750.75
+   },
+   "liquidity": {
+    "adv_cr": 139.32,
+    "tier": "easy"
    }
   },
   "PLAZACABLE": {
@@ -41510,6 +43688,10 @@
     "Mar 2026": 28.18,
     "Jun 2026": 60.55,
     "Sep 2026": 59.15
+   },
+   "liquidity": {
+    "adv_cr": 0.37,
+    "tier": "thin"
    }
   },
   "AVG": {
@@ -41526,6 +43708,10 @@
     "Mar 2026": 144.51,
     "Jun 2026": 202.68,
     "Sep 2026": 224.24
+   },
+   "liquidity": {
+    "adv_cr": 1.22,
+    "tier": "moderate"
    }
   },
   "BCCFUBA": {
@@ -41585,6 +43771,10 @@
     "Mar 2026": 357.05,
     "Jun 2026": 533.85,
     "Sep 2026": 617.75
+   },
+   "liquidity": {
+    "adv_cr": 6.88,
+    "tier": "easy"
    }
   },
   "TALBROAUTO": {
@@ -41612,6 +43802,10 @@
     "Mar 2026": 231.8,
     "Jun 2026": 417.55,
     "Sep 2026": 429.85
+   },
+   "liquidity": {
+    "adv_cr": 17.69,
+    "tier": "easy"
    }
   },
   "SAMBANDAM": {
@@ -41619,6 +43813,10 @@
    "sector": "Textiles",
    "prices": {
     "Sep 2026": 111.4
+   },
+   "liquidity": {
+    "adv_cr": 0.01,
+    "tier": "thin"
    }
   },
   "BENGALASM": {
@@ -41627,6 +43825,10 @@
    "prices": {
     "Jun 2026": 6314.0,
     "Sep 2026": 6103.0
+   },
+   "liquidity": {
+    "adv_cr": 0.18,
+    "tier": "thin"
    }
   },
   "DATAMATICS": {
@@ -41654,6 +43856,10 @@
     "Mar 2026": 637.25,
     "Jun 2026": 808.1,
     "Sep 2026": 805.55
+   },
+   "liquidity": {
+    "adv_cr": 7.25,
+    "tier": "easy"
    }
   },
   "VADILENT": {
@@ -41661,6 +43867,10 @@
    "sector": "FMCG",
    "prices": {
     "Sep 2026": 10151.0
+   },
+   "liquidity": {
+    "adv_cr": 0.1,
+    "tier": "thin"
    }
   },
   "KANORICHEM": {
@@ -41677,6 +43887,10 @@
     "Mar 2026": 56.14,
     "Jun 2026": 92.22,
     "Sep 2026": 92.22
+   },
+   "liquidity": {
+    "adv_cr": 0.24,
+    "tier": "thin"
    }
   },
   "AKCAPIT": {
@@ -41685,6 +43899,10 @@
    "prices": {
     "Jun 2026": 1774.1,
     "Sep 2026": 1706.3
+   },
+   "liquidity": {
+    "adv_cr": 0.37,
+    "tier": "thin"
    }
   },
   "AMNPLST": {
@@ -41703,6 +43921,10 @@
     "Mar 2026": 128.83,
     "Jun 2026": 188.39,
     "Sep 2026": 171.57
+   },
+   "liquidity": {
+    "adv_cr": 0.25,
+    "tier": "thin"
    }
   },
   "EMKAY": {
@@ -41730,6 +43952,10 @@
     "Mar 2026": 188.31,
     "Jun 2026": 270.54,
     "Sep 2026": 278.2
+   },
+   "liquidity": {
+    "adv_cr": 1.96,
+    "tier": "moderate"
    }
   },
   "SANBLUE": {
@@ -41761,6 +43987,10 @@
     "Mar 2026": 14.4,
     "Jun 2026": 21.36,
     "Sep 2026": 22.68
+   },
+   "liquidity": {
+    "adv_cr": 1.74,
+    "tier": "moderate"
    }
   },
   "NATHBIOGEN": {
@@ -41788,6 +44018,10 @@
     "Mar 2026": 129.02,
     "Jun 2026": 164.77,
     "Sep 2026": 142.81
+   },
+   "liquidity": {
+    "adv_cr": 0.18,
+    "tier": "thin"
    }
   },
   "RPPINFRA": {
@@ -41815,6 +44049,10 @@
     "Mar 2026": 55.71,
     "Jun 2026": 64.66,
     "Sep 2026": 51.49
+   },
+   "liquidity": {
+    "adv_cr": 0.28,
+    "tier": "thin"
    }
   },
   "APCOTEXIND": {
@@ -41842,6 +44080,10 @@
     "Mar 2026": 314.1,
     "Jun 2026": 507.9,
     "Sep 2026": 595.6
+   },
+   "liquidity": {
+    "adv_cr": 21.25,
+    "tier": "easy"
    }
   },
   "JOSTS": {
@@ -41865,6 +44107,10 @@
     "Mar 2026": 233.31,
     "Jun 2026": 240.45,
     "Sep 2026": 238.5
+   },
+   "liquidity": {
+    "adv_cr": 0.1,
+    "tier": "thin"
    }
   },
   "NIPPOBATRY": {
@@ -41892,6 +44138,10 @@
     "Mar 2026": 259.25,
     "Jun 2026": 341.65,
     "Sep 2026": 327.4
+   },
+   "liquidity": {
+    "adv_cr": 0.05,
+    "tier": "thin"
    }
   },
   "BANARBEADS": {
@@ -41919,6 +44169,10 @@
     "Mar 2026": 102.26,
     "Jun 2026": 100.71,
     "Sep 2026": 120.75
+   },
+   "liquidity": {
+    "adv_cr": 0.03,
+    "tier": "thin"
    }
   },
   "SICAL": {
@@ -41950,6 +44204,10 @@
     "Mar 2026": 46.27,
     "Jun 2026": 42.63,
     "Sep 2026": 43.73
+   },
+   "liquidity": {
+    "adv_cr": 0.83,
+    "tier": "thin"
    }
   },
   "MANTRA": {
@@ -41981,6 +44239,10 @@
     "Mar 2026": 84.37,
     "Jun 2026": 84.85,
     "Sep 2026": 80.24
+   },
+   "liquidity": {
+    "adv_cr": 0.19,
+    "tier": "thin"
    }
   },
   "JAYSHREE": {
@@ -42012,6 +44274,10 @@
     "Mar 2026": 7765.5,
     "Jun 2026": 8226.5,
     "Sep 2026": 6186.0
+   },
+   "liquidity": {
+    "adv_cr": 8.39,
+    "tier": "easy"
    }
   },
   "ATUL": {
@@ -42039,6 +44305,10 @@
     "Mar 2026": 6368.5,
     "Jun 2026": 6464.5,
     "Sep 2026": 5915.5
+   },
+   "liquidity": {
+    "adv_cr": 21.69,
+    "tier": "easy"
    }
   },
   "THIRUMALCHM": {
@@ -42070,6 +44340,10 @@
     "Mar 2026": 153.61,
     "Jun 2026": 179.81,
     "Sep 2026": 171.11
+   },
+   "liquidity": {
+    "adv_cr": 17.94,
+    "tier": "easy"
    }
   },
   "DLINK": {
@@ -42094,6 +44368,10 @@
     "Mar 2026": 17.29,
     "Jun 2026": 29.76,
     "Sep 2026": 38.08
+   },
+   "liquidity": {
+    "adv_cr": 5.33,
+    "tier": "easy"
    }
   },
   "KAMOPAINTS": {
@@ -42115,6 +44393,10 @@
     "Mar 2026": 3.64,
     "Jun 2026": 5.05,
     "Sep 2026": 4.14
+   },
+   "liquidity": {
+    "adv_cr": 0.09,
+    "tier": "thin"
    }
   },
   "ACETEC": {
@@ -42146,6 +44428,10 @@
     "Mar 2026": 19.24,
     "Jun 2026": 38.8,
     "Sep 2026": 57.45
+   },
+   "liquidity": {
+    "adv_cr": 107.93,
+    "tier": "easy"
    }
   },
   "NAMAN": {
@@ -42177,6 +44463,10 @@
     "Mar 2026": 194.1,
     "Jun 2026": 340.05,
     "Sep 2026": 456.05
+   },
+   "liquidity": {
+    "adv_cr": 16.91,
+    "tier": "easy"
    }
   },
   "STYRENIX": {
@@ -42204,6 +44494,10 @@
     "Mar 2026": 1798.0,
     "Jun 2026": 2297.8,
     "Sep 2026": 2015.5
+   },
+   "liquidity": {
+    "adv_cr": 6.16,
+    "tier": "easy"
    }
   },
   "ONDOOR": {
@@ -42235,6 +44529,10 @@
     "Mar 2026": 2558.6,
     "Jun 2026": 3526.2,
     "Sep 2026": 3279.4
+   },
+   "liquidity": {
+    "adv_cr": 213.72,
+    "tier": "easy"
    }
   },
   "SMLMAH": {
@@ -42262,6 +44560,10 @@
     "Mar 2026": 3780.7,
     "Jun 2026": 4098.0,
     "Sep 2026": 6578.0
+   },
+   "liquidity": {
+    "adv_cr": 36.37,
+    "tier": "easy"
    }
   },
   "AXISCADES": {
@@ -42289,6 +44591,10 @@
     "Mar 2026": 1514.4,
     "Jun 2026": 1703.4,
     "Sep 2026": 2231.2
+   },
+   "liquidity": {
+    "adv_cr": 41.28,
+    "tier": "easy"
    }
   },
   "STYLAMIND": {
@@ -42316,6 +44622,10 @@
     "Mar 2026": 2164.0,
     "Jun 2026": 3248.3,
     "Sep 2026": 3308.7
+   },
+   "liquidity": {
+    "adv_cr": 11.88,
+    "tier": "easy"
    }
   },
   "ANONDITA": {
@@ -42347,6 +44657,10 @@
     "Mar 2026": 111.51,
     "Jun 2026": 195.12,
     "Sep 2026": 665.35
+   },
+   "liquidity": {
+    "adv_cr": 101.03,
+    "tier": "easy"
    }
   },
   "SOLARWORLD": {
@@ -42358,6 +44672,10 @@
     "Mar 2026": 143.07,
     "Jun 2026": 183.36,
     "Sep 2026": 129.28
+   },
+   "liquidity": {
+    "adv_cr": 13.04,
+    "tier": "easy"
    }
   },
   "21STCENMGM": {
@@ -42385,6 +44703,10 @@
     "Mar 2026": 28.91,
     "Jun 2026": 32.39,
     "Sep 2026": 38.67
+   },
+   "liquidity": {
+    "adv_cr": 0.06,
+    "tier": "thin"
    }
   },
   "ATULAUTO": {
@@ -42412,6 +44734,10 @@
     "Mar 2026": 382.2,
     "Jun 2026": 481.8,
     "Sep 2026": 448.15
+   },
+   "liquidity": {
+    "adv_cr": 3.26,
+    "tier": "moderate"
    }
   },
   "EXATO": {
@@ -42447,6 +44773,10 @@
     "Mar 2026": 175.36,
     "Jun 2026": 229.26,
     "Sep 2026": 204.32
+   },
+   "liquidity": {
+    "adv_cr": 7.13,
+    "tier": "easy"
    }
   },
   "IWARE": {
@@ -42478,6 +44808,10 @@
     "Mar 2026": 64.86,
     "Jun 2026": 101.29,
     "Sep 2026": 70.56
+   },
+   "liquidity": {
+    "adv_cr": 13.06,
+    "tier": "easy"
    }
   },
   "MHRIL": {
@@ -42505,6 +44839,10 @@
     "Mar 2026": 226.2,
     "Jun 2026": 238.06,
     "Sep 2026": 194.25
+   },
+   "liquidity": {
+    "adv_cr": 4.66,
+    "tier": "moderate"
    }
   },
   "ZAGGLE": {
@@ -42524,6 +44862,10 @@
     "Mar 2026": 187.47,
     "Jun 2026": 206.81,
     "Sep 2026": 173.18
+   },
+   "liquidity": {
+    "adv_cr": 24.55,
+    "tier": "easy"
    }
   },
   "REPRO": {
@@ -42551,6 +44893,10 @@
     "Mar 2026": 311.25,
     "Jun 2026": 371.0,
     "Sep 2026": 318.6
+   },
+   "liquidity": {
+    "adv_cr": 0.76,
+    "tier": "thin"
    }
   },
   "PATELENG": {
@@ -42578,6 +44924,10 @@
     "Mar 2026": 22.2,
     "Jun 2026": 34.93,
     "Sep 2026": 26.45
+   },
+   "liquidity": {
+    "adv_cr": 10.01,
+    "tier": "easy"
    }
   },
   "SIYSIL": {
@@ -42605,6 +44955,10 @@
     "Mar 2026": 435.8,
     "Jun 2026": 638.15,
     "Sep 2026": 539.95
+   },
+   "liquidity": {
+    "adv_cr": 1.76,
+    "tier": "moderate"
    }
   },
   "TECHD": {
@@ -42636,6 +44990,10 @@
     "Mar 2026": 1428.8,
     "Jun 2026": 1753.2,
     "Sep 2026": 2269.2
+   },
+   "liquidity": {
+    "adv_cr": 9.06,
+    "tier": "easy"
    }
   },
   "SPMLINFRA": {
@@ -42663,6 +45021,10 @@
     "Mar 2026": 153.73,
     "Jun 2026": 196.82,
     "Sep 2026": 161.02
+   },
+   "liquidity": {
+    "adv_cr": 4.25,
+    "tier": "moderate"
    }
   },
   "SATTRIX": {
@@ -42685,6 +45047,10 @@
     "Mar 2026": 120.87,
     "Jun 2026": 184.43,
     "Sep 2026": 171.1
+   },
+   "liquidity": {
+    "adv_cr": 0.6,
+    "tier": "thin"
    }
   },
   "MAHAMAYA": {
@@ -42720,6 +45086,10 @@
     "Mar 2026": 132.78,
     "Jun 2026": 164.12,
     "Sep 2026": 127.58
+   },
+   "liquidity": {
+    "adv_cr": 0.07,
+    "tier": "thin"
    }
   },
   "GARFIBRES": {
@@ -42747,6 +45117,10 @@
     "Mar 2026": 606.25,
     "Jun 2026": 765.65,
     "Sep 2026": 770.85
+   },
+   "liquidity": {
+    "adv_cr": 3.33,
+    "tier": "moderate"
    }
   },
   "BENARESHOT": {
@@ -42767,6 +45141,10 @@
     "Mar 2026": 24.18,
     "Jun 2026": 38.26,
     "Sep 2026": 37.06
+   },
+   "liquidity": {
+    "adv_cr": 0.19,
+    "tier": "thin"
    }
   },
   "SILINV": {
@@ -42794,6 +45172,10 @@
     "Mar 2026": 381.55,
     "Jun 2026": 419.75,
     "Sep 2026": 431.45
+   },
+   "liquidity": {
+    "adv_cr": 0.22,
+    "tier": "thin"
    }
   },
   "TRANSWORLD": {
@@ -42808,6 +45190,10 @@
     "Mar 2026": 115.05,
     "Jun 2026": 179.84,
     "Sep 2026": 179.84
+   },
+   "liquidity": {
+    "adv_cr": 1.49,
+    "tier": "moderate"
    }
   },
   "VSCL": {
@@ -42839,6 +45225,10 @@
     "Mar 2026": 3956.8,
     "Jun 2026": 4380.7,
     "Sep 2026": 3801.4
+   },
+   "liquidity": {
+    "adv_cr": 199.78,
+    "tier": "easy"
    }
   },
   "NSEUNLISTED": {
@@ -42870,6 +45260,10 @@
     "Mar 2026": 4375.5,
     "Jun 2026": 4506.7,
     "Sep 2026": 4355.0
+   },
+   "liquidity": {
+    "adv_cr": 24.26,
+    "tier": "easy"
    }
   },
   "VSTIND": {
@@ -42897,6 +45291,10 @@
     "Mar 2026": 200.07,
     "Jun 2026": 260.3,
     "Sep 2026": 203.16
+   },
+   "liquidity": {
+    "adv_cr": 2.21,
+    "tier": "moderate"
    }
   },
   "3M": {
@@ -42928,6 +45326,10 @@
     "Mar 2026": 1540.0,
     "Jun 2026": 1337.0,
     "Sep 2026": 1158.1
+   },
+   "liquidity": {
+    "adv_cr": 32.14,
+    "tier": "easy"
    }
   },
   "TSFINV": {
@@ -42955,6 +45357,10 @@
     "Mar 2026": 337.65,
     "Jun 2026": 440.15,
     "Sep 2026": 417.15
+   },
+   "liquidity": {
+    "adv_cr": 3.5,
+    "tier": "moderate"
    }
   },
   "HORIZONIND": {
@@ -42962,6 +45368,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 50.28
+   },
+   "liquidity": {
+    "adv_cr": 16.72,
+    "tier": "easy"
    }
   },
   "BLUEDART": {
@@ -42989,6 +45399,10 @@
     "Mar 2026": 4747.0,
     "Jun 2026": 4864.8,
     "Sep 2026": 4629.0
+   },
+   "liquidity": {
+    "adv_cr": 5.37,
+    "tier": "easy"
    }
   },
   "BHAGCHEM": {
@@ -43015,6 +45429,10 @@
     "Mar 2026": 171.47,
     "Jun 2026": 291.05,
     "Sep 2026": 238.55
+   },
+   "liquidity": {
+    "adv_cr": 2.13,
+    "tier": "moderate"
    }
   },
   "ADVANIHOTR": {
@@ -43042,6 +45460,10 @@
     "Mar 2026": 47.1,
     "Jun 2026": 53.19,
     "Sep 2026": 48.01
+   },
+   "liquidity": {
+    "adv_cr": 0.11,
+    "tier": "thin"
    }
   },
   "BFUTILITIE": {
@@ -43069,6 +45491,10 @@
     "Mar 2026": 733.05,
     "Jun 2026": 608.5,
     "Sep 2026": 507.75
+   },
+   "liquidity": {
+    "adv_cr": 12.16,
+    "tier": "easy"
    }
   },
   "MANORG": {
@@ -43095,6 +45521,10 @@
     "Mar 2026": 367.05,
     "Jun 2026": 565.3,
     "Sep 2026": 452.25
+   },
+   "liquidity": {
+    "adv_cr": 0.28,
+    "tier": "thin"
    }
   },
   "DYNAMATECH": {
@@ -43122,6 +45552,10 @@
     "Mar 2026": 9010.0,
     "Jun 2026": 10393.0,
     "Sep 2026": 13611.0
+   },
+   "liquidity": {
+    "adv_cr": 27.96,
+    "tier": "easy"
    }
   },
   "TIIL": {
@@ -43149,6 +45583,10 @@
     "Mar 2026": 2188.1,
     "Jun 2026": 2564.9,
     "Sep 2026": 2900.9
+   },
+   "liquidity": {
+    "adv_cr": 8.62,
+    "tier": "easy"
    }
   },
   "IIFLCAPS": {
@@ -43176,6 +45614,10 @@
     "Mar 2026": 244.15,
     "Jun 2026": 338.15,
     "Sep 2026": 346.0
+   },
+   "liquidity": {
+    "adv_cr": 50.5,
+    "tier": "easy"
    }
   },
   "ANUP": {
@@ -43203,6 +45645,10 @@
     "Mar 2026": 1603.7,
     "Jun 2026": 2331.3,
     "Sep 2026": 1596.3
+   },
+   "liquidity": {
+    "adv_cr": 10.28,
+    "tier": "easy"
    }
   },
   "ALLTIME": {
@@ -43214,6 +45660,10 @@
     "Mar 2026": 187.57,
     "Jun 2026": 236.02,
     "Sep 2026": 194.0
+   },
+   "liquidity": {
+    "adv_cr": 1.54,
+    "tier": "moderate"
    }
   },
   "AFCOM": {
@@ -43243,6 +45693,10 @@
     "Mar 2026": 320.35,
     "Jun 2026": 408.2,
     "Sep 2026": 411.15
+   },
+   "liquidity": {
+    "adv_cr": 12.86,
+    "tier": "easy"
    }
   },
   "SEJALLTD": {
@@ -43270,6 +45724,10 @@
     "Mar 2026": 422.15,
     "Jun 2026": 766.65,
     "Sep 2026": 674.0
+   },
+   "liquidity": {
+    "adv_cr": 5.13,
+    "tier": "easy"
    }
   },
   "PARACABLES": {
@@ -43297,6 +45755,10 @@
     "Mar 2026": 28.56,
     "Jun 2026": 69.02,
     "Sep 2026": 56.36
+   },
+   "liquidity": {
+    "adv_cr": 22.27,
+    "tier": "easy"
    }
   },
   "AYE": {
@@ -43306,6 +45768,10 @@
     "Mar 2026": 95.13,
     "Jun 2026": 173.7,
     "Sep 2026": 155.89
+   },
+   "liquidity": {
+    "adv_cr": 12.51,
+    "tier": "easy"
    }
   },
   "MBEL": {
@@ -43317,6 +45783,10 @@
     "Mar 2026": 226.45,
     "Jun 2026": 310.65,
     "Sep 2026": 249.0
+   },
+   "liquidity": {
+    "adv_cr": 23.6,
+    "tier": "easy"
    }
   },
   "HGINFRA": {
@@ -43344,6 +45814,10 @@
     "Mar 2026": 431.5,
     "Jun 2026": 570.65,
     "Sep 2026": 432.75
+   },
+   "liquidity": {
+    "adv_cr": 26.78,
+    "tier": "easy"
    }
   },
   "DHABRIYA": {
@@ -43351,6 +45825,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 576.7
+   },
+   "liquidity": {
+    "adv_cr": 1.13,
+    "tier": "moderate"
    }
   },
   "HINDWAREAP": {
@@ -43378,6 +45856,10 @@
     "Mar 2026": 174.83,
     "Jun 2026": 260.18,
     "Sep 2026": 169.97
+   },
+   "liquidity": {
+    "adv_cr": 2.46,
+    "tier": "moderate"
    }
   },
   "JARO": {
@@ -43389,6 +45871,10 @@
     "Mar 2026": 387.4,
     "Jun 2026": 496.55,
     "Sep 2026": 420.1
+   },
+   "liquidity": {
+    "adv_cr": 12.74,
+    "tier": "easy"
    }
   },
   "MEIL": {
@@ -43400,6 +45886,10 @@
     "Mar 2026": 208.54,
     "Jun 2026": 313.58,
     "Sep 2026": 264.85
+   },
+   "liquidity": {
+    "adv_cr": 2.1,
+    "tier": "moderate"
    }
   },
   "DCMSRIND": {
@@ -43426,6 +45916,10 @@
     "Mar 2026": 34.28,
     "Jun 2026": 37.72,
     "Sep 2026": 39.57
+   },
+   "liquidity": {
+    "adv_cr": 15.46,
+    "tier": "easy"
    }
   },
   "RUPA": {
@@ -43453,6 +45947,10 @@
     "Mar 2026": 110.68,
     "Jun 2026": 169.02,
     "Sep 2026": 130.52
+   },
+   "liquidity": {
+    "adv_cr": 1.86,
+    "tier": "moderate"
    }
   },
   "IGCL": {
@@ -43464,6 +45962,10 @@
     "Mar 2026": 58.46,
     "Jun 2026": 61.92,
     "Sep 2026": 56.8
+   },
+   "liquidity": {
+    "adv_cr": 1.02,
+    "tier": "moderate"
    }
   },
   "SUVEN": {
@@ -43491,6 +45993,10 @@
     "Mar 2026": 131.7,
     "Jun 2026": 280.65,
     "Sep 2026": 320.2
+   },
+   "liquidity": {
+    "adv_cr": 16.06,
+    "tier": "easy"
    }
   },
   "TTKHLTCARE": {
@@ -43518,6 +46024,10 @@
     "Mar 2026": 739.6,
     "Jun 2026": 916.35,
     "Sep 2026": 1023.0
+   },
+   "liquidity": {
+    "adv_cr": 4.99,
+    "tier": "moderate"
    }
   },
   "TIL": {
@@ -43532,6 +46042,10 @@
     "Mar 2026": 163.56,
     "Jun 2026": 204.71,
     "Sep 2026": 232.5
+   },
+   "liquidity": {
+    "adv_cr": 25.22,
+    "tier": "easy"
    }
   },
   "ADOR": {
@@ -43559,6 +46073,10 @@
     "Mar 2026": 878.0,
     "Jun 2026": 1269.2,
     "Sep 2026": 1591.8
+   },
+   "liquidity": {
+    "adv_cr": 3.74,
+    "tier": "moderate"
    }
   },
   "AVANTEL": {
@@ -43574,6 +46092,10 @@
     "Mar 2026": 126.56,
     "Jun 2026": 179.12,
     "Sep 2026": 154.06
+   },
+   "liquidity": {
+    "adv_cr": 28.78,
+    "tier": "easy"
    }
   },
   "GUFICBIO": {
@@ -43601,6 +46123,10 @@
     "Mar 2026": 273.8,
     "Jun 2026": 407.05,
     "Sep 2026": 432.0
+   },
+   "liquidity": {
+    "adv_cr": 4.48,
+    "tier": "moderate"
    }
   },
   "KALYANICAST": {
@@ -43631,6 +46157,10 @@
     "Mar 2026": 197.56,
     "Jun 2026": 254.0,
     "Sep 2026": 311.7
+   },
+   "liquidity": {
+    "adv_cr": 5.08,
+    "tier": "easy"
    }
   },
   "AARVI": {
@@ -43658,6 +46188,10 @@
     "Mar 2026": 120.69,
     "Jun 2026": 145.43,
     "Sep 2026": 136.83
+   },
+   "liquidity": {
+    "adv_cr": 0.1,
+    "tier": "thin"
    }
   },
   "KHADIM": {
@@ -43674,6 +46208,10 @@
     "Mar 2026": 78.59,
     "Jun 2026": 108.41,
     "Sep 2026": 108.41
+   },
+   "liquidity": {
+    "adv_cr": 0.71,
+    "tier": "thin"
    }
   },
   "CHOICEIN": {
@@ -43698,6 +46236,10 @@
     "Mar 2026": 610.1,
     "Jun 2026": 753.2,
     "Sep 2026": 726.25
+   },
+   "liquidity": {
+    "adv_cr": 40.59,
+    "tier": "easy"
    }
   },
   "IKAB": {
@@ -43729,6 +46271,10 @@
     "Mar 2026": 205.55,
     "Jun 2026": 304.0,
     "Sep 2026": 300.2
+   },
+   "liquidity": {
+    "adv_cr": 4.73,
+    "tier": "moderate"
    }
   },
   "SANGAMIND": {
@@ -43756,6 +46302,10 @@
     "Mar 2026": 414.7,
     "Jun 2026": 544.25,
     "Sep 2026": 626.9
+   },
+   "liquidity": {
+    "adv_cr": 4.92,
+    "tier": "moderate"
    }
   },
   "IBULLSLTD": {
@@ -43783,6 +46333,10 @@
     "Mar 2026": 9.14,
     "Jun 2026": 18.45,
     "Sep 2026": 29.61
+   },
+   "liquidity": {
+    "adv_cr": 58.2,
+    "tier": "easy"
    }
   },
   "DIAMONDYD": {
@@ -43810,6 +46364,10 @@
     "Mar 2026": 1012.0,
     "Jun 2026": 1150.6,
     "Sep 2026": 1108.5
+   },
+   "liquidity": {
+    "adv_cr": 2.13,
+    "tier": "moderate"
    }
   },
   "MVELECTRO": {
@@ -43817,6 +46375,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 818.15
+   },
+   "liquidity": {
+    "adv_cr": 178.09,
+    "tier": "easy"
    }
   },
   "INDOSTAR": {
@@ -43844,6 +46406,10 @@
     "Mar 2026": 189.75,
     "Jun 2026": 251.79,
     "Sep 2026": 213.54
+   },
+   "liquidity": {
+    "adv_cr": 3.32,
+    "tier": "moderate"
    }
   },
   "RPTECH": {
@@ -43861,6 +46427,10 @@
     "Mar 2026": 337.9,
     "Jun 2026": 773.75,
     "Sep 2026": 953.5
+   },
+   "liquidity": {
+    "adv_cr": 29.14,
+    "tier": "easy"
    }
   },
   "SUBAMPAPER": {
@@ -43892,6 +46462,10 @@
     "Mar 2026": 140.3,
     "Jun 2026": 265.7,
     "Sep 2026": 245.5
+   },
+   "liquidity": {
+    "adv_cr": 6.55,
+    "tier": "easy"
    }
   },
   "BOMDYEING": {
@@ -43919,6 +46493,10 @@
     "Mar 2026": 92.71,
     "Jun 2026": 132.71,
     "Sep 2026": 105.62
+   },
+   "liquidity": {
+    "adv_cr": 8.06,
+    "tier": "easy"
    }
   },
   "KOPRAN": {
@@ -43946,6 +46524,10 @@
     "Mar 2026": 108.04,
     "Jun 2026": 206.27,
     "Sep 2026": 278.32
+   },
+   "liquidity": {
+    "adv_cr": 37.56,
+    "tier": "easy"
    }
   },
   "IRIS": {
@@ -43972,6 +46554,10 @@
     "Mar 2026": 210.91,
     "Jun 2026": 263.45,
     "Sep 2026": 223.38
+   },
+   "liquidity": {
+    "adv_cr": 0.36,
+    "tier": "thin"
    }
   },
   "M3GLOBAL": {
@@ -43991,6 +46577,10 @@
     "Mar 2026": 79.08,
     "Jun 2026": 87.62,
     "Sep 2026": 83.9
+   },
+   "liquidity": {
+    "adv_cr": 4.3,
+    "tier": "moderate"
    }
   },
   "VALIANT": {
@@ -44002,6 +46592,10 @@
    "sector": "Pharma",
    "prices": {
     "Sep 2026": 1404.5
+   },
+   "liquidity": {
+    "adv_cr": 17.5,
+    "tier": "easy"
    }
   },
   "HNDFDS": {
@@ -44029,6 +46623,10 @@
     "Mar 2026": 509.35,
     "Jun 2026": 556.0,
     "Sep 2026": 574.75
+   },
+   "liquidity": {
+    "adv_cr": 3.38,
+    "tier": "moderate"
    }
   },
   "MODINATURAL": {
@@ -44072,6 +46670,10 @@
     "Mar 2026": 233.75,
     "Jun 2026": 234.9,
     "Sep 2026": 279.9
+   },
+   "liquidity": {
+    "adv_cr": 104.58,
+    "tier": "easy"
    }
   },
   "BRAHMVIRAT": {
@@ -44099,6 +46701,10 @@
     "Mar 2026": 116.1,
     "Jun 2026": 118.71,
     "Sep 2026": 126.1
+   },
+   "liquidity": {
+    "adv_cr": 4.46,
+    "tier": "moderate"
    }
   },
   "SHILPAMED": {
@@ -44126,6 +46732,10 @@
     "Mar 2026": 348.9,
     "Jun 2026": 598.4,
     "Sep 2026": 1047.2
+   },
+   "liquidity": {
+    "adv_cr": 80.23,
+    "tier": "easy"
    }
   },
   "PANACEABIO": {
@@ -44153,6 +46763,10 @@
     "Mar 2026": 296.05,
     "Jun 2026": 565.85,
     "Sep 2026": 366.0
+   },
+   "liquidity": {
+    "adv_cr": 3.36,
+    "tier": "moderate"
    }
   },
   "ZEEMEDIA": {
@@ -44180,6 +46794,10 @@
     "Mar 2026": 9.31,
     "Jun 2026": 8.52,
     "Sep 2026": 7.21
+   },
+   "liquidity": {
+    "adv_cr": 2.58,
+    "tier": "moderate"
    }
   },
   "WIPRO": {
@@ -44207,6 +46825,10 @@
     "Mar 2026": 187.64,
     "Jun 2026": 170.39,
     "Sep 2026": 158.5
+   },
+   "liquidity": {
+    "adv_cr": 328.66,
+    "tier": "easy"
    }
   },
   "RELIANCE": {
@@ -44234,6 +46856,10 @@
     "Mar 2026": 1343.9,
     "Jun 2026": 1293.9,
     "Sep 2026": 1187.0
+   },
+   "liquidity": {
+    "adv_cr": 2169.99,
+    "tier": "easy"
    }
   },
   "JIOFIN": {
@@ -44253,6 +46879,10 @@
     "Mar 2026": 224.1,
     "Jun 2026": 236.44,
     "Sep 2026": 216.88
+   },
+   "liquidity": {
+    "adv_cr": 285.98,
+    "tier": "easy"
    }
   },
   "SUNDRMFAST": {
@@ -44280,6 +46910,10 @@
     "Mar 2026": 749.05,
     "Jun 2026": 934.15,
     "Sep 2026": 1139.3
+   },
+   "liquidity": {
+    "adv_cr": 18.04,
+    "tier": "easy"
    }
   },
   "TVSHLTD": {
@@ -44307,6 +46941,10 @@
     "Mar 2026": 13957.0,
     "Jun 2026": 13678.0,
     "Sep 2026": 12107.0
+   },
+   "liquidity": {
+    "adv_cr": 9.46,
+    "tier": "easy"
    }
   },
   "RAMCOCEM": {
@@ -44334,6 +46972,10 @@
     "Mar 2026": 920.1,
     "Jun 2026": 929.95,
     "Sep 2026": 845.55
+   },
+   "liquidity": {
+    "adv_cr": 15.93,
+    "tier": "easy"
    }
   },
   "SUNCLAY": {
@@ -44351,6 +46993,10 @@
     "Mar 2026": 1192.2,
     "Jun 2026": 1357.4,
     "Sep 2026": 1228.9
+   },
+   "liquidity": {
+    "adv_cr": 1.36,
+    "tier": "moderate"
    }
   },
   "RAJPALAYAM": {
@@ -44359,6 +47005,10 @@
    "prices": {
     "Jun 2026": 843.05,
     "Sep 2026": 749.15
+   },
+   "liquidity": {
+    "adv_cr": 0.13,
+    "tier": "thin"
    }
   },
   "KCP": {
@@ -44386,6 +47036,10 @@
     "Mar 2026": 125.6,
     "Jun 2026": 169.49,
     "Sep 2026": 154.15
+   },
+   "liquidity": {
+    "adv_cr": 1.64,
+    "tier": "moderate"
    }
   },
   "IPRINGLTD": {
@@ -44393,6 +47047,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 145.03
+   },
+   "liquidity": {
+    "adv_cr": 0.03,
+    "tier": "thin"
    }
   },
   "HDFCBANK": {
@@ -44420,6 +47078,10 @@
     "Mar 2026": 731.55,
     "Jun 2026": 797.95,
     "Sep 2026": 708.7
+   },
+   "liquidity": {
+    "adv_cr": 2686.77,
+    "tier": "easy"
    }
   },
   "ICICIBANK": {
@@ -44447,6 +47109,10 @@
     "Mar 2026": 1205.9,
     "Jun 2026": 1375.2,
     "Sep 2026": 1321.7
+   },
+   "liquidity": {
+    "adv_cr": 2035.7,
+    "tier": "easy"
    }
   },
   "BHARTIARTL": {
@@ -44474,6 +47140,10 @@
     "Mar 2026": 1782.4,
     "Jun 2026": 1852.0,
     "Sep 2026": 1757.0
+   },
+   "liquidity": {
+    "adv_cr": 1507.78,
+    "tier": "easy"
    }
   },
   "DIVISLAB": {
@@ -44501,6 +47171,10 @@
     "Mar 2026": 5947.0,
     "Jun 2026": 6579.0,
     "Sep 2026": 9291.5
+   },
+   "liquidity": {
+    "adv_cr": 696.05,
+    "tier": "easy"
    }
   },
   "LT": {
@@ -44528,6 +47202,10 @@
     "Mar 2026": 3504.1,
     "Jun 2026": 4143.4,
     "Sep 2026": 3760.0
+   },
+   "liquidity": {
+    "adv_cr": 752.56,
+    "tier": "easy"
    }
   },
   "M&M": {
@@ -44555,6 +47233,10 @@
     "Mar 2026": 2954.7,
     "Jun 2026": 3068.8,
     "Sep 2026": 2950.0
+   },
+   "liquidity": {
+    "adv_cr": 813.48,
+    "tier": "easy"
    }
   },
   "AXISBANK": {
@@ -44582,6 +47264,10 @@
     "Mar 2026": 1161.3,
     "Jun 2026": 1345.7,
     "Sep 2026": 1226.0
+   },
+   "liquidity": {
+    "adv_cr": 920.55,
+    "tier": "easy"
    }
   },
   "HINDALCO": {
@@ -44609,6 +47295,10 @@
     "Mar 2026": 884.45,
     "Jun 2026": 956.6,
     "Sep 2026": 941.8
+   },
+   "liquidity": {
+    "adv_cr": 526.93,
+    "tier": "easy"
    }
   },
   "NTPC": {
@@ -44636,6 +47326,10 @@
     "Mar 2026": 370.65,
     "Jun 2026": 356.65,
     "Sep 2026": 322.75
+   },
+   "liquidity": {
+    "adv_cr": 296.44,
+    "tier": "easy"
    }
   },
   "POWERGRID": {
@@ -44663,6 +47357,10 @@
     "Mar 2026": 296.1,
     "Jun 2026": 286.3,
     "Sep 2026": 260.5
+   },
+   "liquidity": {
+    "adv_cr": 281.05,
+    "tier": "easy"
    }
   },
   "BEL": {
@@ -44690,6 +47388,10 @@
     "Mar 2026": 400.65,
     "Jun 2026": 411.8,
     "Sep 2026": 388.3
+   },
+   "liquidity": {
+    "adv_cr": 427.48,
+    "tier": "easy"
    }
   },
   "INDUSINDBK": {
@@ -44717,6 +47419,10 @@
     "Mar 2026": 752.45,
     "Jun 2026": 924.2,
     "Sep 2026": 901.4
+   },
+   "liquidity": {
+    "adv_cr": 287.81,
+    "tier": "easy"
    }
   },
   "PHOENIXLTD": {
@@ -44744,6 +47450,10 @@
     "Mar 2026": 1506.3,
     "Jun 2026": 1948.6,
     "Sep 2026": 1935.0
+   },
+   "liquidity": {
+    "adv_cr": 115.57,
+    "tier": "easy"
    }
   },
   "NAUKRI": {
@@ -44771,6 +47481,10 @@
     "Mar 2026": 967.7,
     "Jun 2026": 978.0,
     "Sep 2026": 1219.5
+   },
+   "liquidity": {
+    "adv_cr": 171.09,
+    "tier": "easy"
    }
   },
   "GODREJPROP": {
@@ -44798,6 +47512,10 @@
     "Mar 2026": 1471.3,
     "Jun 2026": 1866.6,
     "Sep 2026": 1628.5
+   },
+   "liquidity": {
+    "adv_cr": 128.48,
+    "tier": "easy"
    }
   },
   "BHARATFORG": {
@@ -44825,6 +47543,10 @@
     "Mar 2026": 1674.6,
     "Jun 2026": 2144.1,
     "Sep 2026": 1926.0
+   },
+   "liquidity": {
+    "adv_cr": 240.35,
+    "tier": "easy"
    }
   },
   "IRB": {
@@ -44852,6 +47574,10 @@
     "Mar 2026": 22.14,
     "Jun 2026": 21.42,
     "Sep 2026": 17.49
+   },
+   "liquidity": {
+    "adv_cr": 23.23,
+    "tier": "easy"
    }
   },
   "KOTAKBANK": {
@@ -44879,6 +47605,10 @@
     "Mar 2026": 353.4,
     "Jun 2026": 392.25,
     "Sep 2026": 417.0
+   },
+   "liquidity": {
+    "adv_cr": 939.67,
+    "tier": "easy"
    }
   },
   "SUNPHARMA": {
@@ -44906,6 +47636,10 @@
     "Mar 2026": 1757.2,
     "Jun 2026": 1862.5,
     "Sep 2026": 1816.6
+   },
+   "liquidity": {
+    "adv_cr": 357.03,
+    "tier": "easy"
    }
   },
   "ETERNAL": {
@@ -44933,6 +47667,10 @@
     "Mar 2026": 228.98,
     "Jun 2026": 264.6,
     "Sep 2026": 320.0
+   },
+   "liquidity": {
+    "adv_cr": 828.38,
+    "tier": "easy"
    }
   },
   "GLENMARK": {
@@ -44960,6 +47698,10 @@
     "Mar 2026": 2131.7,
     "Jun 2026": 2204.3,
     "Sep 2026": 2334.7
+   },
+   "liquidity": {
+    "adv_cr": 184.51,
+    "tier": "easy"
    }
   },
   "MCX": {
@@ -44987,6 +47729,10 @@
     "Mar 2026": 2389.4,
     "Jun 2026": 2837.2,
     "Sep 2026": 3300.4
+   },
+   "liquidity": {
+    "adv_cr": 752.11,
+    "tier": "easy"
    }
   },
   "INDIGO": {
@@ -45014,6 +47760,10 @@
     "Mar 2026": 3943.5,
     "Jun 2026": 5368.4,
     "Sep 2026": 4984.0
+   },
+   "liquidity": {
+    "adv_cr": 407.07,
+    "tier": "easy"
    }
   },
   "SHRIRAMFIN": {
@@ -45041,6 +47791,10 @@
     "Mar 2026": 872.1,
     "Jun 2026": 1042.15,
     "Sep 2026": 982.7
+   },
+   "liquidity": {
+    "adv_cr": 570.27,
+    "tier": "easy"
    }
   },
   "VBL": {
@@ -45068,6 +47822,10 @@
     "Mar 2026": 384.1,
     "Jun 2026": 507.55,
     "Sep 2026": 432.0
+   },
+   "liquidity": {
+    "adv_cr": 212.68,
+    "tier": "easy"
    }
   },
   "HEROMOTOCO": {
@@ -45095,6 +47853,10 @@
     "Mar 2026": 5063.0,
     "Jun 2026": 4794.3,
     "Sep 2026": 5241.0
+   },
+   "liquidity": {
+    "adv_cr": 332.13,
+    "tier": "easy"
    }
   },
   "CHOLAFIN": {
@@ -45122,6 +47884,10 @@
     "Mar 2026": 1354.7,
     "Jun 2026": 1789.8,
     "Sep 2026": 1620.0
+   },
+   "liquidity": {
+    "adv_cr": 305.18,
+    "tier": "easy"
    }
   },
   "APOLLOHOSP": {
@@ -45149,6 +47915,10 @@
     "Mar 2026": 7419.0,
     "Jun 2026": 8682.0,
     "Sep 2026": 8165.5
+   },
+   "liquidity": {
+    "adv_cr": 461.38,
+    "tier": "easy"
    }
   },
   "HDFCAMC": {
@@ -45176,6 +47946,10 @@
     "Mar 2026": 2216.4,
     "Jun 2026": 2653.2,
     "Sep 2026": 2280.7
+   },
+   "liquidity": {
+    "adv_cr": 197.66,
+    "tier": "easy"
    }
   },
   "ICICIGI": {
@@ -45203,6 +47977,10 @@
     "Mar 2026": 1710.6,
     "Jun 2026": 1741.7,
     "Sep 2026": 1590.0
+   },
+   "liquidity": {
+    "adv_cr": 128.9,
+    "tier": "easy"
    }
   },
   "SRF": {
@@ -45230,6 +48008,10 @@
     "Mar 2026": 2438.0,
     "Jun 2026": 2739.0,
     "Sep 2026": 2472.5
+   },
+   "liquidity": {
+    "adv_cr": 73.57,
+    "tier": "easy"
    }
   },
   "CIPLA": {
@@ -45257,6 +48039,10 @@
     "Mar 2026": 1224.2,
     "Jun 2026": 1465.4,
     "Sep 2026": 1346.0
+   },
+   "liquidity": {
+    "adv_cr": 200.26,
+    "tier": "easy"
    }
   },
   "360ONE": {
@@ -45284,6 +48070,10 @@
     "Mar 2026": 949.6,
     "Jun 2026": 1074.6,
     "Sep 2026": 1030.0
+   },
+   "liquidity": {
+    "adv_cr": 100.6,
+    "tier": "easy"
    }
   },
   "ADANIPORTS": {
@@ -45311,6 +48101,10 @@
     "Mar 2026": 1312.6,
     "Jun 2026": 1810.2,
     "Sep 2026": 1798.3
+   },
+   "liquidity": {
+    "adv_cr": 505.41,
+    "tier": "easy"
    }
   },
   "ITC": {
@@ -45338,6 +48132,10 @@
     "Mar 2026": 287.7,
     "Jun 2026": 286.95,
     "Sep 2026": 262.75
+   },
+   "liquidity": {
+    "adv_cr": 540.5,
+    "tier": "easy"
    }
   },
   "ADANIGREEN": {
@@ -45365,6 +48163,10 @@
     "Mar 2026": 806.9,
     "Jun 2026": 1492.2,
     "Sep 2026": 1278.0
+   },
+   "liquidity": {
+    "adv_cr": 349.64,
+    "tier": "easy"
    }
   },
   "ADANIENT": {
@@ -45392,6 +48194,10 @@
     "Mar 2026": 1758.8,
     "Jun 2026": 3036.0,
     "Sep 2026": 2903.4
+   },
+   "liquidity": {
+    "adv_cr": 410.28,
+    "tier": "easy"
    }
   },
   "ADANIPOWER": {
@@ -45419,6 +48225,10 @@
     "Mar 2026": 150.43,
     "Jun 2026": 223.77,
     "Sep 2026": 204.0
+   },
+   "liquidity": {
+    "adv_cr": 758.59,
+    "tier": "easy"
    }
   },
   "ADANIENSOL": {
@@ -45446,6 +48256,10 @@
     "Mar 2026": 934.9,
     "Jun 2026": 1491.4,
     "Sep 2026": 1314.6
+   },
+   "liquidity": {
+    "adv_cr": 264.36,
+    "tier": "easy"
    }
   },
   "GMRAIRPORT": {
@@ -45473,6 +48287,10 @@
     "Mar 2026": 84.75,
     "Jun 2026": 112.09,
     "Sep 2026": 95.15
+   },
+   "liquidity": {
+    "adv_cr": 142.91,
+    "tier": "easy"
    }
   },
   "JSWENERGY": {
@@ -45500,6 +48318,10 @@
     "Mar 2026": 471.6,
     "Jun 2026": 583.15,
     "Sep 2026": 494.7
+   },
+   "liquidity": {
+    "adv_cr": 105.76,
+    "tier": "easy"
    }
   },
   "PATANJALI": {
@@ -45527,6 +48349,10 @@
     "Mar 2026": 459.75,
     "Jun 2026": 411.05,
     "Sep 2026": 363.0
+   },
+   "liquidity": {
+    "adv_cr": 174.45,
+    "tier": "easy"
    }
   },
   "APLAPOLLO": {
@@ -45554,6 +48380,10 @@
     "Mar 2026": 1937.0,
     "Jun 2026": 1788.7,
     "Sep 2026": 2190.1
+   },
+   "liquidity": {
+    "adv_cr": 529.48,
+    "tier": "easy"
    }
   },
   "WELCORP": {
@@ -45581,6 +48411,10 @@
     "Mar 2026": 812.7,
     "Jun 2026": 1521.9,
     "Sep 2026": 2717.0
+   },
+   "liquidity": {
+    "adv_cr": 357.75,
+    "tier": "easy"
    }
   },
   "TIINDIA": {
@@ -45608,6 +48442,10 @@
     "Mar 2026": 2517.3,
     "Jun 2026": 3029.3,
     "Sep 2026": 2375.0
+   },
+   "liquidity": {
+    "adv_cr": 98.68,
+    "tier": "easy"
    }
   },
   "AUBANK": {
@@ -45635,6 +48473,10 @@
     "Mar 2026": 842.7,
     "Jun 2026": 1037.05,
     "Sep 2026": 1010.3
+   },
+   "liquidity": {
+    "adv_cr": 198.94,
+    "tier": "easy"
    }
   },
   "MFSL": {
@@ -45662,6 +48504,10 @@
     "Mar 2026": 1490.7,
     "Jun 2026": 1584.0,
     "Sep 2026": 1373.4
+   },
+   "liquidity": {
+    "adv_cr": 161.9,
+    "tier": "easy"
    }
   },
   "MANAPPURAM": {
@@ -45689,6 +48535,10 @@
     "Mar 2026": 251.1,
     "Jun 2026": 324.2,
     "Sep 2026": 315.85
+   },
+   "liquidity": {
+    "adv_cr": 181.68,
+    "tier": "easy"
    }
   },
   "AEGISLOG": {
@@ -45716,6 +48566,10 @@
     "Mar 2026": 598.65,
     "Jun 2026": 1173.95,
     "Sep 2026": 1380.1
+   },
+   "liquidity": {
+    "adv_cr": 159.52,
+    "tier": "easy"
    }
   },
   "HFCL": {
@@ -45732,6 +48586,10 @@
     "Mar 2026": 67.86,
     "Jun 2026": 212.85,
     "Sep 2026": 226.27
+   },
+   "liquidity": {
+    "adv_cr": 493.76,
+    "tier": "easy"
    }
   },
   "GRANULES": {
@@ -45759,6 +48617,10 @@
     "Mar 2026": 620.4,
     "Jun 2026": 813.25,
     "Sep 2026": 846.55
+   },
+   "liquidity": {
+    "adv_cr": 111.87,
+    "tier": "easy"
    }
   },
   "LALPATHLAB": {
@@ -45786,6 +48648,10 @@
     "Mar 2026": 1312.1,
     "Jun 2026": 1646.2,
     "Sep 2026": 1987.0
+   },
+   "liquidity": {
+    "adv_cr": 66.47,
+    "tier": "easy"
    }
   },
   "RBLBANK": {
@@ -45813,6 +48679,10 @@
     "Mar 2026": 289.75,
     "Jun 2026": 369.05,
     "Sep 2026": 403.35
+   },
+   "liquidity": {
+    "adv_cr": 177.74,
+    "tier": "easy"
    }
   },
   "KEI": {
@@ -45840,6 +48710,10 @@
     "Mar 2026": 4038.0,
     "Jun 2026": 5427.5,
     "Sep 2026": 4455.0
+   },
+   "liquidity": {
+    "adv_cr": 206.36,
+    "tier": "easy"
    }
   },
   "AVL": {
@@ -45854,6 +48728,10 @@
     "Mar 2026": 478.1,
     "Jun 2026": 658.15,
     "Sep 2026": 594.35
+   },
+   "liquidity": {
+    "adv_cr": 8.6,
+    "tier": "easy"
    }
   },
   "TI": {
@@ -45881,6 +48759,10 @@
     "Mar 2026": 416.15,
     "Jun 2026": 455.15,
     "Sep 2026": 540.65
+   },
+   "liquidity": {
+    "adv_cr": 43.79,
+    "tier": "easy"
    }
   },
   "ABCAPITAL": {
@@ -45908,6 +48790,10 @@
     "Mar 2026": 292.25,
     "Jun 2026": 391.95,
     "Sep 2026": 380.6
+   },
+   "liquidity": {
+    "adv_cr": 125.92,
+    "tier": "easy"
    }
   },
   "CRAFTSMAN": {
@@ -45935,6 +48821,10 @@
     "Mar 2026": 6977.0,
     "Jun 2026": 9460.0,
     "Sep 2026": 10417.0
+   },
+   "liquidity": {
+    "adv_cr": 56.08,
+    "tier": "easy"
    }
   },
   "PNBHOUSING": {
@@ -45962,6 +48852,10 @@
     "Mar 2026": 755.05,
     "Jun 2026": 1038.4,
     "Sep 2026": 1120.0
+   },
+   "liquidity": {
+    "adv_cr": 97.57,
+    "tier": "easy"
    }
   },
   "CEATLTD": {
@@ -45989,6 +48883,10 @@
     "Mar 2026": 3242.5,
     "Jun 2026": 3482.6,
     "Sep 2026": 3264.4
+   },
+   "liquidity": {
+    "adv_cr": 25.91,
+    "tier": "easy"
    }
   },
   "USHAMART": {
@@ -46016,6 +48914,10 @@
     "Mar 2026": 391.45,
     "Jun 2026": 496.9,
     "Sep 2026": 498.65
+   },
+   "liquidity": {
+    "adv_cr": 30.54,
+    "tier": "easy"
    }
   },
   "FIRSTCRY": {
@@ -46031,6 +48933,10 @@
     "Mar 2026": 208.34,
     "Jun 2026": 223.29,
     "Sep 2026": 179.94
+   },
+   "liquidity": {
+    "adv_cr": 125.4,
+    "tier": "easy"
    }
   },
   "CHOLAHLDNG": {
@@ -46058,6 +48964,10 @@
     "Mar 2026": 1365.3,
     "Jun 2026": 1656.9,
     "Sep 2026": 1386.2
+   },
+   "liquidity": {
+    "adv_cr": 23.53,
+    "tier": "easy"
    }
   },
   "BBOX": {
@@ -46085,6 +48995,10 @@
     "Mar 2026": 447.15,
     "Jun 2026": 947.2,
     "Sep 2026": 804.8
+   },
+   "liquidity": {
+    "adv_cr": 127.65,
+    "tier": "easy"
    }
   },
   "CENTURYPLY": {
@@ -46112,6 +49026,10 @@
     "Mar 2026": 701.5,
     "Jun 2026": 748.95,
     "Sep 2026": 681.85
+   },
+   "liquidity": {
+    "adv_cr": 6.74,
+    "tier": "easy"
    }
   },
   "SAGCEM": {
@@ -46139,6 +49057,10 @@
     "Mar 2026": 153.16,
     "Jun 2026": 178.2,
     "Sep 2026": 148.64
+   },
+   "liquidity": {
+    "adv_cr": 0.52,
+    "tier": "thin"
    }
   },
   "JSFB": {
@@ -46156,6 +49078,10 @@
     "Mar 2026": 360.15,
     "Jun 2026": 468.75,
     "Sep 2026": 489.3
+   },
+   "liquidity": {
+    "adv_cr": 30.54,
+    "tier": "easy"
    }
   },
   "LODHA": {
@@ -46183,6 +49109,10 @@
     "Mar 2026": 677.0,
     "Jun 2026": 955.25,
     "Sep 2026": 1135.0
+   },
+   "liquidity": {
+    "adv_cr": 196.94,
+    "tier": "easy"
    }
   },
   "MAXHEALTH": {
@@ -46210,6 +49140,10 @@
     "Mar 2026": 962.3,
     "Jun 2026": 1129.25,
     "Sep 2026": 929.8
+   },
+   "liquidity": {
+    "adv_cr": 325.14,
+    "tier": "easy"
    }
   },
   "NHPC": {
@@ -46237,6 +49171,10 @@
     "Mar 2026": 73.72,
     "Jun 2026": 81.33,
     "Sep 2026": 72.81
+   },
+   "liquidity": {
+    "adv_cr": 85.79,
+    "tier": "easy"
    }
   },
   "KALYANKJIL": {
@@ -46264,6 +49202,10 @@
     "Mar 2026": 375.9,
     "Jun 2026": 386.7,
     "Sep 2026": 553.15
+   },
+   "liquidity": {
+    "adv_cr": 648.54,
+    "tier": "easy"
    }
   },
   "HAVELLS": {
@@ -46291,6 +49233,10 @@
     "Mar 2026": 1190.6,
     "Jun 2026": 1159.3,
     "Sep 2026": 1016.0
+   },
+   "liquidity": {
+    "adv_cr": 102.96,
+    "tier": "easy"
    }
   },
   "AIAENG": {
@@ -46318,6 +49264,10 @@
     "Mar 2026": 3636.6,
     "Jun 2026": 5081.4,
     "Sep 2026": 3869.0
+   },
+   "liquidity": {
+    "adv_cr": 30.52,
+    "tier": "easy"
    }
   },
   "MRF": {
@@ -46345,6 +49295,10 @@
     "Mar 2026": 128495.0,
     "Jun 2026": 127820.0,
     "Sep 2026": 125280.0
+   },
+   "liquidity": {
+    "adv_cr": 47.56,
+    "tier": "easy"
    }
   },
   "PAGEIND": {
@@ -46372,6 +49326,10 @@
     "Mar 2026": 31775.0,
     "Jun 2026": 41370.0,
     "Sep 2026": 36385.0
+   },
+   "liquidity": {
+    "adv_cr": 107.45,
+    "tier": "easy"
    }
   },
   "THERMAX": {
@@ -46399,6 +49357,10 @@
     "Mar 2026": 3260.7,
     "Jun 2026": 5159.5,
     "Sep 2026": 3392.2
+   },
+   "liquidity": {
+    "adv_cr": 94.13,
+    "tier": "easy"
    }
   },
   "INDIAMART": {
@@ -46426,6 +49388,10 @@
     "Mar 2026": 1986.2,
     "Jun 2026": 1906.4,
     "Sep 2026": 1629.0
+   },
+   "liquidity": {
+    "adv_cr": 14.64,
+    "tier": "easy"
    }
   },
   "JYOTHYLAB": {
@@ -46453,6 +49419,10 @@
     "Mar 2026": 197.25,
     "Jun 2026": 191.67,
     "Sep 2026": 186.7
+   },
+   "liquidity": {
+    "adv_cr": 8.69,
+    "tier": "easy"
    }
   },
   "VMART": {
@@ -46480,6 +49450,10 @@
     "Mar 2026": 477.2,
     "Jun 2026": 779.05,
     "Sep 2026": 753.7
+   },
+   "liquidity": {
+    "adv_cr": 5.9,
+    "tier": "easy"
    }
   },
   "COHANCE": {
@@ -46507,6 +49481,10 @@
     "Mar 2026": 301.45,
     "Jun 2026": 456.15,
     "Sep 2026": 444.0
+   },
+   "liquidity": {
+    "adv_cr": 76.59,
+    "tier": "easy"
    }
   },
   "GMMPFAUDLR": {
@@ -46534,6 +49512,10 @@
     "Mar 2026": 793.0,
     "Jun 2026": 789.55,
     "Sep 2026": 1466.7
+   },
+   "liquidity": {
+    "adv_cr": 46.01,
+    "tier": "easy"
    }
   },
   "CHEMPLASTS": {
@@ -46561,6 +49543,10 @@
     "Mar 2026": 264.21,
     "Jun 2026": 198.04,
     "Sep 2026": 185.92
+   },
+   "liquidity": {
+    "adv_cr": 30.45,
+    "tier": "easy"
    }
   },
   "SAMMAANCAP": {
@@ -46588,6 +49574,10 @@
     "Mar 2026": 149.52,
     "Jun 2026": 173.62,
     "Sep 2026": 136.54
+   },
+   "liquidity": {
+    "adv_cr": 89.48,
+    "tier": "easy"
    }
   },
   "LENSKART": {
@@ -46598,6 +49588,10 @@
     "Mar 2026": 499.3,
     "Jun 2026": 514.95,
     "Sep 2026": 685.05
+   },
+   "liquidity": {
+    "adv_cr": 453.99,
+    "tier": "easy"
    }
   },
   "URBANCO": {
@@ -46609,6 +49603,10 @@
     "Mar 2026": 118.86,
     "Jun 2026": 131.33,
     "Sep 2026": 157.48
+   },
+   "liquidity": {
+    "adv_cr": 154.64,
+    "tier": "easy"
    }
   },
   "AEQUS": {
@@ -46619,6 +49617,10 @@
     "Mar 2026": 120.96,
     "Jun 2026": 234.65,
     "Sep 2026": 279.48
+   },
+   "liquidity": {
+    "adv_cr": 109.78,
+    "tier": "easy"
    }
   },
   "BLUESTONE": {
@@ -46630,6 +49632,10 @@
     "Mar 2026": 467.15,
     "Jun 2026": 545.85,
     "Sep 2026": 794.85
+   },
+   "liquidity": {
+    "adv_cr": 76.84,
+    "tier": "easy"
    }
   },
   "CLEANMAX": {
@@ -46639,6 +49645,10 @@
     "Mar 2026": 769.7,
     "Jun 2026": 1365.7,
     "Sep 2026": 1327.2
+   },
+   "liquidity": {
+    "adv_cr": 73.57,
+    "tier": "easy"
    }
   },
   "ARTEMISMED": {
@@ -46666,6 +49676,10 @@
     "Mar 2026": 205.51,
     "Jun 2026": 264.95,
     "Sep 2026": 345.55
+   },
+   "liquidity": {
+    "adv_cr": 20.7,
+    "tier": "easy"
    }
   },
   "JKTYRE": {
@@ -46693,6 +49707,10 @@
     "Mar 2026": 380.9,
     "Jun 2026": 394.05,
     "Sep 2026": 347.0
+   },
+   "liquidity": {
+    "adv_cr": 18.92,
+    "tier": "easy"
    }
   },
   "SHADOWFAX": {
@@ -46702,6 +49720,10 @@
     "Mar 2026": 114.87,
     "Jun 2026": 226.19,
     "Sep 2026": 280.25
+   },
+   "liquidity": {
+    "adv_cr": 128.6,
+    "tier": "easy"
    }
   },
   "HOMEFIRST": {
@@ -46729,6 +49751,10 @@
     "Mar 2026": 904.8,
     "Jun 2026": 1139.4,
     "Sep 2026": 1104.8
+   },
+   "liquidity": {
+    "adv_cr": 24.04,
+    "tier": "easy"
    }
   },
   "UJJIVANSFB": {
@@ -46756,6 +49782,10 @@
     "Mar 2026": 50.51,
     "Jun 2026": 59.05,
     "Sep 2026": 67.5
+   },
+   "liquidity": {
+    "adv_cr": 102.0,
+    "tier": "easy"
    }
   },
   "BLACKBUCK": {
@@ -46770,6 +49800,10 @@
     "Mar 2026": 576.9,
     "Jun 2026": 530.8,
     "Sep 2026": 607.9
+   },
+   "liquidity": {
+    "adv_cr": 32.82,
+    "tier": "easy"
    }
   },
   "NEPHROPLUS": {
@@ -46780,6 +49814,10 @@
     "Mar 2026": 506.85,
     "Jun 2026": 677.35,
     "Sep 2026": 659.75
+   },
+   "liquidity": {
+    "adv_cr": 21.57,
+    "tier": "easy"
    }
   },
   "PARAGMILK": {
@@ -46807,6 +49845,10 @@
     "Mar 2026": 179.86,
     "Jun 2026": 233.56,
     "Sep 2026": 271.65
+   },
+   "liquidity": {
+    "adv_cr": 86.13,
+    "tier": "easy"
    }
   },
   "TDPOWERSYS": {
@@ -46834,6 +49876,10 @@
     "Mar 2026": 851.35,
     "Jun 2026": 1238.3,
     "Sep 2026": 786.05
+   },
+   "liquidity": {
+    "adv_cr": 347.74,
+    "tier": "easy"
    }
   },
   "PVRINOX": {
@@ -46861,6 +49907,10 @@
     "Mar 2026": 918.6,
     "Jun 2026": 961.65,
     "Sep 2026": 1242.7
+   },
+   "liquidity": {
+    "adv_cr": 119.92,
+    "tier": "easy"
    }
   },
   "PGIL": {
@@ -46888,6 +49938,10 @@
     "Mar 2026": 1354.0,
     "Jun 2026": 2015.6,
     "Sep 2026": 1282.1
+   },
+   "liquidity": {
+    "adv_cr": 28.21,
+    "tier": "easy"
    }
   },
   "GRAVITA": {
@@ -46915,6 +49969,10 @@
     "Mar 2026": 1318.1,
     "Jun 2026": 1630.2,
     "Sep 2026": 1447.4
+   },
+   "liquidity": {
+    "adv_cr": 28.61,
+    "tier": "easy"
    }
   },
   "PRICOLLTD": {
@@ -46942,6 +50000,10 @@
     "Mar 2026": 513.9,
     "Jun 2026": 602.3,
     "Sep 2026": 747.6
+   },
+   "liquidity": {
+    "adv_cr": 42.0,
+    "tier": "easy"
    }
   },
   "GOKEX": {
@@ -46969,6 +50031,10 @@
     "Mar 2026": 580.2,
     "Jun 2026": 873.25,
     "Sep 2026": 687.8
+   },
+   "liquidity": {
+    "adv_cr": 41.6,
+    "tier": "easy"
    }
   },
   "NEWGEN": {
@@ -46996,6 +50062,10 @@
     "Mar 2026": 402.3,
     "Jun 2026": 471.55,
     "Sep 2026": 467.85
+   },
+   "liquidity": {
+    "adv_cr": 35.41,
+    "tier": "easy"
    }
   },
   "PRAJIND": {
@@ -47023,6 +50093,10 @@
     "Mar 2026": 318.05,
     "Jun 2026": 350.9,
     "Sep 2026": 305.85
+   },
+   "liquidity": {
+    "adv_cr": 38.77,
+    "tier": "easy"
    }
   },
   "ARVINDFASN": {
@@ -47050,6 +50124,10 @@
     "Mar 2026": 403.5,
     "Jun 2026": 470.95,
     "Sep 2026": 387.45
+   },
+   "liquidity": {
+    "adv_cr": 12.79,
+    "tier": "easy"
    }
   },
   "AURIONPRO": {
@@ -47077,6 +50155,10 @@
     "Mar 2026": 724.7,
     "Jun 2026": 857.2,
     "Sep 2026": 622.1
+   },
+   "liquidity": {
+    "adv_cr": 34.75,
+    "tier": "easy"
    }
   },
   "GANECOS": {
@@ -47104,6 +50186,10 @@
     "Mar 2026": 851.85,
     "Jun 2026": 903.95,
     "Sep 2026": 1000.6
+   },
+   "liquidity": {
+    "adv_cr": 7.68,
+    "tier": "easy"
    }
   },
   "SPANDANA": {
@@ -47131,6 +50217,10 @@
     "Mar 2026": 184.15,
     "Jun 2026": 268.6,
     "Sep 2026": 220.76
+   },
+   "liquidity": {
+    "adv_cr": 4.38,
+    "tier": "moderate"
    }
   },
   "AFFLE": {
@@ -47158,6 +50248,10 @@
     "Mar 2026": 1449.1,
     "Jun 2026": 1419.5,
     "Sep 2026": 1511.0
+   },
+   "liquidity": {
+    "adv_cr": 35.41,
+    "tier": "easy"
    }
   },
   "HATSUN": {
@@ -47185,6 +50279,10 @@
     "Mar 2026": 923.35,
     "Jun 2026": 919.25,
     "Sep 2026": 1099.0
+   },
+   "liquidity": {
+    "adv_cr": 12.05,
+    "tier": "easy"
    }
   },
   "SAREGAMA": {
@@ -47212,6 +50310,10 @@
     "Mar 2026": 319.3,
     "Jun 2026": 492.8,
     "Sep 2026": 506.55
+   },
+   "liquidity": {
+    "adv_cr": 62.12,
+    "tier": "easy"
    }
   },
   "IXIGO": {
@@ -47228,6 +50330,10 @@
     "Mar 2026": 174.94,
     "Jun 2026": 196.65,
     "Sep 2026": 162.89
+   },
+   "liquidity": {
+    "adv_cr": 48.83,
+    "tier": "easy"
    }
   },
   "VOEPL": {
@@ -47235,6 +50341,10 @@
    "sector": "Unknown",
    "prices": {
     "Sep 2026": 493.15
+   },
+   "liquidity": {
+    "adv_cr": 4.9,
+    "tier": "moderate"
    }
   },
   "KSHINTL": {
@@ -47245,6 +50355,10 @@
     "Mar 2026": 438.75,
     "Jun 2026": 863.6,
     "Sep 2026": 1001.1
+   },
+   "liquidity": {
+    "adv_cr": 47.34,
+    "tier": "easy"
    }
   },
   "RACLGEAR": {
@@ -47259,6 +50373,10 @@
     "Mar 2026": 1205.5,
     "Jun 2026": 1403.2,
     "Sep 2026": 1594.8
+   },
+   "liquidity": {
+    "adv_cr": 11.33,
+    "tier": "easy"
    }
   },
   "NEOGEN": {
@@ -47286,6 +50404,10 @@
     "Mar 2026": 1112.0,
     "Jun 2026": 2024.9,
     "Sep 2026": 2451.6
+   },
+   "liquidity": {
+    "adv_cr": 49.43,
+    "tier": "easy"
    }
   },
   "SBFC": {
@@ -47305,6 +50427,10 @@
     "Mar 2026": 80.95,
     "Jun 2026": 90.77,
     "Sep 2026": 85.48
+   },
+   "liquidity": {
+    "adv_cr": 12.26,
+    "tier": "easy"
    }
   },
   "HARIOMPIPE": {
@@ -47329,6 +50455,10 @@
     "Mar 2026": 275.15,
     "Jun 2026": 402.8,
     "Sep 2026": 340.95
+   },
+   "liquidity": {
+    "adv_cr": 6.92,
+    "tier": "easy"
    }
   },
   "V2RETAIL": {
@@ -47356,6 +50486,10 @@
     "Mar 2026": 189.1,
     "Jun 2026": 226.79,
     "Sep 2026": 208.74
+   },
+   "liquidity": {
+    "adv_cr": 211.71,
+    "tier": "easy"
    }
   },
   "DRAGARWQ": {
@@ -47364,6 +50498,10 @@
    "prices": {
     "Jun 2026": 5094.2,
     "Sep 2026": 5130.0
+   },
+   "liquidity": {
+    "adv_cr": 0.96,
+    "tier": "thin"
    }
   },
   "SCODATUBES": {
@@ -47376,6 +50514,10 @@
     "Mar 2026": 122.46,
     "Jun 2026": 143.28,
     "Sep 2026": 124.87
+   },
+   "liquidity": {
+    "adv_cr": 2.71,
+    "tier": "moderate"
    }
   },
   "HLEGLAS": {
@@ -47403,6 +50545,10 @@
     "Mar 2026": 251.0,
     "Jun 2026": 382.55,
     "Sep 2026": 439.4
+   },
+   "liquidity": {
+    "adv_cr": 9.59,
+    "tier": "easy"
    }
   },
   "ENDURANCE": {
@@ -47430,6 +50576,10 @@
     "Mar 2026": 2213.9,
     "Jun 2026": 2673.6,
     "Sep 2026": 2656.5
+   },
+   "liquidity": {
+    "adv_cr": 26.09,
+    "tier": "easy"
    }
   },
   "SONACOMS": {
@@ -47457,6 +50607,10 @@
     "Mar 2026": 481.5,
     "Jun 2026": 619.9,
     "Sep 2026": 830.0
+   },
+   "liquidity": {
+    "adv_cr": 221.32,
+    "tier": "easy"
    }
   },
   "SAPPHIRE": {
@@ -47483,6 +50637,10 @@
     "Mar 2026": 150.42,
     "Jun 2026": 180.74,
     "Sep 2026": 212.08
+   },
+   "liquidity": {
+    "adv_cr": 12.1,
+    "tier": "easy"
    }
   },
   "LICHSGFIN": {
@@ -47510,6 +50668,10 @@
     "Mar 2026": 495.25,
     "Jun 2026": 564.0,
     "Sep 2026": 530.2
+   },
+   "liquidity": {
+    "adv_cr": 190.85,
+    "tier": "easy"
    }
   },
   "CUB": {
@@ -47537,6 +50699,10 @@
     "Mar 2026": 239.85,
     "Jun 2026": 208.6,
     "Sep 2026": 226.05
+   },
+   "liquidity": {
+    "adv_cr": 87.83,
+    "tier": "easy"
    }
   },
   "5PAISA": {
@@ -47564,6 +50730,10 @@
     "Mar 2026": 249.1,
     "Jun 2026": 355.95,
     "Sep 2026": 305.2
+   },
+   "liquidity": {
+    "adv_cr": 2.6,
+    "tier": "moderate"
    }
   },
   "REDINGTON": {
@@ -47591,6 +50761,10 @@
     "Mar 2026": 199.95,
     "Jun 2026": 276.18,
     "Sep 2026": 407.0
+   },
+   "liquidity": {
+    "adv_cr": 172.23,
+    "tier": "easy"
    }
   },
   "ACE": {
@@ -47618,6 +50792,10 @@
     "Mar 2026": 748.95,
     "Jun 2026": 1024.0,
     "Sep 2026": 1232.0
+   },
+   "liquidity": {
+    "adv_cr": 46.23,
+    "tier": "easy"
    }
   },
   "IEX": {
@@ -47645,6 +50823,10 @@
     "Mar 2026": 114.75,
     "Jun 2026": 125.13,
     "Sep 2026": 107.0
+   },
+   "liquidity": {
+    "adv_cr": 50.07,
+    "tier": "easy"
    }
   },
   "ALIVUS": {
@@ -47672,6 +50854,10 @@
     "Mar 2026": 972.7,
     "Jun 2026": 1156.5,
     "Sep 2026": 1379.3
+   },
+   "liquidity": {
+    "adv_cr": 35.98,
+    "tier": "easy"
    }
   },
   "KSCL": {
@@ -47699,6 +50885,10 @@
     "Mar 2026": 783.8,
     "Jun 2026": 890.25,
     "Sep 2026": 725.65
+   },
+   "liquidity": {
+    "adv_cr": 46.82,
+    "tier": "easy"
    }
   },
   "GLOBUSSPR": {
@@ -47726,6 +50916,10 @@
     "Mar 2026": 802.55,
     "Jun 2026": 901.45,
     "Sep 2026": 786.45
+   },
+   "liquidity": {
+    "adv_cr": 15.53,
+    "tier": "easy"
    }
   },
   "NIITMTS": {
@@ -47745,6 +50939,10 @@
     "Mar 2026": 262.2,
     "Jun 2026": 236.04,
     "Sep 2026": 204.51
+   },
+   "liquidity": {
+    "adv_cr": 8.73,
+    "tier": "easy"
    }
   },
   "MEDIASSIST": {
@@ -47762,6 +50960,10 @@
     "Mar 2026": 296.75,
     "Jun 2026": 365.55,
     "Sep 2026": 302.25
+   },
+   "liquidity": {
+    "adv_cr": 11.29,
+    "tier": "easy"
    }
   },
   "MATRIMONY": {
@@ -47789,6 +50991,10 @@
     "Mar 2026": 426.0,
     "Jun 2026": 394.85,
     "Sep 2026": 523.8
+   },
+   "liquidity": {
+    "adv_cr": 1.59,
+    "tier": "moderate"
    }
   },
   "AWHCL": {
@@ -47816,6 +51022,10 @@
     "Mar 2026": 375.75,
     "Jun 2026": 468.5,
     "Sep 2026": 364.55
+   },
+   "liquidity": {
+    "adv_cr": 7.55,
+    "tier": "easy"
    }
   },
   "EVERESTIND": {
@@ -47832,6 +51042,10 @@
     "Mar 2026": 290.35,
     "Jun 2026": 512.85,
     "Sep 2026": 529.0
+   },
+   "liquidity": {
+    "adv_cr": 1.72,
+    "tier": "moderate"
    }
   },
   "NIITLTD": {
@@ -47859,6 +51073,10 @@
     "Mar 2026": 50.38,
     "Jun 2026": 100.62,
     "Sep 2026": 86.17
+   },
+   "liquidity": {
+    "adv_cr": 4.72,
+    "tier": "moderate"
    }
   },
   "APEX": {
@@ -47886,6 +51104,10 @@
     "Mar 2026": 362.85,
     "Jun 2026": 404.0,
     "Sep 2026": 336.5
+   },
+   "liquidity": {
+    "adv_cr": 12.01,
+    "tier": "easy"
    }
   },
   "FAIRCHEMOR": {
@@ -47902,6 +51124,10 @@
     "Mar 2026": 433.0,
     "Jun 2026": 670.25,
     "Sep 2026": 728.75
+   },
+   "liquidity": {
+    "adv_cr": 2.83,
+    "tier": "moderate"
    }
   },
   "DATAPATTNS": {
@@ -47928,6 +51154,10 @@
     "Mar 2026": 3035.3,
     "Jun 2026": 4501.8,
     "Sep 2026": 4286.9
+   },
+   "liquidity": {
+    "adv_cr": 286.29,
+    "tier": "easy"
    }
   },
   "RAINBOW": {
@@ -47955,6 +51185,10 @@
     "Mar 2026": 1163.1,
     "Jun 2026": 1414.2,
     "Sep 2026": 1314.3
+   },
+   "liquidity": {
+    "adv_cr": 19.85,
+    "tier": "easy"
    }
   },
   "CAMS": {
@@ -47982,6 +51216,10 @@
     "Mar 2026": 625.8,
     "Jun 2026": 796.85,
     "Sep 2026": 671.0
+   },
+   "liquidity": {
+    "adv_cr": 108.98,
+    "tier": "easy"
    }
   },
   "PARAS": {
@@ -48008,6 +51246,10 @@
     "Mar 2026": 595.3,
     "Jun 2026": 1289.05,
     "Sep 2026": 1311.0
+   },
+   "liquidity": {
+    "adv_cr": 172.64,
+    "tier": "easy"
    }
   },
   "AZAD": {
@@ -48026,6 +51268,10 @@
     "Mar 2026": 1484.0,
     "Jun 2026": 2055.3,
     "Sep 2026": 2963.2
+   },
+   "liquidity": {
+    "adv_cr": 219.73,
+    "tier": "easy"
    }
   },
   "ABDL": {
@@ -48041,6 +51287,10 @@
     "Mar 2026": 404.05,
     "Jun 2026": 667.9,
     "Sep 2026": 718.9
+   },
+   "liquidity": {
+    "adv_cr": 64.36,
+    "tier": "easy"
    }
   },
   "IGIL": {
@@ -48055,6 +51305,10 @@
     "Mar 2026": 317.95,
     "Jun 2026": 355.15,
     "Sep 2026": 315.9
+   },
+   "liquidity": {
+    "adv_cr": 67.25,
+    "tier": "easy"
    }
   },
   "DOMS": {
@@ -48073,6 +51327,10 @@
     "Mar 2026": 2298.4,
     "Jun 2026": 2309.6,
     "Sep 2026": 2107.0
+   },
+   "liquidity": {
+    "adv_cr": 8.6,
+    "tier": "easy"
    }
   },
   "SHRIPISTON": {
@@ -48100,6 +51358,10 @@
     "Mar 2026": 3016.5,
     "Jun 2026": 4187.4,
     "Sep 2026": 4653.7
+   },
+   "liquidity": {
+    "adv_cr": 28.48,
+    "tier": "easy"
    }
   },
   "AAVAS": {
@@ -48127,6 +51389,10 @@
     "Mar 2026": 1078.0,
     "Jun 2026": 1520.8,
     "Sep 2026": 1211.9
+   },
+   "liquidity": {
+    "adv_cr": 18.53,
+    "tier": "easy"
    }
   },
   "ASKAUTOLTD": {
@@ -48145,6 +51411,10 @@
     "Mar 2026": 444.75,
     "Jun 2026": 449.25,
     "Sep 2026": 640.1
+   },
+   "liquidity": {
+    "adv_cr": 14.29,
+    "tier": "easy"
    }
   },
   "CROMPTON": {
@@ -48172,6 +51442,10 @@
     "Mar 2026": 223.6,
     "Jun 2026": 274.75,
     "Sep 2026": 208.67
+   },
+   "liquidity": {
+    "adv_cr": 99.9,
+    "tier": "easy"
    }
   },
   "JLHL": {
@@ -48191,6 +51465,10 @@
     "Mar 2026": 1281.2,
     "Jun 2026": 1420.9,
     "Sep 2026": 253.6
+   },
+   "liquidity": {
+    "adv_cr": 29.86,
+    "tier": "easy"
    }
   },
   "GALAXYSURF": {
@@ -48218,6 +51496,10 @@
     "Mar 2026": 1514.6,
     "Jun 2026": 1962.4,
     "Sep 2026": 2332.8
+   },
+   "liquidity": {
+    "adv_cr": 10.69,
+    "tier": "easy"
    }
   },
   "SAMHI": {
@@ -48237,6 +51519,10 @@
     "Mar 2026": 128.15,
     "Jun 2026": 174.76,
     "Sep 2026": 153.68
+   },
+   "liquidity": {
+    "adv_cr": 17.5,
+    "tier": "easy"
    }
   },
   "EPL": {
@@ -48264,6 +51550,10 @@
     "Mar 2026": 205.27,
     "Jun 2026": 224.8,
     "Sep 2026": 237.0
+   },
+   "liquidity": {
+    "adv_cr": 26.51,
+    "tier": "easy"
    }
   },
   "INDIGOPNTS": {
@@ -48291,6 +51581,398 @@
     "Mar 2026": 710.8,
     "Jun 2026": 1015.25,
     "Sep 2026": 1091.0
+   },
+   "liquidity": {
+    "adv_cr": 17.73,
+    "tier": "easy"
+   }
+  },
+  "CGCL": {
+   "name": "Capri Global Capital",
+   "sector": "Unknown",
+   "prices": {
+    "Sep 2021": 121.8,
+    "Dec 2021": 123.65,
+    "Mar 2022": 145.45,
+    "Jun 2022": 162.5,
+    "Sep 2022": 173.5,
+    "Dec 2022": 177.8,
+    "Mar 2023": 165.3,
+    "Jun 2023": 191.5,
+    "Sep 2023": 199.25,
+    "Dec 2023": 192.4,
+    "Mar 2024": 204.1,
+    "Jun 2024": 215.21,
+    "Sep 2024": 206.95,
+    "Dec 2024": 186.63,
+    "Mar 2025": 170.21,
+    "Jun 2025": 172.7,
+    "Sep 2025": 185.18,
+    "Dec 2025": 182.84,
+    "Mar 2026": 166.49,
+    "Jun 2026": 227.66,
+    "Sep 2026": 247.45
+   },
+   "liquidity": {
+    "adv_cr": 141.59,
+    "tier": "easy"
+   }
+  },
+  "FEDFINA": {
+   "name": "Fedbank Financial",
+   "sector": "Unknown",
+   "prices": {
+    "Dec 2023": 136.15,
+    "Mar 2024": 113.45,
+    "Jun 2024": 121.71,
+    "Sep 2024": 117.87,
+    "Dec 2024": 102.59,
+    "Mar 2025": 82.51,
+    "Jun 2025": 114.61,
+    "Sep 2025": 154.42,
+    "Dec 2025": 150.89,
+    "Mar 2026": 124.04,
+    "Jun 2026": 148.71,
+    "Sep 2026": 150.96
+   },
+   "liquidity": {
+    "adv_cr": 16.51,
+    "tier": "easy"
+   }
+  },
+  "FIVESTAR": {
+   "name": "Five-Star Business Finance",
+   "sector": "Unknown",
+   "prices": {
+    "Dec 2022": 614.7,
+    "Mar 2023": 540.6,
+    "Jun 2023": 647.75,
+    "Sep 2023": 696.7,
+    "Dec 2023": 734.9,
+    "Mar 2024": 719.45,
+    "Jun 2024": 793.25,
+    "Sep 2024": 780.25,
+    "Dec 2024": 773.8,
+    "Mar 2025": 723.95,
+    "Jun 2025": 771.8,
+    "Sep 2025": 536.6,
+    "Dec 2025": 545.35,
+    "Mar 2026": 352.95,
+    "Jun 2026": 505.1,
+    "Sep 2026": 516.85
+   },
+   "liquidity": {
+    "adv_cr": 33.55,
+    "tier": "easy"
+   }
+  },
+  "KIMS": {
+   "name": "Krishna Institute",
+   "sector": "Unknown",
+   "prices": {
+    "Sep 2021": 244.25,
+    "Dec 2021": 285.15,
+    "Mar 2022": 276.65,
+    "Jun 2022": 236.9,
+    "Sep 2022": 302.8,
+    "Dec 2022": 309.45,
+    "Mar 2023": 280.3,
+    "Jun 2023": 357.5,
+    "Sep 2023": 395.35,
+    "Dec 2023": 395.85,
+    "Mar 2024": 411.85,
+    "Jun 2024": 2084.35,
+    "Sep 2024": 556.55,
+    "Dec 2024": 598.0,
+    "Mar 2025": 639.6,
+    "Jun 2025": 673.6,
+    "Sep 2025": 700.15,
+    "Dec 2025": 608.6,
+    "Mar 2026": 621.5,
+    "Jun 2026": 814.6,
+    "Sep 2026": 746.4
+   },
+   "liquidity": {
+    "adv_cr": 34.31,
+    "tier": "easy"
+   }
+  },
+  "SIGNATURE": {
+   "name": "Signatureglobal",
+   "sector": "Unknown",
+   "prices": {
+    "Sep 2023": 477.75,
+    "Dec 2023": 877.35,
+    "Mar 2024": 1359.2,
+    "Jun 2024": 1386.7,
+    "Sep 2024": 1597.75,
+    "Dec 2024": 1364.75,
+    "Mar 2025": 1093.7,
+    "Jun 2025": 1237.3,
+    "Sep 2025": 1054.0,
+    "Dec 2025": 1127.4,
+    "Mar 2026": 714.2,
+    "Jun 2026": 739.1,
+    "Sep 2026": 727.15
+   },
+   "liquidity": {
+    "adv_cr": 34.57,
+    "tier": "easy"
+   }
+  },
+  "LEMONTREE": {
+   "name": "Lemon Tree Hotels",
+   "sector": "Unknown",
+   "prices": {
+    "Sep 2021": 45.4,
+    "Dec 2021": 46.6,
+    "Mar 2022": 63.4,
+    "Jun 2022": 61.05,
+    "Sep 2022": 86.8,
+    "Dec 2022": 85.65,
+    "Mar 2023": 77.25,
+    "Jun 2023": 93.7,
+    "Sep 2023": 113.75,
+    "Dec 2023": 119.85,
+    "Mar 2024": 130.55,
+    "Jun 2024": 144.16,
+    "Sep 2024": 121.87,
+    "Dec 2024": 152.96,
+    "Mar 2025": 128.41,
+    "Jun 2025": 140.11,
+    "Sep 2025": 166.31,
+    "Dec 2025": 159.26,
+    "Mar 2026": 100.42,
+    "Jun 2026": 116.65,
+    "Sep 2026": 104.25
+   },
+   "liquidity": {
+    "adv_cr": 47.45,
+    "tier": "easy"
+   }
+  },
+  "AVALON": {
+   "name": "Avalon Technologies",
+   "sector": "Unknown",
+   "prices": {
+    "Jun 2023": 549.9,
+    "Sep 2023": 555.4,
+    "Dec 2023": 551.1,
+    "Mar 2024": 494.0,
+    "Jun 2024": 541.0,
+    "Sep 2024": 580.9,
+    "Dec 2024": 964.0,
+    "Mar 2025": 757.55,
+    "Jun 2025": 843.4,
+    "Sep 2025": 1009.15,
+    "Dec 2025": 878.9,
+    "Mar 2026": 928.0,
+    "Jun 2026": 1801.9,
+    "Sep 2026": 2296.7
+   },
+   "liquidity": {
+    "adv_cr": 103.91,
+    "tier": "easy"
+   }
+  },
+  "JMFINANCIL": {
+   "name": "JM Financial",
+   "sector": "Unknown",
+   "prices": {
+    "Sep 2021": 92.55,
+    "Dec 2021": 74.4,
+    "Mar 2022": 67.6,
+    "Jun 2022": 60.95,
+    "Sep 2022": 75.25,
+    "Dec 2022": 71.5,
+    "Mar 2023": 59.6,
+    "Jun 2023": 73.45,
+    "Sep 2023": 86.35,
+    "Dec 2023": 98.3,
+    "Mar 2024": 74.7,
+    "Jun 2024": 87.56,
+    "Sep 2024": 150.63,
+    "Dec 2024": 130.0,
+    "Mar 2025": 96.09,
+    "Jun 2025": 159.34,
+    "Sep 2025": 159.7,
+    "Dec 2025": 150.1,
+    "Mar 2026": 113.61,
+    "Jun 2026": 122.31,
+    "Sep 2026": 129.02
+   },
+   "liquidity": {
+    "adv_cr": 22.36,
+    "tier": "easy"
+   }
+  },
+  "KIRLOSENG": {
+   "name": "Kirloskar Oil Engines",
+   "sector": "Unknown",
+   "prices": {
+    "Sep 2021": 207.8,
+    "Dec 2021": 184.65,
+    "Mar 2022": 131.95,
+    "Jun 2022": 134.95,
+    "Sep 2022": 243.05,
+    "Dec 2022": 322.6,
+    "Mar 2023": 396.1,
+    "Jun 2023": 392.0,
+    "Sep 2023": 539.9,
+    "Dec 2023": 655.45,
+    "Mar 2024": 859.45,
+    "Jun 2024": 1393.25,
+    "Sep 2024": 1229.3,
+    "Dec 2024": 1027.15,
+    "Mar 2025": 719.75,
+    "Jun 2025": 851.05,
+    "Sep 2025": 918.8,
+    "Dec 2025": 1218.8,
+    "Mar 2026": 1328.9,
+    "Jun 2026": 2364.0,
+    "Sep 2026": 2304.2
+   },
+   "liquidity": {
+    "adv_cr": 110.59,
+    "tier": "easy"
+   }
+  },
+  "PINELABS": {
+   "name": "Pine Labs",
+   "sector": "Unknown",
+   "prices": {
+    "Dec 2025": 239.33,
+    "Mar 2026": 156.18,
+    "Jun 2026": 156.76,
+    "Sep 2026": 171.79
+   },
+   "liquidity": {
+    "adv_cr": 434.38,
+    "tier": "easy"
+   }
+  },
+  "MGL": {
+   "name": "Mahanagar Gas",
+   "sector": "Unknown",
+   "prices": {
+    "Sep 2021": 1082.65,
+    "Dec 2021": 862.95,
+    "Mar 2022": 779.05,
+    "Jun 2022": 760.6,
+    "Sep 2022": 832.15,
+    "Dec 2022": 838.25,
+    "Mar 2023": 983.45,
+    "Jun 2023": 1048.5,
+    "Sep 2023": 1028.85,
+    "Dec 2023": 1200.5,
+    "Mar 2024": 1364.05,
+    "Jun 2024": 1596.9,
+    "Sep 2024": 1940.4,
+    "Dec 2024": 1284.4,
+    "Mar 2025": 1386.95,
+    "Jun 2025": 1483.2,
+    "Sep 2025": 1295.1,
+    "Dec 2025": 1136.1,
+    "Mar 2026": 927.7,
+    "Jun 2026": 1174.1,
+    "Sep 2026": 1058.0
+   },
+   "liquidity": {
+    "adv_cr": 17.83,
+    "tier": "easy"
+   }
+  },
+  "LAXMIDENTL": {
+   "name": "Laxmi Dental",
+   "sector": "Unknown",
+   "prices": {
+    "Mar 2025": 445.15,
+    "Jun 2025": 434.45,
+    "Sep 2025": 325.2,
+    "Dec 2025": 272.45,
+    "Mar 2026": 158.25,
+    "Jun 2026": 225.03,
+    "Sep 2026": 191.42
+   },
+   "liquidity": {
+    "adv_cr": 3.84,
+    "tier": "moderate"
+   }
+  },
+  "ETHOSLTD": {
+   "name": "Ethos",
+   "sector": "Unknown",
+   "prices": {
+    "Jun 2022": 766.8,
+    "Sep 2022": 940.8,
+    "Dec 2022": 983.6,
+    "Mar 2023": 927.2,
+    "Jun 2023": 1395.7,
+    "Sep 2023": 1699.0,
+    "Dec 2023": 2017.6,
+    "Mar 2024": 2499.3,
+    "Jun 2024": 2811.65,
+    "Sep 2024": 3442.3,
+    "Dec 2024": 2937.75,
+    "Mar 2025": 2484.65,
+    "Jun 2025": 2641.8,
+    "Sep 2025": 2534.4,
+    "Dec 2025": 2976.9,
+    "Mar 2026": 2183.3,
+    "Jun 2026": 2448.8,
+    "Sep 2026": 2537.2
+   },
+   "liquidity": {
+    "adv_cr": 11.62,
+    "tier": "easy"
+   }
+  },
+  "DIVGIITTS": {
+   "name": "Divgi Torqtransfer",
+   "sector": "Unknown",
+   "prices": {
+    "Mar 2023": 658.45,
+    "Jun 2023": 923.4,
+    "Sep 2023": 1041.25,
+    "Dec 2023": 980.75,
+    "Mar 2024": 769.9,
+    "Jun 2024": 664.55,
+    "Sep 2024": 587.15,
+    "Dec 2024": 607.9,
+    "Mar 2025": 445.25,
+    "Jun 2025": 603.7,
+    "Sep 2025": 660.95,
+    "Dec 2025": 611.75,
+    "Mar 2026": 615.8,
+    "Jun 2026": 987.55,
+    "Sep 2026": 1181.8
+   },
+   "liquidity": {
+    "adv_cr": 11.66,
+    "tier": "easy"
+   }
+  },
+  "REDTAPE": {
+   "name": "Redtape",
+   "sector": "Unknown",
+   "prices": {
+    "Sep 2023": 112.6,
+    "Dec 2023": 117.5,
+    "Mar 2024": 164.5,
+    "Jun 2024": 766.9,
+    "Sep 2024": 781.55,
+    "Dec 2024": 873.55,
+    "Mar 2025": 145.96,
+    "Jun 2025": 130.73,
+    "Sep 2025": 143.58,
+    "Dec 2025": 123.92,
+    "Mar 2026": 109.93,
+    "Jun 2026": 136.17,
+    "Sep 2026": 117.6
+   },
+   "liquidity": {
+    "adv_cr": 15.94,
+    "tier": "easy"
    }
   }
  }

@@ -211,6 +211,102 @@ def compute_new_entrants(snap, stock_owners, stock_name, stock_sector):
     return out
 
 
+def compute_shadow(snap, stock_name, stock_sector):
+    """Shadow/clone layer. Classifies investors (baked invclass), scores active pickers
+    on shadow-worthiness, builds a consensus clone basket with lag-adjusted return and
+    replicability (ADV), and flags promoter own-stake changes over the last 3 quarters."""
+    quarters = snap.get("meta", {}).get("quarters", [])
+    N = len(quarters)
+    if N == 0:
+        return {}
+    latest = quarters[-1]
+    stocks = snap.get("stocks", {})
+    def price(tk, q):
+        return (stocks.get(tk, {}).get("prices", {}) or {}).get(q)
+    def liq(tk):
+        return (stocks.get(tk, {}).get("liquidity", {}) or {})
+
+    # ---- per-investor shadow score (active + promoter only) ----
+    inv_rows = []
+    active_ids = set()
+    for inv in snap["investors"]:
+        cls = inv.get("invclass", "active")
+        hold = inv.get("holdings", [])
+        if cls == "active":
+            active_ids.add(inv["id"])
+        if cls not in ("active", "promoter") or not hold:
+            inv_rows.append({"id": inv["id"], "name": inv.get("name"), "type": inv.get("type"),
+                             "invclass": cls, "shadow_score": None, "n_holdings": len(hold)})
+            continue
+        n = len(hold)
+        tenures = [sum(1 for v in (h.get("history") or []) if v is not None) for h in hold]
+        avg_ten = sum(tenures) / n if n else 0
+        easy = sum(1 for h in hold if liq(h.get("ticker")).get("tier") in ("easy", "moderate"))
+        repl = easy / n if n else 0
+        # concentration sweet spot: a real book (5-20 names), not a lone >1% stake
+        conc = 0.3 if n < 4 else (1.0 if n <= 15 else 0.6 if n <= 30 else 0.25)
+        score = round(100*(0.30*conc + 0.30*min(avg_ten/12, 1) + 0.25*repl + 0.15*(1 if n >= 4 else 0)))
+        inv_rows.append({"id": inv["id"], "name": inv.get("name"), "type": inv.get("type"),
+                         "invclass": cls, "shadow_score": score, "n_holdings": n,
+                         "avg_tenure_q": round(avg_ten, 1), "replicable_pct": round(100*repl)})
+    inv_rows.sort(key=lambda r: (r["shadow_score"] is not None, r["shadow_score"] or 0), reverse=True)
+
+    # ---- clone basket: stocks held by active pickers, by consensus then recency ----
+    agg = {}
+    for inv in snap["investors"]:
+        if inv.get("invclass") != "active":
+            continue
+        for h in inv.get("holdings", []):
+            tk = h.get("ticker")
+            if not tk:
+                continue
+            hist = h.get("history") or []
+            a = agg.setdefault(tk, {"owners": set(), "agg_pct": 0.0, "entry_idx": N,
+                                    "added3": 0, "name": h.get("stock", tk)})
+            a["owners"].add(inv["id"])
+            if h.get("holding_pct"):
+                a["agg_pct"] += h["holding_pct"]
+            fn = next((k for k in range(len(hist)) if hist[k] is not None), N)
+            a["entry_idx"] = min(a["entry_idx"], fn)
+            if N >= 4 and hist and len(hist) >= N:
+                d = (hist[N-1] or 0) - (hist[N-4] or 0)
+                if d > 0.01: a["added3"] += 1
+                elif d < -0.01: a["added3"] -= 1
+    basket = []
+    for tk, a in agg.items():
+        entry_q = quarters[a["entry_idx"]] if a["entry_idx"] < N else latest
+        p_now, p_entry = price(tk, latest), price(tk, entry_q)
+        lag = round((p_now/p_entry - 1)*100, 1) if (p_now and p_entry) else None
+        p_1y = price(tk, quarters[N-5]) if N >= 5 else None
+        ret1y = round((p_now/p_1y - 1)*100, 1) if (p_now and p_1y) else None
+        L = liq(tk)
+        basket.append({"ticker": tk, "stock": stock_name.get(tk, a["name"]),
+                       "sector": stock_sector.get(tk), "consensus": len(a["owners"]),
+                       "agg_holding_pct": round(a["agg_pct"], 2), "entry_quarter": entry_q,
+                       "lag_return_pct": lag, "ret_1y_pct": ret1y,
+                       "net_adds_3q": a["added3"], "adv_cr": L.get("adv_cr"),
+                       "liquidity": L.get("tier"), "owners": sorted(a["owners"])})
+    basket.sort(key=lambda x: (-x["consensus"], -(x["net_adds_3q"]), -(x["agg_holding_pct"])))
+
+    # ---- promoter own-stake changes over last 3 quarters ----
+    promo = []
+    for inv in snap["investors"]:
+        if inv.get("invclass") != "promoter":
+            continue
+        for h in inv.get("holdings", []):
+            hist = h.get("history") or []
+            if N >= 4 and len(hist) >= N and hist[N-1] is not None and hist[N-4] is not None:
+                d = round(hist[N-1] - hist[N-4], 2)
+                if abs(d) >= 0.05:
+                    promo.append({"investor": inv["id"], "ticker": h.get("ticker"),
+                                  "stock": h.get("stock"), "net_change_3q": d,
+                                  "direction": "increasing" if d > 0 else "decreasing",
+                                  "now_pct": hist[N-1]})
+    promo.sort(key=lambda x: -abs(x["net_change_3q"]))
+    return {"classes": snap.get("meta", {}).get("classes", {}),
+            "investors": inv_rows, "clone_basket": basket[:30], "promoter_moves": promo}
+
+
 def compute_promoter_alignment(snap, stock_owners, stock_name):
     """Stocks where promoters are buying (SAST) alongside superstars.
     Reads stocks[tk].sast: {'promoter_action': 'buy'|'sell'|None, 'detail': '...', 'date': '...'}."""
@@ -393,6 +489,7 @@ def main():
         "new_entrants": compute_new_entrants(snap, stock_owners, stock_name, stock_sector),
         "promoter_alignment": compute_promoter_alignment(snap, stock_owners, stock_name),
         "mcap_lens": compute_mcap_lens(snap),
+        "shadow": compute_shadow(snap, stock_name, stock_sector),
     }
     with open(args.output, "w") as f:
         json.dump(out, f, indent=2)

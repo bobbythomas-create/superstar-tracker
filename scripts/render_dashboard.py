@@ -466,6 +466,32 @@ V.patterns=function(){
     pc(w.avg_ret_2q)+'</td><td class="num">'+pc(w.avg_ret_4q)+'</td><td class="num">'+(w.win_rate_4q==null?"\u2014":w.win_rate_4q)+'%</td></tr>';}).join("")+'</table></div>';
   return h;};
 
+V.shadow=function(){
+  var SH=(PAT&&PAT.shadow)||{};
+  var h=helpBox("<b>Shadow the right movers, not all of them.</b> Promoter self-holdings, passive/index and sovereign funds are separated out: they move markets but are not cloneable stock picks. This ranks active pickers by shadow-worthiness and builds a consensus basket showing how far each name has already run since the superstars got in. Promoter stake <i>changes</i> (not static holdings) are flagged as insider signal. Research aggregation, not advice.");
+  var cls=SH.classes||{};
+  h+='<div class="card"><h3>Universe split</h3><p>'+
+     '<span>'+dot(G)+'Active pickers (clone-grade): <b>'+(cls.active||0)+'</b></span> &nbsp; '+
+     '<span>'+dot(A)+'Sovereign / institutional (watch flow): <b>'+(cls.sovereign||0)+'</b></span><br>'+
+     '<span>'+dot(NEU)+'Passive / custody (ignore): <b>'+(cls.passive||0)+'</b></span> &nbsp; '+
+     '<span>'+dot(R)+'Promoter (watch stake changes): <b>'+(cls.promoter||0)+'</b></span></p></div>';
+  var iv=(SH.investors||[]).filter(function(r){return r.shadow_score!=null;});
+  h+='<h2>Most shadow-worthy investors</h2><div class="card"><p class="muted" style="margin:0 0 8px">Score rewards a real concentrated book (5-20 names), long holding tenure, and liquid replicable names. A single disclosed stake is not a strategy.</p>'+
+   '<table><tr><th>Investor</th><th>Class</th><th class="num">Holdings</th><th class="num">Avg tenure (Q)</th><th class="num">Replicable</th><th class="num">Shadow score</th></tr>'+
+   iv.slice(0,25).map(function(r){return '<tr class="hi"><td>'+iL(r.id)+'</td><td>'+r.invclass+'</td><td class="num">'+r.n_holdings+'</td><td class="num">'+(r.avg_tenure_q||"")+'</td><td class="num">'+(r.replicable_pct||0)+'%</td><td class="num"><b>'+r.shadow_score+'</b></td></tr>';}).join("")+'</table></div>';
+  var cb=SH.clone_basket||[];
+  h+='<h2>Consensus clone basket</h2><div class="card"><p class="muted" style="margin:0 0 8px">Stocks held by the most active pickers, with aggregate stake, net adds/trims over the last 3 quarters, and how far the stock has run since the group first got in (lag). High lag means you are chasing; near zero or negative means still near their entry. ADV is average daily traded value, your exit test.</p>'+
+   '<table><tr><th>Stock</th><th class="num">Pickers</th><th class="num">Agg %</th><th class="num">3Q adds</th><th class="num">Since entry</th><th class="num">1Y</th><th class="num">ADV cr</th><th>Liquidity</th></tr>'+
+   cb.map(function(b){var arrow=b.net_adds_3q>0?'<b class="up">+'+b.net_adds_3q+'</b>':(b.net_adds_3q<0?'<b class="dn">'+b.net_adds_3q+'</b>':'0');
+     var lag=b.lag_return_pct==null?'—':(b.lag_return_pct>0?'+':'')+b.lag_return_pct+'%';
+     var y=b.ret_1y_pct==null?'—':(b.ret_1y_pct>0?'+':'')+b.ret_1y_pct+'%';
+     var lt=b.liquidity||'—';var lc=lt=='easy'?G:(lt=='moderate'?A:R);
+     return '<tr class="hi"><td>'+sL(b.ticker,b.stock)+'</td><td class="num">'+b.consensus+'</td><td class="num">'+b.agg_holding_pct+'</td><td class="num">'+arrow+'</td><td class="num">'+lag+'</td><td class="num">'+y+'</td><td class="num">'+(b.adv_cr==null?'—':b.adv_cr)+'</td><td>'+dot(lc)+lt+'</td></tr>';}).join("")+'</table></div>';
+  var pm=SH.promoter_moves||[];
+  if(pm.length)h+='<h2>Promoter stake changes (last 3Q)</h2><div class="card"><p class="muted" style="margin:0 0 8px">A promoter adding to or trimming their own company is insider conviction or concern. Static holdings are omitted.</p>'+
+   pm.map(function(m){return '<div>'+dot(m.direction=='increasing'?G:R)+iL(m.investor)+' '+m.direction+' '+sL(m.ticker,m.stock)+' <span class="muted">'+(m.net_change_3q>0?'+':'')+m.net_change_3q+'pp → '+m.now_pct+'%</span></div>';}).join("")+'</div>';
+  return h;};
+
 V.screener=function(){
   return helpBox("<b>Find candidates, then do your own work.</b> The score rewards what filings can prove: how many superstars own it, how large a bet it is for them, whether they kept adding, how big a stake they hold, how long they have held, and whether individuals and institutions agree. It says nothing about price or business quality. Start with a preset, then loosen the filters.")+
   '<div class="controls"><b class="sm" style="color:#93a4bd">Presets:</b>'+
@@ -603,7 +629,7 @@ window.rScr=function(){
    rows+'</table>'+(rows?"":'<p class="muted">Nothing passes these filters. Try the Reset preset.</p>')+'</div>'+
    '<p class="muted">'+L.length+' stock(s) pass. Bands: <span class="badge b-HIGH">70+ high</span> <span class="badge b-WATCH">45\u201369 watch</span> <span class="badge b-LOW">under 45 low</span>. Scores stay low while only summary-depth data is loaded, because stake size, streaks and holding duration cannot be measured without full history.</p>';};
 
-var TABS=[["overview","Overview"],["investors","Investors"],["stocks","Stocks"],["sectors","Sectors"],["patterns","Patterns"],["screener","Screener"],["guide","Guide"]];
+var TABS=[["overview","Overview"],["shadow","Shadow"],["investors","Investors"],["stocks","Stocks"],["sectors","Sectors"],["patterns","Patterns"],["screener","Screener"],["guide","Guide"]];
 function route(){
   var hs=(location.hash||"#overview").slice(1),p=hs.split("/"),v=p[0],arg=p[1];
   document.getElementById("view").innerHTML=(V[v]||V.overview)(arg);
