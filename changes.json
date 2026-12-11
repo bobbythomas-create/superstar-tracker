@@ -41,7 +41,7 @@
         "count": 2
       },
       {
-        "stock": "Deep Polymers",
+        "stock": "Superhouse",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -57,7 +57,23 @@
         "count": 2
       },
       {
-        "stock": "Prima Innovation",
+        "stock": "Mahalaxmi Rubtech",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Praveg",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Homesfy Realty",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -73,22 +89,6 @@
         "count": 2
       },
       {
-        "stock": "Kerala Ayurveda",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "delaPlex",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
         "stock": "Panchsheel Organics",
         "investors": [
           "dheeraj-kumar-lohia",
@@ -97,7 +97,31 @@
         "count": 2
       },
       {
-        "stock": "Praveg",
+        "stock": "Universal Autofoundry",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Shree Pacetronix",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Lohia Corp",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Gujarat Terce",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -121,71 +145,7 @@
         "count": 2
       },
       {
-        "stock": "Indian Emulsifiers",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Aditya Consumer Mktg",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Universal Autofoundry",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
         "stock": "Mohini Health",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Cadsys",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Shree Pacetronix",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Homesfy Realty",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Gujarat Terce",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Lohia Corp",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -201,7 +161,7 @@
         "count": 2
       },
       {
-        "stock": "Superhouse",
+        "stock": "Deep Polymers",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -209,7 +169,47 @@
         "count": 2
       },
       {
-        "stock": "Mahalaxmi Rubtech",
+        "stock": "Aditya Consumer Mktg",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Cadsys",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Kerala Ayurveda",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Prima Innovation",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Indian Emulsifiers",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "delaPlex",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -284,6 +284,14 @@
         "count": 2
       },
       {
+        "stock": "Kwality Pharma",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
         "stock": "Modern Dairies",
         "investors": [
           "dheeraj-kumar-lohia",
@@ -309,14 +317,6 @@
       },
       {
         "stock": "HCKK Ventures",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Kwality Pharma",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -1280,6 +1280,14 @@
       ]
     },
     {
+      "id": "vanguard-fund",
+      "status": "tracked",
+      "new_positions": [],
+      "trimmed": [],
+      "exited": [],
+      "added": []
+    },
+    {
       "id": "gqg-partners",
       "status": "tracked",
       "new_positions": [
@@ -1404,6 +1412,14 @@
       "trimmed": []
     },
     {
+      "id": "oppenheimer-developing-markets",
+      "status": "tracked",
+      "new_positions": [],
+      "trimmed": [],
+      "exited": [],
+      "added": []
+    },
+    {
       "id": "steadview-capital-mauritius",
       "status": "tracked",
       "new_positions": [],
@@ -1461,6 +1477,14 @@
         "SBFC Finance",
         "Yasho Industries"
       ]
+    },
+    {
+      "id": "jwalamukhi-investment-holdings",
+      "status": "tracked",
+      "new_positions": [],
+      "trimmed": [],
+      "exited": [],
+      "added": []
     },
     {
       "id": "monetary-authority-of-singapore",
@@ -1535,10 +1559,7 @@
   ],
   "list_changes": {
     "entered_list": [
-      "jwalamukhi-investment-holdings",
-      "master-capital-services",
-      "oppenheimer-developing-markets",
-      "vanguard-fund"
+      "master-capital-services"
     ],
     "dropped_from_list": []
   }

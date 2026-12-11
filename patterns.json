@@ -41141,995 +41141,5886 @@
   },
   "new_entrants": [
     {
-      "ticker": "ESDS",
-      "stock": "ESDS Software Solution",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "ashish-kacholia",
-        "mukul-agrawal",
-        "suresh-kumar-agarwal",
-        "vanaja-sundar-iyer"
-      ],
-      "owner_count": 4
-    },
-    {
-      "ticker": "BEWLTD",
-      "stock": "BEW Engineering",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "ashish-kacholia",
-        "dheeraj-kumar-lohia",
-        "raj-kumar-lohia"
-      ],
-      "owner_count": 3
-    },
-    {
-      "ticker": "INFLAME",
-      "stock": "Inflame Appliances",
-      "sector": "Consumer Durables",
-      "quarter": "Sep 2026",
-      "investors": [
-        "ashish-kacholia",
-        "nikhil-vora"
-      ],
-      "owner_count": 2
-    },
-    {
       "ticker": "LCL",
       "stock": "Lohia Corp",
       "sector": "Unknown",
       "quarter": "Sep 2026",
-      "investors": [
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 2,
+      "agg_now": 79.8,
+      "agg_base": 0.0,
+      "net_change": 79.8,
+      "owner_delta": 2,
+      "added_by": [
         "dheeraj-kumar-lohia",
         "raj-kumar-lohia"
       ],
-      "owner_count": 2
-    },
-    {
-      "ticker": "PRAVEG",
-      "stock": "Praveg",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
+      "reduced_by": [],
       "investors": [
         "dheeraj-kumar-lohia",
         "raj-kumar-lohia"
-      ],
-      "owner_count": 2
+      ]
     },
     {
-      "ticker": "FROG",
-      "stock": "Frog Innovations",
-      "sector": "Unknown",
+      "ticker": "SGMART",
+      "stock": "SG Mart",
+      "sector": "Metals/Trading",
       "quarter": "Sep 2026",
-      "investors": [
-        "dheeraj-kumar-lohia",
-        "raj-kumar-lohia"
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
       ],
-      "owner_count": 2
-    },
-    {
-      "ticker": "SUPERHOUSE",
-      "stock": "Superhouse",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "dheeraj-kumar-lohia",
-        "raj-kumar-lohia"
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 35.4,
+      "agg_base": 0.0,
+      "net_change": 35.4,
+      "owner_delta": 1,
+      "added_by": [
+        "sanjay-gupta"
       ],
-      "owner_count": 2
-    },
-    {
-      "ticker": "MHLXMIRU",
-      "stock": "Mahalaxmi Rubtech",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
+      "reduced_by": [],
       "investors": [
-        "dheeraj-kumar-lohia",
-        "raj-kumar-lohia"
-      ],
-      "owner_count": 2
-    },
-    {
-      "ticker": "MILTON",
-      "stock": "Milton Industries",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "dheeraj-kumar-lohia",
-        "raj-kumar-lohia"
-      ],
-      "owner_count": 2
-    },
-    {
-      "ticker": "ADITYACONSUM",
-      "stock": "Aditya Consumer Mktg",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "dheeraj-kumar-lohia",
-        "raj-kumar-lohia"
-      ],
-      "owner_count": 2
-    },
-    {
-      "ticker": "DELAPLEX",
-      "stock": "delaPlex",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "dheeraj-kumar-lohia",
-        "raj-kumar-lohia"
-      ],
-      "owner_count": 2
-    },
-    {
-      "ticker": "MHHL",
-      "stock": "Mohini Health",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "dheeraj-kumar-lohia",
-        "raj-kumar-lohia"
-      ],
-      "owner_count": 2
-    },
-    {
-      "ticker": "DIGIKORE",
-      "stock": "Digikore Studios",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "dheeraj-kumar-lohia",
-        "raj-kumar-lohia"
-      ],
-      "owner_count": 2
-    },
-    {
-      "ticker": "IEML",
-      "stock": "Indian Emulsifiers",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "dheeraj-kumar-lohia",
-        "raj-kumar-lohia"
-      ],
-      "owner_count": 2
-    },
-    {
-      "ticker": "HOMESFY",
-      "stock": "Homesfy Realty",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "dheeraj-kumar-lohia",
-        "raj-kumar-lohia"
-      ],
-      "owner_count": 2
-    },
-    {
-      "ticker": "CADSYS",
-      "stock": "Cadsys",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "dheeraj-kumar-lohia",
-        "raj-kumar-lohia"
-      ],
-      "owner_count": 2
-    },
-    {
-      "ticker": "POWERGYM",
-      "stock": "Hanman Fit",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "dheeraj-kumar-lohia",
-        "raj-kumar-lohia"
-      ],
-      "owner_count": 2
-    },
-    {
-      "ticker": "NAUKRI",
-      "stock": "Info Edge",
-      "sector": "Internet",
-      "quarter": "Sep 2026",
-      "investors": [
-        "government-of-singapore",
-        "nalanda-india-fund"
-      ],
-      "owner_count": 2
-    },
-    {
-      "ticker": "SERVICE",
-      "stock": "Service Care",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "ajay-upadhyaya"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "HEROMOTORS",
-      "stock": "Hero Motors",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "amit-gupta"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "CREDENT",
-      "stock": "Credent Connect N Care",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "amit-gupta"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "VEEKAYEM",
-      "stock": "Veekayem Fashion",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "amit-gupta"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "AGL",
-      "stock": "Allcargo Global",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "ashish-dhawan"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "CONCORDCTRL",
-      "stock": "Concord Control",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "ashish-kacholia"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "INFINIUM",
-      "stock": "Infinium Pharmachem",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "ashish-kacholia"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "DUGLOBAL",
-      "stock": "DU Digital Global",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "ashish-kacholia"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "AEGEUS",
-      "stock": "Aegeus Technologies",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "atim-kabra"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "RAIN",
-      "stock": "Rain Industries",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "dolly-khanna"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "RPPL",
-      "stock": "Rajshree Polypack",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "dolly-khanna"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "WHEELS",
-      "stock": "Wheels India",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "hitesh-satishchandra-doshi"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "HUHTAMAKI",
-      "stock": "Huhtamaki India",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "hitesh-satishchandra-doshi"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "GENESYS",
-      "stock": "Genesys International",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "hitesh-satishchandra-doshi"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "SPRING",
-      "stock": "Variman Global Enterprises",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "madhukar-sheth"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "RIDDHISTEEL",
-      "stock": "Riddhi Steel & Tube",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "mahendra-girdharilal"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "ZELIOEMOBILI",
-      "stock": "Zelio EMobility",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "mukul-agrawal"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "MPIMANIPAL",
-      "stock": "Manipal Payment and Identity",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "mukul-agrawal"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "TEGA",
-      "stock": "Tega Industries",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "mukul-agrawal"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "CONCORDCONTR",
-      "stock": "Concord Control",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "mukul-agrawal"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "POOJAAPRECIS",
-      "stock": "Poojaa Precision Engg",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "mukul-agrawal"
-      ],
-      "owner_count": 1
+        "sanjay-gupta"
+      ]
     },
     {
       "ticker": "E2ERAIL",
       "stock": "E to E Transportation",
       "sector": "Unknown",
       "quarter": "Sep 2026",
-      "investors": [
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 13.9,
+      "agg_base": 0.0,
+      "net_change": 13.9,
+      "owner_delta": 1,
+      "added_by": [
         "mukul-agrawal"
       ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "PERNIASPOP",
-      "stock": "Purple Style Labs",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
+      "reduced_by": [],
       "investors": [
         "mukul-agrawal"
-      ],
-      "owner_count": 1
+      ]
     },
     {
-      "ticker": "UNIFIEDDATAT",
-      "stock": "Unified Data Tech Solutions",
+      "ticker": "ESDS",
+      "stock": "ESDS Software Solution",
       "sector": "Unknown",
       "quarter": "Sep 2026",
-      "investors": [
-        "mukul-agrawal"
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
       ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "ANAWIL",
-      "stock": "Anawil Wire Engineering",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "mukul-agrawal"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "SAHASRA",
-      "stock": "Sahasra Electronic Solutions",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "mukul-agrawal"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "RECODESTUDIO",
-      "stock": "Recode Studios",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "mukul-agrawal"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "INNOMET",
-      "stock": "Innomet Advanced Materials",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "mukul-agrawal"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "APSISAERO",
-      "stock": "Apsis Aerocom",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "mukul-agrawal"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "SOLARIUMGREE",
-      "stock": "Solarium Green Energy",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "mukul-agrawal"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "TRUECOLORS",
-      "stock": "True Colors",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "mukul-agrawal"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "SAFETYCONTRO",
-      "stock": "Safety Controls Devices",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "mukul-agrawal"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "YAAP",
-      "stock": "Yaap Digital",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "mukul-agrawal"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "VEEGALAND",
-      "stock": "Veegaland Developers",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "porinju-v-veliyath"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "LATIMMETAL",
-      "stock": "La Tim Metal & Industries",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "sanjay-gupta"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "APCOTEXIND",
-      "stock": "Apcotex Industries",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "sharad-kanayalal-shah"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "ACETEC",
-      "stock": "Acetech ECommerce",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "sunil-kumar"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "NAMAN",
-      "stock": "Naman Industries Proxima",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
+      "kind": "new",
+      "owner_count": 4,
+      "agg_now": 13.8,
+      "agg_base": 0.0,
+      "net_change": 13.8,
+      "owner_delta": 4,
+      "added_by": [
+        "mukul-agrawal",
+        "vanaja-sundar-iyer",
+        "ashish-kacholia",
         "suresh-kumar-agarwal"
       ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "SUNFLAG",
-      "stock": "Sunflag Iron & Steel",
-      "sector": "Metals/Steel",
-      "quarter": "Sep 2026",
+      "reduced_by": [],
       "investors": [
-        "vallabh-roopchand-bhanshali"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "ONDOOR",
-      "stock": "On Door Concepts",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "vallabh-roopchand-bhanshali"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "AXISCADES",
-      "stock": "AXISCADES Tech",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
+        "ashish-kacholia",
+        "mukul-agrawal",
+        "suresh-kumar-agarwal",
         "vanaja-sundar-iyer"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "ANONDITA",
-      "stock": "Anondita Medicare",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "vanaja-sundar-iyer"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "TBZ",
-      "stock": "Tribhovandas Bhimji Zaveri",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "vanaja-sundar-iyer"
-      ],
-      "owner_count": 1
+      ]
     },
     {
       "ticker": "EXATO",
       "stock": "Exato Technologies",
       "sector": "Unknown",
       "quarter": "Sep 2026",
-      "investors": [
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 11.4,
+      "agg_base": 0.0,
+      "net_change": 11.4,
+      "owner_delta": 1,
+      "added_by": [
         "vijay-kishanlal-kedia"
       ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "TAC",
-      "stock": "TAC Infosec",
-      "sector": "IT/Security",
-      "quarter": "Sep 2026",
+      "reduced_by": [],
       "investors": [
         "vijay-kishanlal-kedia"
-      ],
-      "owner_count": 1
+      ]
     },
     {
       "ticker": "IWARE",
       "stock": "Iware Supplychain Services",
       "sector": "Unknown",
       "quarter": "Sep 2026",
-      "investors": [
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 10.4,
+      "agg_base": 0.0,
+      "net_change": 10.4,
+      "owner_delta": 1,
+      "added_by": [
         "vijay-kishanlal-kedia"
       ],
-      "owner_count": 1
+      "reduced_by": [],
+      "investors": [
+        "vijay-kishanlal-kedia"
+      ]
     },
     {
-      "ticker": "ZAGGLE",
-      "stock": "Zaggle Prepaid Ocean",
+      "ticker": "AEGEUS",
+      "stock": "Aegeus Technologies",
       "sector": "Unknown",
       "quarter": "Sep 2026",
-      "investors": [
-        "vijay-kishanlal-kedia"
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
       ],
-      "owner_count": 1
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 9.5,
+      "agg_base": 0.0,
+      "net_change": 9.5,
+      "owner_delta": 1,
+      "added_by": [
+        "atim-kabra"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "atim-kabra"
+      ]
+    },
+    {
+      "ticker": "AIAENG",
+      "stock": "AIA Engineering",
+      "sector": "Capital Goods",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 9.2,
+      "agg_base": 0.0,
+      "net_change": 9.2,
+      "owner_delta": 1,
+      "added_by": [
+        "nalanda-india-fund"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "nalanda-india-fund"
+      ]
+    },
+    {
+      "ticker": "JYOTHYLAB",
+      "stock": "Jyothy Labs",
+      "sector": "FMCG",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 8.3,
+      "agg_base": 0.0,
+      "net_change": 8.3,
+      "owner_delta": 1,
+      "added_by": [
+        "nalanda-india-fund"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "nalanda-india-fund"
+      ]
     },
     {
       "ticker": "SATTRIX",
       "stock": "Sattrix Information",
       "sector": "Unknown",
       "quarter": "Sep 2026",
-      "investors": [
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 8.1,
+      "agg_base": 0.0,
+      "net_change": 8.1,
+      "owner_delta": 1,
+      "added_by": [
         "vijay-kishanlal-kedia"
       ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "MAHAMAYA",
-      "stock": "Mahamaya Lifesciences",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
+      "reduced_by": [],
       "investors": [
         "vijay-kishanlal-kedia"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "ASHUTOSH",
-      "stock": "Ashutosh Fibre",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "vijay-kishanlal-kedia"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "NSEUNLISTED",
-      "stock": "National Stock Exchange",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "radhakishan-damani"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "HORIZONIND",
-      "stock": "Horizon Industrial Parks",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "radhakishan-damani"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "ADVANIHOTR",
-      "stock": "Advani Hotels",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "radhakishan-damani"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "TIIL",
-      "stock": "Technocraft Industries",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "sunil-singhania"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "SEJALLTD",
-      "stock": "Sejal Glass",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "sunil-singhania"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "PARACABLES",
-      "stock": "Paramount Comm",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "sunil-singhania"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "DHABRIYA",
-      "stock": "Dhabriya Polywood",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "sunil-singhania"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "GUFICBIO",
-      "stock": "Gufic BioSciences",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "girish-gulati"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "MVELECTRO",
-      "stock": "MV Electrosystems",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "madhusudan-kela"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "FREDUN",
-      "stock": "Fredun Pharmaceuticals",
-      "sector": "Pharma",
-      "quarter": "Sep 2026",
-      "investors": [
-        "nikhil-vora"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "AVGLOG",
-      "stock": "AVG Logistics",
-      "sector": "Logistics",
-      "quarter": "Sep 2026",
-      "investors": [
-        "nikhil-vora"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "MARVELDEC",
-      "stock": "Marvel Decor",
-      "sector": "Unknown",
-      "quarter": "Sep 2026",
-      "investors": [
-        "nikhil-vora"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "BHARATFORG",
-      "stock": "Bharat Forge",
-      "sector": "Auto Components",
-      "quarter": "Sep 2026",
-      "investors": [
-        "government-of-singapore"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "ETERNAL",
-      "stock": "Eternal",
-      "sector": "Internet",
-      "quarter": "Sep 2026",
-      "investors": [
-        "government-pension-fund-global"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "KALYANKJIL",
-      "stock": "Kalyan Jewellers",
-      "sector": "Retail",
-      "quarter": "Sep 2026",
-      "investors": [
-        "new-world-fund"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "HAVELLS",
-      "stock": "Havells India",
-      "sector": "Consumer Durables",
-      "quarter": "Sep 2026",
-      "investors": [
-        "nalanda-india-fund"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "MRF",
-      "stock": "MRF",
-      "sector": "Auto Components",
-      "quarter": "Sep 2026",
-      "investors": [
-        "nalanda-india-fund"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "PAGEIND",
-      "stock": "Page Industries",
-      "sector": "Apparel",
-      "quarter": "Sep 2026",
-      "investors": [
-        "nalanda-india-fund"
-      ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "THERMAX",
-      "stock": "Thermax",
-      "sector": "Capital Goods",
-      "quarter": "Sep 2026",
-      "investors": [
-        "nalanda-india-fund"
-      ],
-      "owner_count": 1
+      ]
     },
     {
       "ticker": "VMART",
       "stock": "V-Mart Retail",
       "sector": "Retail",
       "quarter": "Sep 2026",
-      "investors": [
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 7.8,
+      "agg_base": 0.0,
+      "net_change": 7.8,
+      "owner_delta": 1,
+      "added_by": [
         "amansa-holdings"
       ],
-      "owner_count": 1
+      "reduced_by": [],
+      "investors": [
+        "amansa-holdings"
+      ]
     },
     {
-      "ticker": "COHANCE",
-      "stock": "Cohance Lifesciences",
-      "sector": "Pharma",
+      "ticker": "INDIAMART",
+      "stock": "IndiaMART InterMESH",
+      "sector": "Internet",
       "quarter": "Sep 2026",
-      "investors": [
-        "amansa-holdings"
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
       ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "GMMPFAUDLR",
-      "stock": "GMM Pfaudler",
-      "sector": "Capital Goods",
-      "quarter": "Sep 2026",
-      "investors": [
-        "amansa-holdings"
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 7.7,
+      "agg_base": 0.0,
+      "net_change": 7.7,
+      "owner_delta": 1,
+      "added_by": [
+        "nalanda-india-fund"
       ],
-      "owner_count": 1
+      "reduced_by": [],
+      "investors": [
+        "nalanda-india-fund"
+      ]
     },
     {
       "ticker": "CHEMPLASTS",
       "stock": "Chemplast Sanmar",
       "sector": "Chemicals",
       "quarter": "Sep 2026",
-      "investors": [
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 7.6,
+      "agg_base": 0.0,
+      "net_change": 7.6,
+      "owner_delta": 1,
+      "added_by": [
         "amansa-holdings"
       ],
-      "owner_count": 1
+      "reduced_by": [],
+      "investors": [
+        "amansa-holdings"
+      ]
+    },
+    {
+      "ticker": "SUBAMPAPER",
+      "stock": "Subam Papers",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 7.0,
+      "agg_base": 0.0,
+      "net_change": 7.0,
+      "owner_delta": 1,
+      "added_by": [
+        "madhusudan-kela"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "madhusudan-kela"
+      ]
+    },
+    {
+      "ticker": "GMMPFAUDLR",
+      "stock": "GMM Pfaudler",
+      "sector": "Capital Goods",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 6.9,
+      "agg_base": 0.0,
+      "net_change": 6.9,
+      "owner_delta": 1,
+      "added_by": [
+        "amansa-holdings"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "amansa-holdings"
+      ]
+    },
+    {
+      "ticker": "RECODESTUDIO",
+      "stock": "Recode Studios",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 5.6,
+      "agg_base": 0.0,
+      "net_change": 5.6,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "DHABRIYA",
+      "stock": "Dhabriya Polywood",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 5.6,
+      "agg_base": 0.0,
+      "net_change": 5.6,
+      "owner_delta": 1,
+      "added_by": [
+        "sunil-singhania"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "sunil-singhania"
+      ]
+    },
+    {
+      "ticker": "POOJAAPRECIS",
+      "stock": "Poojaa Precision Engg",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 5.1,
+      "agg_base": 0.0,
+      "net_change": 5.1,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "THERMAX",
+      "stock": "Thermax",
+      "sector": "Capital Goods",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 5.1,
+      "agg_base": 0.0,
+      "net_change": 5.1,
+      "owner_delta": 1,
+      "added_by": [
+        "nalanda-india-fund"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "nalanda-india-fund"
+      ]
+    },
+    {
+      "ticker": "PAGEIND",
+      "stock": "Page Industries",
+      "sector": "Apparel",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 4.8,
+      "agg_base": 0.0,
+      "net_change": 4.8,
+      "owner_delta": 1,
+      "added_by": [
+        "nalanda-india-fund"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "nalanda-india-fund"
+      ]
+    },
+    {
+      "ticker": "ASHUTOSH",
+      "stock": "Ashutosh Fibre",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 4.7,
+      "agg_base": 0.0,
+      "net_change": 4.7,
+      "owner_delta": 1,
+      "added_by": [
+        "vijay-kishanlal-kedia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "vijay-kishanlal-kedia"
+      ]
+    },
+    {
+      "ticker": "PRIMAINNOVAT",
+      "stock": "Prima Innovation",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 2,
+      "agg_now": 4.6,
+      "agg_base": 0.0,
+      "net_change": 4.6,
+      "owner_delta": 2,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "JAYSHREE",
+      "stock": "Jayshree Chemicals",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 4.5,
+      "agg_base": 0.0,
+      "net_change": 4.5,
+      "owner_delta": 1,
+      "added_by": [
+        "shaunak-jagdish-shah"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "shaunak-jagdish-shah"
+      ]
+    },
+    {
+      "ticker": "MAHAMAYA",
+      "stock": "Mahamaya Lifesciences",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 4.5,
+      "agg_base": 0.0,
+      "net_change": 4.5,
+      "owner_delta": 1,
+      "added_by": [
+        "vijay-kishanlal-kedia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "vijay-kishanlal-kedia"
+      ]
+    },
+    {
+      "ticker": "GRANULES",
+      "stock": "Granules India",
+      "sector": "Pharma",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 4.5,
+      "agg_base": 0.0,
+      "net_change": 4.5,
+      "owner_delta": 1,
+      "added_by": [
+        "smallcap-world-fund"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "smallcap-world-fund"
+      ]
+    },
+    {
+      "ticker": "WELCORP",
+      "stock": "Welspun Corp",
+      "sector": "Metals/Steel",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 2,
+      "agg_now": 4.4,
+      "agg_base": 0.0,
+      "net_change": 4.4,
+      "owner_delta": 2,
+      "added_by": [
+        "smallcap-world-fund",
+        "new-world-fund"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "new-world-fund",
+        "smallcap-world-fund"
+      ]
+    },
+    {
+      "ticker": "SEJALLTD",
+      "stock": "Sejal Glass",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 4.4,
+      "agg_base": 0.0,
+      "net_change": 4.4,
+      "owner_delta": 1,
+      "added_by": [
+        "sunil-singhania"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "sunil-singhania"
+      ]
+    },
+    {
+      "ticker": "CREDENT",
+      "stock": "Credent Connect N Care",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 4.2,
+      "agg_base": 0.0,
+      "net_change": 4.2,
+      "owner_delta": 1,
+      "added_by": [
+        "amit-gupta"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "amit-gupta"
+      ]
+    },
+    {
+      "ticker": "MVELECTRO",
+      "stock": "MV Electrosystems",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 4.2,
+      "agg_base": 0.0,
+      "net_change": 4.2,
+      "owner_delta": 1,
+      "added_by": [
+        "madhusudan-kela"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "madhusudan-kela"
+      ]
+    },
+    {
+      "ticker": "HAVELLS",
+      "stock": "Havells India",
+      "sector": "Consumer Durables",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 4.1,
+      "agg_base": 0.0,
+      "net_change": 4.1,
+      "owner_delta": 1,
+      "added_by": [
+        "nalanda-india-fund"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "nalanda-india-fund"
+      ]
+    },
+    {
+      "ticker": "MRF",
+      "stock": "MRF",
+      "sector": "Auto Components",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 4.1,
+      "agg_base": 0.0,
+      "net_change": 4.1,
+      "owner_delta": 1,
+      "added_by": [
+        "nalanda-india-fund"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "nalanda-india-fund"
+      ]
+    },
+    {
+      "ticker": "BRANDMAN",
+      "stock": "Brandman Retail",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 4.0,
+      "agg_base": 0.0,
+      "net_change": 4.0,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "MANTRA",
+      "stock": "Mantra Capital",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 3.9,
+      "agg_base": 0.0,
+      "net_change": 3.9,
+      "owner_delta": 1,
+      "added_by": [
+        "shaunak-jagdish-shah"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "shaunak-jagdish-shah"
+      ]
+    },
+    {
+      "ticker": "HFCL",
+      "stock": "HFCL",
+      "sector": "Telecom Equip",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 3.8,
+      "agg_base": 0.0,
+      "net_change": 3.8,
+      "owner_delta": 1,
+      "added_by": [
+        "smallcap-world-fund"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "smallcap-world-fund"
+      ]
+    },
+    {
+      "ticker": "GAUDIUMIVF",
+      "stock": "Gaudium IVF And Women Health",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 3.4,
+      "agg_base": 0.0,
+      "net_change": 3.4,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "ANONDITA",
+      "stock": "Anondita Medicare",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 3.3,
+      "agg_base": 0.0,
+      "net_change": 3.3,
+      "owner_delta": 1,
+      "added_by": [
+        "vanaja-sundar-iyer"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "vanaja-sundar-iyer"
+      ]
+    },
+    {
+      "ticker": "PRESIDENT",
+      "stock": "Schneider Electric President Systems",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 3.1,
+      "agg_base": 0.0,
+      "net_change": 3.1,
+      "owner_delta": 1,
+      "added_by": [
+        "hitesh-satishchandra-doshi"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "hitesh-satishchandra-doshi"
+      ]
+    },
+    {
+      "ticker": "ANAWIL",
+      "stock": "Anawil Wire Engineering",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 3.1,
+      "agg_base": 0.0,
+      "net_change": 3.1,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "LATIMMETAL",
+      "stock": "La Tim Metal & Industries",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 3.1,
+      "agg_base": 0.0,
+      "net_change": 3.1,
+      "owner_delta": 1,
+      "added_by": [
+        "sanjay-gupta"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "sanjay-gupta"
+      ]
+    },
+    {
+      "ticker": "HUHTAMAKI",
+      "stock": "Huhtamaki India",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 2.9,
+      "agg_base": 0.0,
+      "net_change": 2.9,
+      "owner_delta": 1,
+      "added_by": [
+        "hitesh-satishchandra-doshi"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "hitesh-satishchandra-doshi"
+      ]
+    },
+    {
+      "ticker": "MHLXMIRU",
+      "stock": "Mahalaxmi Rubtech",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 2,
+      "agg_now": 2.8,
+      "agg_base": 0.0,
+      "net_change": 2.8,
+      "owner_delta": 2,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "SAFETYCONTRO",
+      "stock": "Safety Controls Devices",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 2.7,
+      "agg_base": 0.0,
+      "net_change": 2.7,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
     },
     {
       "ticker": "SAMMAANCAP",
       "stock": "Sammaan Capital",
       "sector": "Financials",
       "quarter": "Sep 2026",
-      "investors": [
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 2.7,
+      "agg_base": 0.0,
+      "net_change": 2.7,
+      "owner_delta": 1,
+      "added_by": [
         "amansa-holdings"
       ],
-      "owner_count": 1
+      "reduced_by": [],
+      "investors": [
+        "amansa-holdings"
+      ]
+    },
+    {
+      "ticker": "MPIMANIPAL",
+      "stock": "Manipal Payment and Identity",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 2.5,
+      "agg_base": 0.0,
+      "net_change": 2.5,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "SHADOWFAX",
+      "stock": "Shadowfax Technologies",
+      "sector": "Logistics",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 2.5,
+      "agg_base": 0.0,
+      "net_change": 2.5,
+      "owner_delta": 1,
+      "added_by": [
+        "international-finance-corporation"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "international-finance-corporation"
+      ]
+    },
+    {
+      "ticker": "FROG",
+      "stock": "Frog Innovations",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 2,
+      "agg_now": 2.4,
+      "agg_base": 0.0,
+      "net_change": 2.4,
+      "owner_delta": 2,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "PRAVEG",
+      "stock": "Praveg",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 2,
+      "agg_now": 2.2,
+      "agg_base": 0.0,
+      "net_change": 2.2,
+      "owner_delta": 2,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "TOTAL",
+      "stock": "Total Transport",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 2,
+      "agg_now": 2.2,
+      "agg_base": 0.0,
+      "net_change": 2.2,
+      "owner_delta": 2,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "VEEGALAND",
+      "stock": "Veegaland Developers",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 2.2,
+      "agg_base": 0.0,
+      "net_change": 2.2,
+      "owner_delta": 1,
+      "added_by": [
+        "porinju-v-veliyath"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "porinju-v-veliyath"
+      ]
+    },
+    {
+      "ticker": "IBULLSLTD",
+      "stock": "Indiabulls",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 2.2,
+      "agg_base": 0.0,
+      "net_change": 2.2,
+      "owner_delta": 1,
+      "added_by": [
+        "madhusudan-kela"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "madhusudan-kela"
+      ]
+    },
+    {
+      "ticker": "COHANCE",
+      "stock": "Cohance Lifesciences",
+      "sector": "Pharma",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 2.2,
+      "agg_base": 0.0,
+      "net_change": 2.2,
+      "owner_delta": 1,
+      "added_by": [
+        "amansa-holdings"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "amansa-holdings"
+      ]
+    },
+    {
+      "ticker": "DELAPLEX",
+      "stock": "delaPlex",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 2,
+      "agg_now": 2.0,
+      "agg_base": 0.0,
+      "net_change": 2.0,
+      "owner_delta": 2,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "AFCOM",
+      "stock": "Afcom Holdings",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 2.0,
+      "agg_base": 0.0,
+      "net_change": 2.0,
+      "owner_delta": 1,
+      "added_by": [
+        "sunil-singhania"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "sunil-singhania"
+      ]
+    },
+    {
+      "ticker": "PARACABLES",
+      "stock": "Paramount Comm",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 2.0,
+      "agg_base": 0.0,
+      "net_change": 2.0,
+      "owner_delta": 1,
+      "added_by": [
+        "sunil-singhania"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "sunil-singhania"
+      ]
+    },
+    {
+      "ticker": "YAAP",
+      "stock": "Yaap Digital",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.9,
+      "agg_base": 0.0,
+      "net_change": 1.9,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "MARVELDEC",
+      "stock": "Marvel Decor",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.9,
+      "agg_base": 0.0,
+      "net_change": 1.9,
+      "owner_delta": 1,
+      "added_by": [
+        "nikhil-vora"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "nikhil-vora"
+      ]
+    },
+    {
+      "ticker": "SPMLINFRA",
+      "stock": "SPML Infra",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.8,
+      "agg_base": 0.0,
+      "net_change": 1.8,
+      "owner_delta": 1,
+      "added_by": [
+        "vijay-kishanlal-kedia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "vijay-kishanlal-kedia"
+      ]
+    },
+    {
+      "ticker": "ARIS",
+      "stock": "Arisinfra Solutions",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.7,
+      "agg_base": 0.0,
+      "net_change": 1.7,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "INNOMET",
+      "stock": "Innomet Advanced Materials",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.7,
+      "agg_base": 0.0,
+      "net_change": 1.7,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "TRUECOLORS",
+      "stock": "True Colors",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.6,
+      "agg_base": 0.0,
+      "net_change": 1.6,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "TBZ",
+      "stock": "Tribhovandas Bhimji Zaveri",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.6,
+      "agg_base": 0.0,
+      "net_change": 1.6,
+      "owner_delta": 1,
+      "added_by": [
+        "vanaja-sundar-iyer"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "vanaja-sundar-iyer"
+      ]
+    },
+    {
+      "ticker": "NSEUNLISTED",
+      "stock": "National Stock Exchange",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.6,
+      "agg_base": 0.0,
+      "net_change": 1.6,
+      "owner_delta": 1,
+      "added_by": [
+        "radhakishan-damani"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "radhakishan-damani"
+      ]
+    },
+    {
+      "ticker": "XELPMOC",
+      "stock": "Xelpmoc Design",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.5,
+      "agg_base": 0.0,
+      "net_change": 1.5,
+      "owner_delta": 1,
+      "added_by": [
+        "shaunak-jagdish-shah"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "shaunak-jagdish-shah"
+      ]
+    },
+    {
+      "ticker": "ZAGGLE",
+      "stock": "Zaggle Prepaid Ocean",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.5,
+      "agg_base": 0.0,
+      "net_change": 1.5,
+      "owner_delta": 1,
+      "added_by": [
+        "vijay-kishanlal-kedia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "vijay-kishanlal-kedia"
+      ]
+    },
+    {
+      "ticker": "EIMCOELECO",
+      "stock": "Eimco Elecon",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.5,
+      "agg_base": 0.0,
+      "net_change": 1.5,
+      "owner_delta": 1,
+      "added_by": [
+        "vijay-kishanlal-kedia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "vijay-kishanlal-kedia"
+      ]
+    },
+    {
+      "ticker": "AVGLOG",
+      "stock": "AVG Logistics",
+      "sector": "Logistics",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.5,
+      "agg_base": 0.0,
+      "net_change": 1.5,
+      "owner_delta": 1,
+      "added_by": [
+        "nikhil-vora"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "nikhil-vora"
+      ]
+    },
+    {
+      "ticker": "PANACEABIO",
+      "stock": "Panacea Biotec",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.5,
+      "agg_base": 0.0,
+      "net_change": 1.5,
+      "owner_delta": 1,
+      "added_by": [
+        "amal-parikh"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "amal-parikh"
+      ]
+    },
+    {
+      "ticker": "IPRINGLTD",
+      "stock": "I P Rings",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.5,
+      "agg_base": 0.0,
+      "net_change": 1.5,
+      "owner_delta": 1,
+      "added_by": [
+        "govindlal-m-parikh"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "govindlal-m-parikh"
+      ]
+    },
+    {
+      "ticker": "NHPC",
+      "stock": "NHPC",
+      "sector": "Power",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.5,
+      "agg_base": 0.0,
+      "net_change": 1.5,
+      "owner_delta": 1,
+      "added_by": [
+        "new-world-fund"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "new-world-fund"
+      ]
     },
     {
       "ticker": "V2RETAIL",
       "stock": "V2 Retail",
       "sector": "Unknown",
       "quarter": "Sep 2026",
-      "investors": [
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.5,
+      "agg_base": 0.0,
+      "net_change": 1.5,
+      "owner_delta": 1,
+      "added_by": [
         "malabar-investments"
       ],
-      "owner_count": 1
-    },
-    {
-      "ticker": "ABDL",
-      "stock": "Allied Blenders & Distillers",
-      "sector": "Beverages",
-      "quarter": "Sep 2026",
+      "reduced_by": [],
       "investors": [
-        "abu-dhabi-investment-authority"
-      ],
-      "owner_count": 1
+        "malabar-investments"
+      ]
     },
     {
-      "ticker": "SHRIPISTON",
-      "stock": "SPR Auto Technologies",
+      "ticker": "RKSWAMY",
+      "stock": "R K Swamy",
       "sector": "Unknown",
       "quarter": "Sep 2026",
-      "investors": [
-        "abu-dhabi-investment-authority"
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
       ],
-      "owner_count": 1
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.4,
+      "agg_base": 0.0,
+      "net_change": 1.4,
+      "owner_delta": 1,
+      "added_by": [
+        "porinju-v-veliyath"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "porinju-v-veliyath"
+      ]
+    },
+    {
+      "ticker": "SHREERAMA",
+      "stock": "Shree Rama Newsprint",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.4,
+      "agg_base": 0.0,
+      "net_change": 1.4,
+      "owner_delta": 1,
+      "added_by": [
+        "shaunak-jagdish-shah"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "shaunak-jagdish-shah"
+      ]
+    },
+    {
+      "ticker": "AXISCADES",
+      "stock": "AXISCADES Tech",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.4,
+      "agg_base": 0.0,
+      "net_change": 1.4,
+      "owner_delta": 1,
+      "added_by": [
+        "vanaja-sundar-iyer"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "vanaja-sundar-iyer"
+      ]
+    },
+    {
+      "ticker": "CHOLAHLDNG",
+      "stock": "Cholamandalam Financial Holdings",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.4,
+      "agg_base": 0.0,
+      "net_change": 1.4,
+      "owner_delta": 1,
+      "added_by": [
+        "pi-opportunities-fund-i"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "pi-opportunities-fund-i"
+      ]
+    },
+    {
+      "ticker": "TEGA",
+      "stock": "Tega Industries",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.3,
+      "agg_base": 0.0,
+      "net_change": 1.3,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "PERNIASPOP",
+      "stock": "Purple Style Labs",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.3,
+      "agg_base": 0.0,
+      "net_change": 1.3,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "HEROMOTORS",
+      "stock": "Hero Motors",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.2,
+      "agg_base": 0.0,
+      "net_change": 1.2,
+      "owner_delta": 1,
+      "added_by": [
+        "amit-gupta"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "amit-gupta"
+      ]
+    },
+    {
+      "ticker": "ASIANENE",
+      "stock": "Asian Energy",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.2,
+      "agg_base": 0.0,
+      "net_change": 1.2,
+      "owner_delta": 1,
+      "added_by": [
+        "ashish-kacholia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ashish-kacholia"
+      ]
+    },
+    {
+      "ticker": "WHEELS",
+      "stock": "Wheels India",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.2,
+      "agg_base": 0.0,
+      "net_change": 1.2,
+      "owner_delta": 1,
+      "added_by": [
+        "hitesh-satishchandra-doshi"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "hitesh-satishchandra-doshi"
+      ]
+    },
+    {
+      "ticker": "APSISAERO",
+      "stock": "Apsis Aerocom",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.2,
+      "agg_base": 0.0,
+      "net_change": 1.2,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "ACETEC",
+      "stock": "Acetech ECommerce",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.2,
+      "agg_base": 0.0,
+      "net_change": 1.2,
+      "owner_delta": 1,
+      "added_by": [
+        "sunil-kumar"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "sunil-kumar"
+      ]
+    },
+    {
+      "ticker": "WEBELSOLAR",
+      "stock": "Websol Energy",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.2,
+      "agg_base": 0.0,
+      "net_change": 1.2,
+      "owner_delta": 1,
+      "added_by": [
+        "vijay-kishanlal-kedia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "vijay-kishanlal-kedia"
+      ]
+    },
+    {
+      "ticker": "HORIZONIND",
+      "stock": "Horizon Industrial Parks",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.2,
+      "agg_base": 0.0,
+      "net_change": 1.2,
+      "owner_delta": 1,
+      "added_by": [
+        "radhakishan-damani"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "radhakishan-damani"
+      ]
+    },
+    {
+      "ticker": "SIMPLEXINF",
+      "stock": "Simplex Infra",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.2,
+      "agg_base": 0.0,
+      "net_change": 1.2,
+      "owner_delta": 1,
+      "added_by": [
+        "madhusudan-kela"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "madhusudan-kela"
+      ]
+    },
+    {
+      "ticker": "RPPL",
+      "stock": "Rajshree Polypack",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.1,
+      "agg_base": 0.0,
+      "net_change": 1.1,
+      "owner_delta": 1,
+      "added_by": [
+        "dolly-khanna"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dolly-khanna"
+      ]
+    },
+    {
+      "ticker": "SUNFLAG",
+      "stock": "Sunflag Iron & Steel",
+      "sector": "Metals/Steel",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.1,
+      "agg_base": 0.0,
+      "net_change": 1.1,
+      "owner_delta": 1,
+      "added_by": [
+        "vallabh-roopchand-bhanshali"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "vallabh-roopchand-bhanshali"
+      ]
+    },
+    {
+      "ticker": "TRANSWORLD",
+      "stock": "Shreyas Shipping",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.1,
+      "agg_base": 0.0,
+      "net_change": 1.1,
+      "owner_delta": 1,
+      "added_by": [
+        "ramesh-damani"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ramesh-damani"
+      ]
+    },
+    {
+      "ticker": "AYE",
+      "stock": "Aye Finance",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.1,
+      "agg_base": 0.0,
+      "net_change": 1.1,
+      "owner_delta": 1,
+      "added_by": [
+        "sunil-singhania"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "sunil-singhania"
+      ]
+    },
+    {
+      "ticker": "CLEANMAX",
+      "stock": "Clean Max Enviro Energy",
+      "sector": "Power",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.1,
+      "agg_base": 0.0,
+      "net_change": 1.1,
+      "owner_delta": 1,
+      "added_by": [
+        "steadview-capital-mauritius"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "steadview-capital-mauritius"
+      ]
     },
     {
       "ticker": "JLHL",
       "stock": "Jupiter Life Line",
       "sector": "Healthcare",
       "quarter": "Sep 2026",
-      "investors": [
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.1,
+      "agg_base": 0.0,
+      "net_change": 1.1,
+      "owner_delta": 1,
+      "added_by": [
         "abu-dhabi-investment-authority"
       ],
-      "owner_count": 1
+      "reduced_by": [],
+      "investors": [
+        "abu-dhabi-investment-authority"
+      ]
     },
     {
       "ticker": "EPL",
       "stock": "EPL",
       "sector": "Packaging",
       "quarter": "Sep 2026",
-      "investors": [
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.1,
+      "agg_base": 0.0,
+      "net_change": 1.1,
+      "owner_delta": 1,
+      "added_by": [
         "abu-dhabi-investment-authority"
       ],
-      "owner_count": 1
+      "reduced_by": [],
+      "investors": [
+        "abu-dhabi-investment-authority"
+      ]
+    },
+    {
+      "ticker": "AGL",
+      "stock": "Allcargo Global",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.0,
+      "agg_base": 0.0,
+      "net_change": 1.0,
+      "owner_delta": 1,
+      "added_by": [
+        "ashish-dhawan"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ashish-dhawan"
+      ]
+    },
+    {
+      "ticker": "FINEORG",
+      "stock": "Fine Organic Industries",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.0,
+      "agg_base": 0.0,
+      "net_change": 1.0,
+      "owner_delta": 1,
+      "added_by": [
+        "hitesh-satishchandra-doshi"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "hitesh-satishchandra-doshi"
+      ]
+    },
+    {
+      "ticker": "JSFB",
+      "stock": "Jana Small Finance Bank",
+      "sector": "Banks",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.0,
+      "agg_base": 0.0,
+      "net_change": 1.0,
+      "owner_delta": 1,
+      "added_by": [
+        "pi-opportunities-fund-i"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "pi-opportunities-fund-i"
+      ]
+    },
+    {
+      "ticker": "KALYANKJIL",
+      "stock": "Kalyan Jewellers",
+      "sector": "Retail",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.0,
+      "agg_base": 0.0,
+      "net_change": 1.0,
+      "owner_delta": 1,
+      "added_by": [
+        "new-world-fund"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "new-world-fund"
+      ]
+    },
+    {
+      "ticker": "ABDL",
+      "stock": "Allied Blenders & Distillers",
+      "sector": "Beverages",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.0,
+      "agg_base": 0.0,
+      "net_change": 1.0,
+      "owner_delta": 1,
+      "added_by": [
+        "abu-dhabi-investment-authority"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "abu-dhabi-investment-authority"
+      ]
+    },
+    {
+      "ticker": "SHRIPISTON",
+      "stock": "SPR Auto Technologies",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "new",
+      "owner_count": 1,
+      "agg_now": 1.0,
+      "agg_base": 0.0,
+      "net_change": 1.0,
+      "owner_delta": 1,
+      "added_by": [
+        "abu-dhabi-investment-authority"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "abu-dhabi-investment-authority"
+      ]
+    },
+    {
+      "ticker": "ARIHANTCAP",
+      "stock": "Arihant Capital",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 34.3,
+      "agg_base": 3.9,
+      "net_change": 30.4,
+      "owner_delta": 1,
+      "added_by": [
+        "ashok-kumar-jain"
+      ],
+      "reduced_by": [
+        "anuj-anantrai-sheth"
+      ],
+      "investors": [
+        "anuj-anantrai-sheth",
+        "ashok-kumar-jain"
+      ]
+    },
+    {
+      "ticker": "AGUL",
+      "stock": "A G Universal",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 28.1,
+      "agg_base": 0.0,
+      "net_change": 28.1,
+      "owner_delta": 1,
+      "added_by": [
+        "amit-gupta"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "amit-gupta"
+      ]
+    },
+    {
+      "ticker": "VSTIND",
+      "stock": "VST Industries",
+      "sector": "FMCG",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 26.0,
+      "agg_base": 0.0,
+      "net_change": 26.0,
+      "owner_delta": 1,
+      "added_by": [
+        "radhakishan-damani"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "radhakishan-damani"
+      ]
+    },
+    {
+      "ticker": "BEWLTD",
+      "stock": "BEW Engineering",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 3,
+      "agg_now": 11.4,
+      "agg_base": 0.0,
+      "net_change": 11.4,
+      "owner_delta": 3,
+      "added_by": [
+        "ashish-kacholia",
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ashish-kacholia",
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "METROBRAND",
+      "stock": "Metro Brands",
+      "sector": "Retail",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 19.2,
+      "agg_base": 9.6,
+      "net_change": 9.6,
+      "owner_delta": 1,
+      "added_by": [
+        "rakesh-jhunjhunwala",
+        "rekha-jhunjhunwala"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "rakesh-jhunjhunwala",
+        "rekha-jhunjhunwala"
+      ]
+    },
+    {
+      "ticker": "TAC",
+      "stock": "TAC Infosec",
+      "sector": "IT/Security",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 9.1,
+      "agg_base": 0.0,
+      "net_change": 9.1,
+      "owner_delta": 1,
+      "added_by": [
+        "vijay-kishanlal-kedia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "vijay-kishanlal-kedia"
+      ]
+    },
+    {
+      "ticker": "VOEPL",
+      "stock": "Virtuoso Optoelectronics",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 13.6,
+      "agg_base": 4.7,
+      "net_change": 8.9,
+      "owner_delta": 0,
+      "added_by": [
+        "malabar-investments"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "malabar-investments"
+      ]
+    },
+    {
+      "ticker": "DUGLOBAL",
+      "stock": "DU Digital Global",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 8.5,
+      "agg_base": 0.0,
+      "net_change": 8.5,
+      "owner_delta": 1,
+      "added_by": [
+        "ashish-kacholia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ashish-kacholia"
+      ]
+    },
+    {
+      "ticker": "NAMAN",
+      "stock": "Naman Industries Proxima",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 8.3,
+      "agg_base": 0.0,
+      "net_change": 8.3,
+      "owner_delta": 1,
+      "added_by": [
+        "suresh-kumar-agarwal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "suresh-kumar-agarwal"
+      ]
+    },
+    {
+      "ticker": "OSELDEVICE",
+      "stock": "Osel Devices",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 7.5,
+      "agg_base": 0.0,
+      "net_change": 7.5,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "ZELIOEMOBILI",
+      "stock": "Zelio EMobility",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 7.3,
+      "agg_base": 0.0,
+      "net_change": 7.3,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "VEEKAYEM",
+      "stock": "Veekayem Fashion",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 7.2,
+      "agg_base": 0.0,
+      "net_change": 7.2,
+      "owner_delta": 1,
+      "added_by": [
+        "amit-gupta"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "amit-gupta"
+      ]
+    },
+    {
+      "ticker": "LOTUSEYE",
+      "stock": "Lotus Eye Hospital",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 35.0,
+      "agg_base": 28.1,
+      "net_change": 6.9,
+      "owner_delta": 0,
+      "added_by": [
+        "sangeetha-s"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "sangeetha-s"
+      ]
+    },
+    {
+      "ticker": "INFLAME",
+      "stock": "Inflame Appliances",
+      "sector": "Consumer Durables",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 6.3,
+      "agg_base": 0.0,
+      "net_change": 6.3,
+      "owner_delta": 2,
+      "added_by": [
+        "ashish-kacholia",
+        "nikhil-vora"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ashish-kacholia",
+        "nikhil-vora"
+      ]
+    },
+    {
+      "ticker": "SUNDARMFIN",
+      "stock": "Sundaram Finance",
+      "sector": "Financials",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 6.0,
+      "agg_base": 0.0,
+      "net_change": 6.0,
+      "owner_delta": 2,
+      "added_by": [
+        "nalanda-india-fund",
+        "radhakishan-damani"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "nalanda-india-fund",
+        "radhakishan-damani"
+      ]
+    },
+    {
+      "ticker": "CONCORDCONTR",
+      "stock": "Concord Control",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 5.6,
+      "agg_base": 0.0,
+      "net_change": 5.6,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "UNIFIEDDATAT",
+      "stock": "Unified Data Tech Solutions",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 5.3,
+      "agg_base": 0.0,
+      "net_change": 5.3,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "FREDUN",
+      "stock": "Fredun Pharmaceuticals",
+      "sector": "Pharma",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 5.3,
+      "agg_base": 0.0,
+      "net_change": 5.3,
+      "owner_delta": 1,
+      "added_by": [
+        "nikhil-vora"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "nikhil-vora"
+      ]
+    },
+    {
+      "ticker": "INTELLECT",
+      "stock": "Intellect Design Arena",
+      "sector": "IT",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 6.6,
+      "agg_base": 1.4,
+      "net_change": 5.2,
+      "owner_delta": 1,
+      "added_by": [
+        "amansa-holdings"
+      ],
+      "reduced_by": [
+        "mukul-agrawal"
+      ],
+      "investors": [
+        "amansa-holdings",
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "DARJEELING",
+      "stock": "Darjeeling Industries",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 17.2,
+      "agg_base": 12.4,
+      "net_change": 4.8,
+      "owner_delta": 0,
+      "added_by": [
+        "ashok-kumar-jain"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ashok-kumar-jain"
+      ]
+    },
+    {
+      "ticker": "VMARCIND",
+      "stock": "V-Marc",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 4.7,
+      "agg_base": 0.0,
+      "net_change": 4.7,
+      "owner_delta": 2,
+      "added_by": [
+        "ashish-kacholia",
+        "suresh-kumar-agarwal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ashish-kacholia",
+        "suresh-kumar-agarwal"
+      ]
+    },
+    {
+      "ticker": "INFINIUM",
+      "stock": "Infinium Pharmachem",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 4.6,
+      "agg_base": 0.0,
+      "net_change": 4.6,
+      "owner_delta": 1,
+      "added_by": [
+        "ashish-kacholia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ashish-kacholia"
+      ]
+    },
+    {
+      "ticker": "SUNDRMFAST",
+      "stock": "Sundram Fasteners",
+      "sector": "Auto Components",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 6.5,
+      "agg_base": 2.0,
+      "net_change": 4.5,
+      "owner_delta": 1,
+      "added_by": [
+        "amansa-holdings"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "amansa-holdings",
+        "govindlal-m-parikh"
+      ]
+    },
+    {
+      "ticker": "ADITYACONSUM",
+      "stock": "Aditya Consumer Mktg",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 4.4,
+      "agg_base": 0.0,
+      "net_change": 4.4,
+      "owner_delta": 2,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "LANCORHOL",
+      "stock": "Lancor Holdings",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 3,
+      "agg_now": 5.3,
+      "agg_base": 1.3,
+      "net_change": 4.0,
+      "owner_delta": 2,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia",
+        "sangeetha-s"
+      ]
+    },
+    {
+      "ticker": "NOL",
+      "stock": "National Oxygen",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 5.5,
+      "agg_base": 1.5,
+      "net_change": 4.0,
+      "owner_delta": 0,
+      "added_by": [
+        "hitesh-ramji-javeri"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "hitesh-ramji-javeri"
+      ]
+    },
+    {
+      "ticker": "SPRING",
+      "stock": "Variman Global Enterprises",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 3.9,
+      "agg_base": 0.0,
+      "net_change": 3.9,
+      "owner_delta": 1,
+      "added_by": [
+        "madhukar-sheth"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "madhukar-sheth"
+      ]
+    },
+    {
+      "ticker": "SHREEPAC",
+      "stock": "Shree Pacetronix",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 10.0,
+      "agg_base": 6.2,
+      "net_change": 3.8,
+      "owner_delta": 0,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "RIDDHISTEEL",
+      "stock": "Riddhi Steel & Tube",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 3.8,
+      "agg_base": 0.0,
+      "net_change": 3.8,
+      "owner_delta": 1,
+      "added_by": [
+        "mahendra-girdharilal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mahendra-girdharilal"
+      ]
+    },
+    {
+      "ticker": "MILTON",
+      "stock": "Milton Industries",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 3.6,
+      "agg_base": 0.0,
+      "net_change": 3.6,
+      "owner_delta": 2,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "MHHL",
+      "stock": "Mohini Health",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 3.6,
+      "agg_base": 0.0,
+      "net_change": 3.6,
+      "owner_delta": 2,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "SERVICE",
+      "stock": "Service Care",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 3.6,
+      "agg_base": 0.0,
+      "net_change": 3.6,
+      "owner_delta": 1,
+      "added_by": [
+        "ajay-upadhyaya"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ajay-upadhyaya"
+      ]
+    },
+    {
+      "ticker": "SICAL",
+      "stock": "Sical Logistics",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 4.7,
+      "agg_base": 1.1,
+      "net_change": 3.6,
+      "owner_delta": 0,
+      "added_by": [
+        "shaunak-jagdish-shah"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "shaunak-jagdish-shah"
+      ]
+    },
+    {
+      "ticker": "HOMESFY",
+      "stock": "Homesfy Realty",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 3.4,
+      "agg_base": 0.0,
+      "net_change": 3.4,
+      "owner_delta": 2,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "BHAGCHEM",
+      "stock": "Bhagiradha Chemicals",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 3.3,
+      "agg_base": 0.0,
+      "net_change": 3.3,
+      "owner_delta": 1,
+      "added_by": [
+        "radhakishan-damani"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "radhakishan-damani"
+      ]
+    },
+    {
+      "ticker": "STYLAMIND",
+      "stock": "Stylam Industries",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 3.2,
+      "agg_base": 0.0,
+      "net_change": 3.2,
+      "owner_delta": 2,
+      "added_by": [
+        "sunil-singhania",
+        "vanaja-sundar-iyer"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "sunil-singhania",
+        "vanaja-sundar-iyer"
+      ]
+    },
+    {
+      "ticker": "RADHEY",
+      "stock": "Le Lavoir",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 6.6,
+      "agg_base": 3.4,
+      "net_change": 3.2,
+      "owner_delta": 0,
+      "added_by": [
+        "ashok-kumar-jain"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ashok-kumar-jain"
+      ]
+    },
+    {
+      "ticker": "DATAMATICS",
+      "stock": "Datamatics Global",
+      "sector": "IT",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 5.7,
+      "agg_base": 2.7,
+      "net_change": 3.0,
+      "owner_delta": 1,
+      "added_by": [
+        "shaunak-jagdish-shah"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "sanjiv-dhireshbhai-shah",
+        "shaunak-jagdish-shah"
+      ]
+    },
+    {
+      "ticker": "ONMOBILE",
+      "stock": "OnMobile Global",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 4.7,
+      "agg_base": 1.7,
+      "net_change": 3.0,
+      "owner_delta": 0,
+      "added_by": [
+        "ajay-upadhyaya"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ajay-upadhyaya"
+      ]
+    },
+    {
+      "ticker": "SAHASRA",
+      "stock": "Sahasra Electronic Solutions",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 3.0,
+      "agg_base": 0.0,
+      "net_change": 3.0,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "GLOBUSSPR",
+      "stock": "Globus Spirits",
+      "sector": "Beverages",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 6.8,
+      "agg_base": 3.8,
+      "net_change": 3.0,
+      "owner_delta": 0,
+      "added_by": [
+        "mit"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mit"
+      ]
+    },
+    {
+      "ticker": "SOLARIUMGREE",
+      "stock": "Solarium Green Energy",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 2.9,
+      "agg_base": 0.0,
+      "net_change": 2.9,
+      "owner_delta": 1,
+      "added_by": [
+        "mukul-agrawal"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "GREENLAM",
+      "stock": "Greenlam Industries",
+      "sector": "Building Materials",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 3,
+      "agg_now": 9.4,
+      "agg_base": 6.6,
+      "net_change": 2.8,
+      "owner_delta": 1,
+      "added_by": [
+        "akash-bhanshali",
+        "vallabh-roopchand-bhanshali"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "akash-bhanshali",
+        "ashish-dhawan",
+        "vallabh-roopchand-bhanshali"
+      ]
+    },
+    {
+      "ticker": "MINFY",
+      "stock": "Mahaveer Infoway",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 34.7,
+      "agg_base": 31.9,
+      "net_change": 2.8,
+      "owner_delta": 0,
+      "added_by": [
+        "ashok-kumar-jain"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ashok-kumar-jain"
+      ]
+    },
+    {
+      "ticker": "CADSYS",
+      "stock": "Cadsys",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 2.6,
+      "agg_base": 0.0,
+      "net_change": 2.6,
+      "owner_delta": 2,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "BEMHY",
+      "stock": "Bemco Hydraulics",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 7.1,
+      "agg_base": 4.6,
+      "net_change": 2.5,
+      "owner_delta": 0,
+      "added_by": [
+        "hitesh-ramji-javeri"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "harsha-hitesh-javeri",
+        "hitesh-ramji-javeri"
+      ]
+    },
+    {
+      "ticker": "SHAILY",
+      "stock": "Shaily Engineering",
+      "sector": "Industrials",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 12.7,
+      "agg_base": 10.3,
+      "net_change": 2.4,
+      "owner_delta": 0,
+      "added_by": [
+        "smallcap-world-fund"
+      ],
+      "reduced_by": [
+        "ashish-kacholia"
+      ],
+      "investors": [
+        "ashish-kacholia",
+        "smallcap-world-fund"
+      ]
+    },
+    {
+      "ticker": "DIGIKORE",
+      "stock": "Digikore Studios",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 2.4,
+      "agg_base": 0.0,
+      "net_change": 2.4,
+      "owner_delta": 2,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "POWERGYM",
+      "stock": "Hanman Fit",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 2.4,
+      "agg_base": 0.0,
+      "net_change": 2.4,
+      "owner_delta": 2,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "GLENMARK",
+      "stock": "Glenmark Pharma",
+      "sector": "Pharma",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 5.8,
+      "agg_base": 3.5,
+      "net_change": 2.3,
+      "owner_delta": 1,
+      "added_by": [
+        "amansa-holdings",
+        "government-pension-fund-global"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "amansa-holdings",
+        "government-pension-fund-global"
+      ]
+    },
+    {
+      "ticker": "IEML",
+      "stock": "Indian Emulsifiers",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 2.2,
+      "agg_base": 0.0,
+      "net_change": 2.2,
+      "owner_delta": 2,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "KAMATHOTEL",
+      "stock": "Kamat Hotels",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 3.5,
+      "agg_base": 1.3,
+      "net_change": 2.2,
+      "owner_delta": 0,
+      "added_by": [
+        "anil-kumar-goel"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "anil-kumar-goel"
+      ]
+    },
+    {
+      "ticker": "MANORG",
+      "stock": "Mangalam Organics",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 2.2,
+      "agg_base": 0.0,
+      "net_change": 2.2,
+      "owner_delta": 1,
+      "added_by": [
+        "radhakishan-damani"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "radhakishan-damani"
+      ]
+    },
+    {
+      "ticker": "TIIL",
+      "stock": "Technocraft Industries",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 2.2,
+      "agg_base": 0.0,
+      "net_change": 2.2,
+      "owner_delta": 1,
+      "added_by": [
+        "sunil-singhania"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "sunil-singhania"
+      ]
+    },
+    {
+      "ticker": "GUJTERC",
+      "stock": "Gujarat Terce",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 4.0,
+      "agg_base": 2.0,
+      "net_change": 2.0,
+      "owner_delta": 0,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "APTUS",
+      "stock": "Aptus Value Housing",
+      "sector": "Financials",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 5.9,
+      "agg_base": 4.0,
+      "net_change": 1.9,
+      "owner_delta": 1,
+      "added_by": [
+        "akash-bhanshali",
+        "malabar-investments"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "akash-bhanshali",
+        "malabar-investments"
+      ]
+    },
+    {
+      "ticker": "SGFIN",
+      "stock": "SG Finserve",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 4.7,
+      "agg_base": 2.8,
+      "net_change": 1.9,
+      "owner_delta": 0,
+      "added_by": [
+        "sanjay-gupta",
+        "ashish-kacholia"
+      ],
+      "reduced_by": [
+        "madhusudan-kela"
+      ],
+      "investors": [
+        "ashish-kacholia",
+        "sanjay-gupta"
+      ]
+    },
+    {
+      "ticker": "TSFINV",
+      "stock": "TSF Investments",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 1.9,
+      "agg_base": 0.0,
+      "net_change": 1.9,
+      "owner_delta": 1,
+      "added_by": [
+        "radhakishan-damani"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "radhakishan-damani"
+      ]
+    },
+    {
+      "ticker": "GANESHBE",
+      "stock": "Ganesh Benzoplast",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 5.4,
+      "agg_base": 3.6,
+      "net_change": 1.8,
+      "owner_delta": 0,
+      "added_by": [
+        "anil-kumar-goel"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "anil-kumar-goel"
+      ]
+    },
+    {
+      "ticker": "KANORICHEM",
+      "stock": "Kanoria Chemicals",
+      "sector": "Chemicals",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 4.6,
+      "agg_base": 2.8,
+      "net_change": 1.8,
+      "owner_delta": 0,
+      "added_by": [
+        "sanjiv-dhireshbhai-shah"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "sanjiv-dhireshbhai-shah"
+      ]
+    },
+    {
+      "ticker": "RAIN",
+      "stock": "Rain Industries",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 1.7,
+      "agg_base": 0.0,
+      "net_change": 1.7,
+      "owner_delta": 1,
+      "added_by": [
+        "dolly-khanna"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dolly-khanna"
+      ]
+    },
+    {
+      "ticker": "HDFCAMC",
+      "stock": "HDFC AMC",
+      "sector": "Financials",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 1.7,
+      "agg_base": 0.0,
+      "net_change": 1.7,
+      "owner_delta": 1,
+      "added_by": [
+        "government-pension-fund-global"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "government-pension-fund-global"
+      ]
+    },
+    {
+      "ticker": "JSWENERGY",
+      "stock": "JSW Energy",
+      "sector": "Power",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 1.7,
+      "agg_base": 0.0,
+      "net_change": 1.7,
+      "owner_delta": 1,
+      "added_by": [
+        "gqg-partners"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "gqg-partners"
+      ]
+    },
+    {
+      "ticker": "MEDIASSIST",
+      "stock": "Medi Assist Healthcare",
+      "sector": "Healthcare",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 5.6,
+      "agg_base": 3.9,
+      "net_change": 1.7,
+      "owner_delta": 0,
+      "added_by": [
+        "mit"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "mit"
+      ]
+    },
+    {
+      "ticker": "FORTIS",
+      "stock": "Fortis Healthcare",
+      "sector": "Healthcare",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 3,
+      "agg_now": 9.6,
+      "agg_base": 8.0,
+      "net_change": 1.6,
+      "owner_delta": 1,
+      "added_by": [
+        "amansa-holdings"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "amansa-holdings",
+        "rakesh-jhunjhunwala",
+        "rekha-jhunjhunwala"
+      ]
+    },
+    {
+      "ticker": "DHRUV",
+      "stock": "Dhruv Consultancy",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 5.4,
+      "agg_base": 3.8,
+      "net_change": 1.6,
+      "owner_delta": 0,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "CONCORDCTRL",
+      "stock": "Concord Control",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 1.6,
+      "agg_base": 0.0,
+      "net_change": 1.6,
+      "owner_delta": 1,
+      "added_by": [
+        "ashish-kacholia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ashish-kacholia"
+      ]
+    },
+    {
+      "ticker": "KCP",
+      "stock": "KCP",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 1.6,
+      "agg_base": 0.0,
+      "net_change": 1.6,
+      "owner_delta": 1,
+      "added_by": [
+        "govindlal-m-parikh"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "govindlal-m-parikh"
+      ]
+    },
+    {
+      "ticker": "PAYTM",
+      "stock": "One97 Communications",
+      "sector": "Internet",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 2.7,
+      "agg_base": 1.2,
+      "net_change": 1.5,
+      "owner_delta": 1,
+      "added_by": [
+        "amansa-holdings"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "akash-bhanshali",
+        "amansa-holdings"
+      ]
+    },
+    {
+      "ticker": "MAFATIND",
+      "stock": "Mafatlal Industries",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 3.0,
+      "agg_base": 1.5,
+      "net_change": 1.5,
+      "owner_delta": 1,
+      "added_by": [
+        "minal-bharat-patel"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "bharat-jayantilal-patel",
+        "minal-bharat-patel"
+      ]
+    },
+    {
+      "ticker": "NAUKRI",
+      "stock": "Info Edge",
+      "sector": "Internet",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 4.2,
+      "agg_base": 2.8,
+      "net_change": 1.4,
+      "owner_delta": 1,
+      "added_by": [
+        "nalanda-india-fund"
+      ],
+      "reduced_by": [
+        "government-of-singapore"
+      ],
+      "investors": [
+        "government-of-singapore",
+        "nalanda-india-fund"
+      ]
+    },
+    {
+      "ticker": "MCX",
+      "stock": "Multi Commodity Exchange",
+      "sector": "Financials",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 4.6,
+      "agg_base": 3.2,
+      "net_change": 1.4,
+      "owner_delta": 1,
+      "added_by": [
+        "new-world-fund"
+      ],
+      "reduced_by": [
+        "government-pension-fund-global"
+      ],
+      "investors": [
+        "government-pension-fund-global",
+        "new-world-fund"
+      ]
+    },
+    {
+      "ticker": "BLUSPRING",
+      "stock": "Bluspring Enterprises",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 6.4,
+      "agg_base": 5.0,
+      "net_change": 1.4,
+      "owner_delta": 0,
+      "added_by": [
+        "ashish-dhawan"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ashish-dhawan"
+      ]
+    },
+    {
+      "ticker": "AEGISLOG",
+      "stock": "Aegis Logistics",
+      "sector": "Logistics",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 2.5,
+      "agg_base": 1.1,
+      "net_change": 1.4,
+      "owner_delta": 0,
+      "added_by": [
+        "smallcap-world-fund"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "smallcap-world-fund"
+      ]
+    },
+    {
+      "ticker": "IIFL",
+      "stock": "IIFL Finance",
+      "sector": "Financials",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 4.6,
+      "agg_base": 3.3,
+      "net_change": 1.3,
+      "owner_delta": 1,
+      "added_by": [
+        "ashish-dhawan"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ashish-dhawan",
+        "bank-muscat-india-fund"
+      ]
+    },
+    {
+      "ticker": "SRF",
+      "stock": "SRF",
+      "sector": "Chemicals",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 3.1,
+      "agg_base": 1.8,
+      "net_change": 1.3,
+      "owner_delta": 1,
+      "added_by": [
+        "amansa-holdings",
+        "government-pension-fund-global"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "amansa-holdings",
+        "government-pension-fund-global"
+      ]
+    },
+    {
+      "ticker": "ASHOKALCO",
+      "stock": "AeonX Digital",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 3.9,
+      "agg_base": 2.6,
+      "net_change": 1.3,
+      "owner_delta": 0,
+      "added_by": [
+        "porinju-v-veliyath"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "porinju-v-veliyath"
+      ]
+    },
+    {
+      "ticker": "SAFARI",
+      "stock": "Safari Industries",
+      "sector": "Consumer Durables",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 3,
+      "agg_now": 9.0,
+      "agg_base": 7.8,
+      "net_change": 1.2,
+      "owner_delta": 0,
+      "added_by": [
+        "pi-opportunities-fund-i",
+        "malabar-investments"
+      ],
+      "reduced_by": [
+        "ashish-kacholia"
+      ],
+      "investors": [
+        "ashish-kacholia",
+        "malabar-investments",
+        "pi-opportunities-fund-i"
+      ]
+    },
+    {
+      "ticker": "PANCHSHEEL",
+      "stock": "Panchsheel Organics",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 5.0,
+      "agg_base": 3.8,
+      "net_change": 1.2,
+      "owner_delta": 0,
+      "added_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "DICIND",
+      "stock": "DIC India",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 10.9,
+      "agg_base": 9.7,
+      "net_change": 1.2,
+      "owner_delta": 0,
+      "added_by": [
+        "hitesh-ramji-javeri"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "harsha-hitesh-javeri",
+        "hitesh-ramji-javeri"
+      ]
+    },
+    {
+      "ticker": "RAMCOIND",
+      "stock": "Ramco Industries",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 8.8,
+      "agg_base": 7.6,
+      "net_change": 1.2,
+      "owner_delta": 1,
+      "added_by": [
+        "hitesh-satishchandra-doshi",
+        "govindlal-m-parikh"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "govindlal-m-parikh",
+        "hitesh-satishchandra-doshi"
+      ]
+    },
+    {
+      "ticker": "APTECHT",
+      "stock": "Aptech",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 4,
+      "agg_now": 66.5,
+      "agg_base": 65.4,
+      "net_change": 1.1,
+      "owner_delta": 1,
+      "added_by": [
+        "madhusudan-kela"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "madhusudan-kela",
+        "radhakishan-damani",
+        "rakesh-jhunjhunwala",
+        "rekha-jhunjhunwala"
+      ]
+    },
+    {
+      "ticker": "VASCONEQ",
+      "stock": "Vascon Engineers",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 2.5,
+      "agg_base": 1.4,
+      "net_change": 1.1,
+      "owner_delta": 0,
+      "added_by": [
+        "ajay-upadhyaya"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "ajay-upadhyaya"
+      ]
+    },
+    {
+      "ticker": "BCCFUBA",
+      "stock": "BCC Fuba India",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 2.1,
+      "agg_base": 1.0,
+      "net_change": 1.1,
+      "owner_delta": 0,
+      "added_by": [
+        "sanjay-gupta"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "sanjay-gupta"
+      ]
+    },
+    {
+      "ticker": "AKCAPIT",
+      "stock": "AK Capital Services",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 2.4,
+      "agg_base": 1.3,
+      "net_change": 1.1,
+      "owner_delta": 0,
+      "added_by": [
+        "sanjiv-dhireshbhai-shah"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "sanjiv-dhireshbhai-shah"
+      ]
+    },
+    {
+      "ticker": "STYRENIX",
+      "stock": "Styrenix Performance",
+      "sector": "Chemicals",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 1.1,
+      "agg_base": 0.0,
+      "net_change": 1.1,
+      "owner_delta": 1,
+      "added_by": [
+        "vallabh-roopchand-bhanshali"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "vallabh-roopchand-bhanshali"
+      ]
+    },
+    {
+      "ticker": "BHARATFORG",
+      "stock": "Bharat Forge",
+      "sector": "Auto Components",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 1.1,
+      "agg_base": 0.0,
+      "net_change": 1.1,
+      "owner_delta": 1,
+      "added_by": [
+        "government-of-singapore"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "government-of-singapore"
+      ]
+    },
+    {
+      "ticker": "CHENNPETRO",
+      "stock": "Chennai Petroleum",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 1.0,
+      "agg_base": 0.0,
+      "net_change": 1.0,
+      "owner_delta": 1,
+      "added_by": [
+        "dolly-khanna"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dolly-khanna"
+      ]
+    },
+    {
+      "ticker": "SAVERA",
+      "stock": "Savera Industries",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 2.1,
+      "agg_base": 1.1,
+      "net_change": 1.0,
+      "owner_delta": 0,
+      "added_by": [
+        "dolly-khanna"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "dolly-khanna"
+      ]
+    },
+    {
+      "ticker": "GUFICBIO",
+      "stock": "Gufic BioSciences",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 1.0,
+      "agg_base": 0.0,
+      "net_change": 1.0,
+      "owner_delta": 1,
+      "added_by": [
+        "girish-gulati"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "girish-gulati"
+      ]
+    },
+    {
+      "ticker": "SUNPHARMA",
+      "stock": "Sun Pharmaceutical",
+      "sector": "Pharma",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 1.0,
+      "agg_base": 0.0,
+      "net_change": 1.0,
+      "owner_delta": 1,
+      "added_by": [
+        "government-pension-fund-global"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "government-pension-fund-global"
+      ]
+    },
+    {
+      "ticker": "LALPATHLAB",
+      "stock": "Dr Lal PathLabs",
+      "sector": "Healthcare",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 1,
+      "agg_now": 2.6,
+      "agg_base": 1.6,
+      "net_change": 1.0,
+      "owner_delta": 0,
+      "added_by": [
+        "smallcap-world-fund"
+      ],
+      "reduced_by": [],
+      "investors": [
+        "smallcap-world-fund"
+      ]
+    },
+    {
+      "ticker": "ADANIPORTS",
+      "stock": "Adani Ports",
+      "sector": "Infrastructure",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "added",
+      "owner_count": 2,
+      "agg_now": 3.0,
+      "agg_base": 2.3,
+      "net_change": 0.7,
+      "owner_delta": 1,
+      "added_by": [
+        "new-world-fund"
+      ],
+      "reduced_by": [
+        "gqg-partners"
+      ],
+      "investors": [
+        "gqg-partners",
+        "new-world-fund"
+      ]
+    },
+    {
+      "ticker": "STARHEALTH",
+      "stock": "Star Health",
+      "sector": "Insurance",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 5,
+      "agg_now": 11.6,
+      "agg_base": 35.8,
+      "net_change": -24.2,
+      "owner_delta": 1,
+      "added_by": [
+        "amansa-holdings"
+      ],
+      "reduced_by": [
+        "rakesh-jhunjhunwala",
+        "rekha-jhunjhunwala"
+      ],
+      "investors": [
+        "amansa-holdings",
+        "mit",
+        "pi-opportunities-fund-i",
+        "rakesh-jhunjhunwala",
+        "rekha-jhunjhunwala"
+      ]
+    },
+    {
+      "ticker": "SAMBANDAM",
+      "stock": "Sambandam Spinning Mills",
+      "sector": "Textiles",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 2,
+      "agg_now": 7.5,
+      "agg_base": 14.9,
+      "net_change": -7.4,
+      "owner_delta": -1,
+      "added_by": [],
+      "reduced_by": [
+        "vinodchandra-mansukhlal-parekh"
+      ],
+      "investors": [
+        "sanjeev-vinodchandra-parekh",
+        "shivani-tejas-trivedi"
+      ]
+    },
+    {
+      "ticker": "FLUIDOM",
+      "stock": "Fluidomat",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 13.7,
+      "agg_base": 20.7,
+      "net_change": -7.0,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "ashok-kumar-jain"
+      ],
+      "investors": [
+        "ashok-kumar-jain"
+      ]
+    },
+    {
+      "ticker": "RKFORGE",
+      "stock": "Ramkrishna Forgings",
+      "sector": "Auto Components",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 4,
+      "agg_now": 7.4,
+      "agg_base": 13.9,
+      "net_change": -6.5,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "smallcap-world-fund",
+        "lata-bhanshali",
+        "mit"
+      ],
+      "investors": [
+        "akash-bhanshali",
+        "lata-bhanshali",
+        "mit",
+        "smallcap-world-fund"
+      ]
+    },
+    {
+      "ticker": "ASAHIINDIA",
+      "stock": "Asahi India Glass",
+      "sector": "Auto Components",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 2,
+      "agg_now": 3.7,
+      "agg_base": 7.6,
+      "net_change": -3.9,
+      "owner_delta": -1,
+      "added_by": [],
+      "reduced_by": [
+        "anuj-anantrai-sheth"
+      ],
+      "investors": [
+        "hiten-anantrai-sheth",
+        "nemish-s-shah"
+      ]
+    },
+    {
+      "ticker": "LAURUSLABS",
+      "stock": "Laurus Labs",
+      "sector": "Pharma",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 3,
+      "agg_now": 7.1,
+      "agg_base": 10.4,
+      "net_change": -3.3,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "new-world-fund",
+        "smallcap-world-fund"
+      ],
+      "investors": [
+        "akash-bhanshali",
+        "new-world-fund",
+        "smallcap-world-fund"
+      ]
+    },
+    {
+      "ticker": "ADANIENSOL",
+      "stock": "Adani Energy Solutions",
+      "sector": "Power",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 1.7,
+      "agg_base": 4.8,
+      "net_change": -3.1,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "gqg-partners"
+      ],
+      "investors": [
+        "gqg-partners"
+      ]
+    },
+    {
+      "ticker": "DENTALKART",
+      "stock": "Vasa Denticity",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 2,
+      "agg_now": 8.7,
+      "agg_base": 11.5,
+      "net_change": -2.8,
+      "owner_delta": -1,
+      "added_by": [
+        "malabar-investments"
+      ],
+      "reduced_by": [
+        "ashish-kacholia",
+        "mukul-agrawal"
+      ],
+      "investors": [
+        "malabar-investments",
+        "mukul-agrawal"
+      ]
+    },
+    {
+      "ticker": "AVG",
+      "stock": "AVG Logistics",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 11.9,
+      "agg_base": 14.7,
+      "net_change": -2.8,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "sanjay-gupta"
+      ],
+      "investors": [
+        "sanjay-gupta"
+      ]
+    },
+    {
+      "ticker": "YASHO",
+      "stock": "Yasho Industries",
+      "sector": "Chemicals",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 2,
+      "agg_now": 5.5,
+      "agg_base": 8.2,
+      "net_change": -2.7,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "ashish-kacholia",
+        "malabar-investments"
+      ],
+      "investors": [
+        "ashish-kacholia",
+        "malabar-investments"
+      ]
+    },
+    {
+      "ticker": "MAXHEALTH",
+      "stock": "Max Healthcare",
+      "sector": "Healthcare",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 3.7,
+      "agg_base": 6.1,
+      "net_change": -2.4,
+      "owner_delta": -1,
+      "added_by": [],
+      "reduced_by": [
+        "monetary-authority-of-singapore",
+        "new-world-fund"
+      ],
+      "investors": [
+        "new-world-fund"
+      ]
+    },
+    {
+      "ticker": "GOKEX",
+      "stock": "Gokaldas Exports",
+      "sector": "Apparel",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 2.4,
+      "agg_base": 4.7,
+      "net_change": -2.3,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "goldman-sachs-india"
+      ],
+      "investors": [
+        "goldman-sachs-india"
+      ]
+    },
+    {
+      "ticker": "INOXWIND",
+      "stock": "Inox Wind",
+      "sector": "Capital Goods",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 2,
+      "agg_now": 4.0,
+      "agg_base": 6.2,
+      "net_change": -2.2,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "smallcap-world-fund"
+      ],
+      "investors": [
+        "akash-bhanshali",
+        "smallcap-world-fund"
+      ]
+    },
+    {
+      "ticker": "GAYAPROJ",
+      "stock": "Gayatri Projects",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 1.6,
+      "agg_base": 3.8,
+      "net_change": -2.2,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "satpal-khattar"
+      ],
+      "investors": [
+        "satpal-khattar"
+      ]
+    },
+    {
+      "ticker": "ADANIENT",
+      "stock": "Adani Enterprises",
+      "sector": "Conglomerate",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 1.8,
+      "agg_base": 3.9,
+      "net_change": -2.1,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "gqg-partners"
+      ],
+      "investors": [
+        "gqg-partners"
+      ]
+    },
+    {
+      "ticker": "BETA",
+      "stock": "Beta Drugs",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 10.5,
+      "agg_base": 12.5,
+      "net_change": -2.0,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "ashish-kacholia"
+      ],
+      "investors": [
+        "ashish-kacholia"
+      ]
+    },
+    {
+      "ticker": "INNOVATORS",
+      "stock": "Innovators Facade Sys",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 8.7,
+      "agg_base": 10.7,
+      "net_change": -2.0,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "vijay-kishanlal-kedia"
+      ],
+      "investors": [
+        "vijay-kishanlal-kedia"
+      ]
+    },
+    {
+      "ticker": "RELIGARE",
+      "stock": "Religare Enterprises",
+      "sector": "Financials",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 7.3,
+      "agg_base": 9.1,
+      "net_change": -1.8,
+      "owner_delta": -1,
+      "added_by": [
+        "ashish-dhawan"
+      ],
+      "reduced_by": [
+        "dilipkumar-lakhi"
+      ],
+      "investors": [
+        "ashish-dhawan"
+      ]
+    },
+    {
+      "ticker": "IXIGO",
+      "stock": "LE Travenues Tech",
+      "sector": "Internet",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 3.9,
+      "agg_base": 5.7,
+      "net_change": -1.8,
+      "owner_delta": -1,
+      "added_by": [],
+      "reduced_by": [
+        "monetary-authority-of-singapore"
+      ],
+      "investors": [
+        "malabar-investments"
+      ]
+    },
+    {
+      "ticker": "XPROINDIA",
+      "stock": "Xpro",
+      "sector": "Industrials",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 4,
+      "agg_now": 16.1,
+      "agg_base": 17.7,
+      "net_change": -1.6,
+      "owner_delta": 0,
+      "added_by": [
+        "vanaja-sundar-iyer"
+      ],
+      "reduced_by": [
+        "ashish-kacholia"
+      ],
+      "investors": [
+        "ashish-kacholia",
+        "malabar-investments",
+        "urjita-master",
+        "vanaja-sundar-iyer"
+      ]
+    },
+    {
+      "ticker": "THOMASCOTT",
+      "stock": "Thomas Scott",
+      "sector": "Apparel",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 3,
+      "agg_now": 10.8,
+      "agg_base": 12.4,
+      "net_change": -1.6,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "shankar-sharma"
+      ],
+      "investors": [
+        "ashish-kacholia",
+        "shankar-sharma",
+        "suresh-kumar-agarwal"
+      ]
+    },
+    {
+      "ticker": "TAALTECH",
+      "stock": "TAAL Tech",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 3,
+      "agg_now": 11.1,
+      "agg_base": 12.7,
+      "net_change": -1.6,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "mukul-agrawal",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "JSTL",
+      "stock": "Jeevan Scientific",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 2,
+      "agg_now": 5.2,
+      "agg_base": 6.8,
+      "net_change": -1.6,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "SOMANYCERA",
+      "stock": "Somany Ceramics",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 1.6,
+      "agg_base": 3.2,
+      "net_change": -1.6,
+      "owner_delta": -1,
+      "added_by": [],
+      "reduced_by": [
+        "vinodchandra-mansukhlal-parekh"
+      ],
+      "investors": [
+        "sanjeev-vinodchandra-parekh"
+      ]
+    },
+    {
+      "ticker": "AGI",
+      "stock": "AGI Greenpac",
+      "sector": "Packaging",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 2,
+      "agg_now": 6.3,
+      "agg_base": 7.8,
+      "net_change": -1.5,
+      "owner_delta": -1,
+      "added_by": [],
+      "reduced_by": [
+        "vinodchandra-mansukhlal-parekh"
+      ],
+      "investors": [
+        "ashish-dhawan",
+        "sanjeev-vinodchandra-parekh"
+      ]
+    },
+    {
+      "ticker": "MANAPPURAM",
+      "stock": "Manappuram Finance",
+      "sector": "Financials",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 5.0,
+      "agg_base": 6.5,
+      "net_change": -1.5,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "smallcap-world-fund"
+      ],
+      "investors": [
+        "smallcap-world-fund"
+      ]
+    },
+    {
+      "ticker": "RBLBANK",
+      "stock": "RBL Bank",
+      "sector": "Banks",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 1.2,
+      "agg_base": 2.7,
+      "net_change": -1.5,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "smallcap-world-fund"
+      ],
+      "investors": [
+        "smallcap-world-fund"
+      ]
+    },
+    {
+      "ticker": "PATANJALI",
+      "stock": "Patanjali Foods",
+      "sector": "FMCG",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 2.3,
+      "agg_base": 3.7,
+      "net_change": -1.4,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "gqg-partners"
+      ],
+      "investors": [
+        "gqg-partners"
+      ]
+    },
+    {
+      "ticker": "KALYANICAST",
+      "stock": "Kalyani Cast-Tech",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 4.2,
+      "agg_base": 5.5,
+      "net_change": -1.3,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "girish-gulati"
+      ],
+      "investors": [
+        "girish-gulati"
+      ]
+    },
+    {
+      "ticker": "PNBHOUSING",
+      "stock": "PNB Housing Finance",
+      "sector": "Financials",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 2.4,
+      "agg_base": 3.7,
+      "net_change": -1.3,
+      "owner_delta": -1,
+      "added_by": [
+        "pi-opportunities-fund-i"
+      ],
+      "reduced_by": [
+        "monetary-authority-of-singapore"
+      ],
+      "investors": [
+        "pi-opportunities-fund-i"
+      ]
+    },
+    {
+      "ticker": "TALBROAUTO",
+      "stock": "Talbros Automotive",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 1.2,
+      "agg_base": 2.4,
+      "net_change": -1.2,
+      "owner_delta": -1,
+      "added_by": [],
+      "reduced_by": [
+        "vinodchandra-mansukhlal-parekh"
+      ],
+      "investors": [
+        "sanjeev-vinodchandra-parekh"
+      ]
+    },
+    {
+      "ticker": "WINDMACHIN",
+      "stock": "Windsor Machines",
+      "sector": "Capital Goods",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 6.3,
+      "agg_base": 7.5,
+      "net_change": -1.2,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "madhusudan-kela"
+      ],
+      "investors": [
+        "madhusudan-kela"
+      ]
+    },
+    {
+      "ticker": "RPTECH",
+      "stock": "Rashi Peripherals",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 1.2,
+      "agg_base": 2.4,
+      "net_change": -1.2,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "madhusudan-kela"
+      ],
+      "investors": [
+        "madhusudan-kela"
+      ]
+    },
+    {
+      "ticker": "ITC",
+      "stock": "ITC",
+      "sector": "FMCG",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 2.0,
+      "agg_base": 3.2,
+      "net_change": -1.2,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "gqg-partners"
+      ],
+      "investors": [
+        "gqg-partners"
+      ]
+    },
+    {
+      "ticker": "ICICIBANK",
+      "stock": "ICICI Bank",
+      "sector": "Banks",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 2,
+      "agg_now": 2.7,
+      "agg_base": 3.8,
+      "net_change": -1.1,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "government-of-singapore",
+        "government-pension-fund-global"
+      ],
+      "investors": [
+        "government-of-singapore",
+        "government-pension-fund-global"
+      ]
+    },
+    {
+      "ticker": "ORIENTBELL",
+      "stock": "Orient Bell",
+      "sector": "Building Materials",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 3.8,
+      "agg_base": 4.9,
+      "net_change": -1.1,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "porinju-v-veliyath"
+      ],
+      "investors": [
+        "porinju-v-veliyath"
+      ]
+    },
+    {
+      "ticker": "JOSTS",
+      "stock": "Jost's Engineering",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 4.4,
+      "agg_base": 5.5,
+      "net_change": -1.1,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "sharad-kanayalal-shah"
+      ],
+      "investors": [
+        "sharad-kanayalal-shah"
+      ]
+    },
+    {
+      "ticker": "NIPPOBATRY",
+      "stock": "Indo National",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 4.2,
+      "agg_base": 5.3,
+      "net_change": -1.1,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "sharad-kanayalal-shah"
+      ],
+      "investors": [
+        "sharad-kanayalal-shah"
+      ]
+    },
+    {
+      "ticker": "ADANIGREEN",
+      "stock": "Adani Green Energy",
+      "sector": "Power",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 3.2,
+      "agg_base": 4.3,
+      "net_change": -1.1,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "gqg-partners"
+      ],
+      "investors": [
+        "gqg-partners"
+      ]
+    },
+    {
+      "ticker": "PARAS",
+      "stock": "Paras Defence",
+      "sector": "Defence",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 2.2,
+      "agg_base": 3.3,
+      "net_change": -1.1,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "abu-dhabi-investment-authority"
+      ],
+      "investors": [
+        "abu-dhabi-investment-authority"
+      ]
+    },
+    {
+      "ticker": "AZAD",
+      "stock": "Azad Engineering",
+      "sector": "Defence",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 1.5,
+      "agg_base": 2.6,
+      "net_change": -1.1,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "abu-dhabi-investment-authority"
+      ],
+      "investors": [
+        "abu-dhabi-investment-authority"
+      ]
+    },
+    {
+      "ticker": "CENTUM",
+      "stock": "Centum Electronics",
+      "sector": "Electronics",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 3,
+      "agg_now": 5.5,
+      "agg_base": 6.5,
+      "net_change": -1.0,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "minal-bharat-patel",
+        "bharat-jayantilal-patel",
+        "shivani-tejas-trivedi"
+      ],
+      "investors": [
+        "bharat-jayantilal-patel",
+        "minal-bharat-patel",
+        "shivani-tejas-trivedi"
+      ]
+    },
+    {
+      "ticker": "NEULANDLAB",
+      "stock": "Neuland Laboratories",
+      "sector": "Pharma",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 3,
+      "agg_now": 8.8,
+      "agg_base": 9.8,
+      "net_change": -1.0,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "malabar-investments"
+      ],
+      "investors": [
+        "malabar-investments",
+        "mukul-agrawal",
+        "vijay-kishanlal-kedia"
+      ]
+    },
+    {
+      "ticker": "ADVAIT",
+      "stock": "Advait Energy",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 2,
+      "agg_now": 2.2,
+      "agg_base": 3.2,
+      "net_change": -1.0,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "ashish-kacholia"
+      ],
+      "investors": [
+        "ashish-kacholia",
+        "vijay-kishanlal-kedia"
+      ]
+    },
+    {
+      "ticker": "KPL",
+      "stock": "Kwality Pharma",
+      "sector": "Unknown",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 2,
+      "agg_now": 2.8,
+      "agg_base": 3.8,
+      "net_change": -1.0,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ],
+      "investors": [
+        "dheeraj-kumar-lohia",
+        "raj-kumar-lohia"
+      ]
+    },
+    {
+      "ticker": "DIVISLAB",
+      "stock": "Divi's Laboratories",
+      "sector": "Pharma",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 2,
+      "agg_now": 3.9,
+      "agg_base": 4.9,
+      "net_change": -1.0,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "government-of-singapore",
+        "government-pension-fund-global"
+      ],
+      "investors": [
+        "government-of-singapore",
+        "government-pension-fund-global"
+      ]
+    },
+    {
+      "ticker": "AXISBANK",
+      "stock": "Axis Bank",
+      "sector": "Banks",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 2,
+      "agg_now": 3.2,
+      "agg_base": 4.2,
+      "net_change": -1.0,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "government-of-singapore",
+        "government-pension-fund-global"
+      ],
+      "investors": [
+        "government-of-singapore",
+        "government-pension-fund-global"
+      ]
+    },
+    {
+      "ticker": "TDPOWERSYS",
+      "stock": "TD Power Systems",
+      "sector": "Capital Goods",
+      "quarter": "Sep 2026",
+      "window_quarters": [
+        "Mar 2026",
+        "Jun 2026",
+        "Sep 2026"
+      ],
+      "kind": "reduced",
+      "owner_count": 1,
+      "agg_now": 1.4,
+      "agg_base": 2.4,
+      "net_change": -1.0,
+      "owner_delta": 0,
+      "added_by": [],
+      "reduced_by": [
+        "goldman-sachs-india"
+      ],
+      "investors": [
+        "goldman-sachs-india"
+      ]
     }
   ],
   "promoter_alignment": [],
