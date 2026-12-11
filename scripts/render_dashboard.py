@@ -454,8 +454,8 @@ V.patterns=function(){
   }
   var wr=((PAT&&PAT.win_rate)||[]).filter(function(w){return w.priced_entries;});
   h+='<div class="grid2">';
-  h+=blk("First-ever appearances","Stocks entering superstar portfolios for the first time since tracking began. Activates once a second snapshot exists.",
-    PAT&&PAT.new_entrants,function(e){return '<div>'+dot(G)+sL(e.ticker,e.stock)+' <span class="muted">'+e.owner_count+' owner(s)</span></div>';});
+  h+=blk("Recent activity (last 3 quarters)","New names first bought in the last 3 quarters, plus existing holdings where superstars materially added (ADD) or reduced (TRIM). Deviation is net aggregate superstar stake; click a stock for per-investor moves.",
+    PAT&&PAT.new_entrants,function(e){var k=e.kind==='new'?'NEW':(e.kind==='added'?'ADD':'TRIM');var col=e.kind==='reduced'?R:(e.kind==='new'?A:G);var nc=(e.net_change>0?'+':'')+e.net_change;return '<div>'+dot(col)+'<b>'+k+'</b> '+sL(e.ticker,e.stock)+' <span class="muted">'+nc+'pp agg'+(e.owner_delta?', '+(e.owner_delta>0?'+':'')+e.owner_delta+' owner':'')+', '+e.owner_count+' held</span></div>';});
   h+=blk("Promoter alignment","Promoter open-market activity coinciding with superstar buying. Requires SAST data.",
     PAT&&PAT.promoter_alignment,function(p){return '<div>'+dot(p.double_confirmation?G:R)+'<b>'+(p.double_confirmation?"Both buying":"Promoter selling")+
       ':</b> '+sL(p.ticker,p.stock)+'</div>';});

@@ -141,25 +141,74 @@ def compute_overlap(snap, stock_owners):
     return {"ids": ids, "matrix": matrix, "pairs": sorted(pairs, key=lambda p: -p["similarity"])[:20]}
 
 
+NE_WINDOW = 3          # trailing quarters the radar covers
+NE_MIN_AGG_MOVE = 1.0  # min |net aggregate superstar stake %| over window to flag added/reduced
+
 def compute_new_entrants(snap, stock_owners, stock_name, stock_sector):
-    """Stocks appearing in a superstar portfolio for the first time ever.
-    Requires meta.known_tickers (union of tickers from prior snapshots). On a
-    baseline run there is no prior universe, so EVERY stock would look new;
-    return empty rather than emit false positives. Radar activates from run 2."""
-    known = set(snap.get("meta", {}).get("known_tickers", []))
-    if not known:
-        return []
+    """Trailing-3-quarter activity radar. Surfaces, over the last NE_WINDOW quarters:
+      - NEW names: first appeared in ANY superstar portfolio within the window
+        (no superstar held them in the quarter just before the window).
+      - ADDED / REDUCED names: existing holdings where the aggregate superstar
+        stake (sum of holding % across all superstar owners) moved materially
+        (>= NE_MIN_AGG_MOVE pp net, or a change in the number of owners) over the
+        window. Deviation is measured AGGREGATE across superstars; the per-investor
+        movers are listed for drill-down. Needs >= NE_WINDOW+1 quarters of history."""
     quarters = snap.get("meta", {}).get("quarters", [])
+    N = len(quarters)
+    if N < NE_WINDOW + 1:
+        return []
+    i_now = N - 1                 # latest quarter
+    i_base = N - 1 - NE_WINDOW    # quarter immediately BEFORE the window
+    # gather per-stock trajectories from full holdings
+    agg = {}  # tk -> {"now":float,"base":float,"own_now":set,"own_base":set,"ever_before":bool,"movers":{id:delta}}
+    for inv in snap.get("investors", []):
+        iid = inv["id"]
+        for h in inv.get("holdings", []):
+            hist = h.get("history") or []
+            if len(hist) < N:
+                hist = hist + [None] * (N - len(hist))
+            tk = h.get("ticker") or h.get("stock", "").upper().replace(" ", "-")
+            a = agg.setdefault(tk, {"now": 0.0, "base": 0.0, "own_now": set(),
+                                    "own_base": set(), "ever_before": False, "movers": {}})
+            now = hist[i_now]; base = hist[i_base]
+            if now is not None:
+                a["now"] += now; a["own_now"].add(iid)
+            if base is not None:
+                a["base"] += base; a["own_base"].add(iid)
+            if any(hist[q] is not None for q in range(0, i_base + 1)):
+                a["ever_before"] = True
+            d = (now or 0) - (base or 0)
+            if abs(d) > 1e-9:
+                a["movers"][iid] = round(d, 2)
     out = []
-    for tk, owners in stock_owners.items():
-        if tk not in known:
-            out.append({
-                "ticker": tk, "stock": stock_name.get(tk, tk), "sector": stock_sector.get(tk),
-                "quarter": quarters[-1] if quarters else "latest",
-                "investors": [o["id"] for o in owners],
-                "owner_count": len(owners),
-            })
-    return sorted(out, key=lambda x: -x["owner_count"])
+    for tk, a in agg.items():
+        if not a["own_now"]:
+            continue
+        net = round(a["now"] - a["base"], 2)
+        own_delta = len(a["own_now"]) - len(a["own_base"])
+        is_new = (not a["ever_before"])
+        if is_new:
+            kind = "new"
+        elif net >= NE_MIN_AGG_MOVE or (own_delta >= 1 and net >= 0.3):
+            kind = "added"
+        elif net <= -NE_MIN_AGG_MOVE or (own_delta <= -1 and net <= -0.3):
+            kind = "reduced"
+        else:
+            continue
+        movers = sorted(a["movers"].items(), key=lambda x: -abs(x[1]))
+        out.append({
+            "ticker": tk, "stock": stock_name.get(tk, tk), "sector": stock_sector.get(tk),
+            "quarter": quarters[-1], "window_quarters": quarters[-NE_WINDOW:],
+            "kind": kind, "owner_count": len(a["own_now"]),
+            "agg_now": round(a["now"], 2), "agg_base": round(a["base"], 2),
+            "net_change": net, "owner_delta": own_delta,
+            "added_by": [m for m, d in movers if d > 0],
+            "reduced_by": [m for m, d in movers if d < 0],
+            "investors": sorted(a["own_now"]),
+        })
+    order = {"new": 0, "added": 1, "reduced": 2}
+    out.sort(key=lambda x: (order[x["kind"]], -abs(x["net_change"]), -x["owner_count"]))
+    return out
 
 
 def compute_promoter_alignment(snap, stock_owners, stock_name):
