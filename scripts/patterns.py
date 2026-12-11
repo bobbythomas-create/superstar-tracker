@@ -227,6 +227,12 @@ def compute_shadow(snap, stock_name, stock_sector):
         return (stocks.get(tk, {}).get("liquidity", {}) or {})
 
     # ---- per-investor shadow score (active + promoter only) ----
+    # Marquee aces: proven, widely-followed, long track record. These float to the top;
+    # among them, concentration / tenure / AUM order them.
+    MARQUEE = ['jhunjhunwala','radhakishan-damani','ramesh-damani','kacholia','kedia',
+               'mukul-agrawal','dolly-khanna','sunil-singhania','madhusudan-kela','ashish-dhawan',
+               'anil-kumar-goel','porinju','dilipkumar-lakhi','nemish','bhavook-tripathi',
+               'akash-bhanshali','gqg','nalanda','amansa','mohnish-pabrai','steadview','malabar']
     inv_rows = []
     active_ids = set()
     for inv in snap["investors"]:
@@ -234,22 +240,27 @@ def compute_shadow(snap, stock_name, stock_sector):
         hold = inv.get("holdings", [])
         if cls == "active":
             active_ids.add(inv["id"])
+        is_ace = any(k in inv["id"] for k in MARQUEE)
         if cls not in ("active", "promoter") or not hold:
             inv_rows.append({"id": inv["id"], "name": inv.get("name"), "type": inv.get("type"),
-                             "invclass": cls, "shadow_score": None, "n_holdings": len(hold)})
+                             "invclass": cls, "shadow_score": None, "n_holdings": len(hold),
+                             "marquee": is_ace})
             continue
         n = len(hold)
         tenures = [sum(1 for v in (h.get("history") or []) if v is not None) for h in hold]
         avg_ten = sum(tenures) / n if n else 0
         easy = sum(1 for h in hold if liq(h.get("ticker")).get("tier") in ("easy", "moderate"))
         repl = easy / n if n else 0
-        # concentration sweet spot: a real book (5-20 names), not a lone >1% stake
-        conc = 0.3 if n < 4 else (1.0 if n <= 15 else 0.6 if n <= 30 else 0.25)
-        score = round(100*(0.30*conc + 0.30*min(avg_ten/12, 1) + 0.25*repl + 0.15*(1 if n >= 4 else 0)))
+        conc = 0.3 if n < 4 else (1.0 if n <= 15 else 0.7 if n <= 30 else 0.4)
+        aum = min((inv.get("portfolio_value_cr") or 0) / 20000.0, 1.0)
+        score = round(100*(0.25*conc + 0.18*min(avg_ten/12, 1) + 0.17*repl
+                           + 0.10*aum + 0.30*(1 if is_ace else 0)))
         inv_rows.append({"id": inv["id"], "name": inv.get("name"), "type": inv.get("type"),
-                         "invclass": cls, "shadow_score": score, "n_holdings": n,
-                         "avg_tenure_q": round(avg_ten, 1), "replicable_pct": round(100*repl)})
-    inv_rows.sort(key=lambda r: (r["shadow_score"] is not None, r["shadow_score"] or 0), reverse=True)
+                         "invclass": cls, "shadow_score": score, "n_holdings": n, "marquee": is_ace,
+                         "avg_tenure_q": round(avg_ten, 1), "replicable_pct": round(100*repl),
+                         "aum_cr": inv.get("portfolio_value_cr")})
+    inv_rows.sort(key=lambda r: (r["shadow_score"] is not None, r.get("marquee", False),
+                                 r["shadow_score"] or 0), reverse=True)
 
     # ---- clone basket: stocks held by active pickers, by consensus then recency ----
     agg = {}
