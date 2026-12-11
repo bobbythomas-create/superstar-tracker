@@ -41,111 +41,7 @@
         "count": 2
       },
       {
-        "stock": "Superhouse",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Frog Innovations",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Mahalaxmi Rubtech",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Praveg",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Homesfy Realty",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Lancor Holdings",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Panchsheel Organics",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Universal Autofoundry",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Shree Pacetronix",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Lohia Corp",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
         "stock": "Gujarat Terce",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Milton Industries",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Digikore Studios",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Mohini Health",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -161,7 +57,87 @@
         "count": 2
       },
       {
+        "stock": "Milton Industries",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Shree Pacetronix",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Cadsys",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
         "stock": "Deep Polymers",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Digikore Studios",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Panchsheel Organics",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Praveg",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Mahalaxmi Rubtech",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Lohia Corp",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Superhouse",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Homesfy Realty",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -177,7 +153,31 @@
         "count": 2
       },
       {
-        "stock": "Cadsys",
+        "stock": "Indian Emulsifiers",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Mohini Health",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Universal Autofoundry",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Lancor Holdings",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -201,7 +201,7 @@
         "count": 2
       },
       {
-        "stock": "Indian Emulsifiers",
+        "stock": "Frog Innovations",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -284,14 +284,6 @@
         "count": 2
       },
       {
-        "stock": "Kwality Pharma",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
         "stock": "Modern Dairies",
         "investors": [
           "dheeraj-kumar-lohia",
@@ -324,6 +316,14 @@
         "count": 2
       },
       {
+        "stock": "Kwality Pharma",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
         "stock": "Centum Electronics",
         "investors": [
           "minal-bharat-patel",
@@ -348,7 +348,7 @@
         "count": 2
       },
       {
-        "stock": "Divi's Laboratories",
+        "stock": "ICICI Bank",
         "investors": [
           "government-of-singapore",
           "government-pension-fund-global"
@@ -356,7 +356,7 @@
         "count": 2
       },
       {
-        "stock": "ICICI Bank",
+        "stock": "Divi's Laboratories",
         "investors": [
           "government-of-singapore",
           "government-pension-fund-global"
@@ -377,21 +377,19 @@
     {
       "id": "ajay-upadhyaya",
       "status": "tracked",
-      "new_positions": [],
+      "new_positions": [
+        "Service Care"
+      ],
       "exited": [],
       "added": [
         "Camlin Fine Sciences",
         "Genus Power",
-        "Mamata Machinery",
         "Omaxe",
-        "OnMobile Global",
-        "Service Care",
-        "Vascon Engineers"
+        "OnMobile Global"
       ],
       "trimmed": [
         "Kirloskar Electric",
-        "Skipper",
-        "Time Technoplast"
+        "Skipper"
       ]
     },
     {
@@ -399,13 +397,8 @@
       "status": "tracked",
       "new_positions": [],
       "exited": [],
-      "added": [
-        "Aptus Value Housing",
-        "Dilip Buildcon",
-        "Greenlam Industries"
-      ],
+      "added": [],
       "trimmed": [
-        "Schneider Electric",
         "Sudarshan Chemical"
       ]
     },
@@ -414,13 +407,12 @@
       "status": "tracked",
       "new_positions": [
         "Credent Connect N Care",
-        "Hero Motors"
+        "Hero Motors",
+        "Veekayem Fashion"
       ],
       "exited": [],
       "added": [],
-      "trimmed": [
-        "Regency Fincorp"
-      ]
+      "trimmed": []
     },
     {
       "id": "anil-kumar-goel",
@@ -431,14 +423,10 @@
         "Amarjothi Spinning Mills",
         "Dalmia Bharat Sugar",
         "Ganesh Benzoplast",
-        "Kamat Hotels",
         "Sportking India"
       ],
       "trimmed": [
         "Avadh Sugar & Energy",
-        "Ecoplast",
-        "Panama Petrochem",
-        "Sarla Performance Fibers",
         "Uttam Sugar Mills"
       ]
     },
@@ -448,22 +436,17 @@
       "new_positions": [],
       "exited": [],
       "added": [],
-      "trimmed": [
-        "Arihant Capital",
-        "Themis Medicare"
-      ]
+      "trimmed": []
     },
     {
       "id": "ashish-dhawan",
       "status": "tracked",
       "new_positions": [
-        "Allcargo Global"
+        "Allcargo Global",
+        "Equitas Small Finance Bank"
       ],
       "exited": [],
       "added": [
-        "Bluspring Enterprises",
-        "Equitas Small Finance Bank",
-        "IIFL Finance",
         "Religare Enterprises"
       ],
       "trimmed": []
@@ -472,26 +455,25 @@
       "id": "ashish-kacholia",
       "status": "tracked",
       "new_positions": [
-        "Asian Energy",
-        "ESDS Software Solution"
+        "BEW Engineering",
+        "Concord Control",
+        "DU Digital Global",
+        "ESDS Software Solution",
+        "Infinium Pharmachem",
+        "Inflame Appliances",
+        "SG Finserve"
       ],
       "exited": [],
       "added": [
-        "Concord Control",
         "Stove Kraft"
       ],
       "trimmed": [
         "Advait Energy",
-        "BEW Engineering",
         "Beta Drugs",
         "Carysil",
         "Knowledge Marine Engg",
-        "SG Finserve",
         "Safari Industries",
         "Shaily Engineering",
-        "Tanfac Industries",
-        "Texel Industries",
-        "Vasa Denticity",
         "Xpro",
         "Yasho Industries"
       ]
@@ -499,20 +481,12 @@
     {
       "id": "ashok-kumar-jain",
       "status": "tracked",
-      "new_positions": [
-        "Arihant Capital"
-      ],
+      "new_positions": [],
       "exited": [],
       "added": [
-        "Ceejay Finance",
-        "GeeCee Ventures",
-        "Jocil",
-        "Le Lavoir",
-        "Mahaveer Infoway"
+        "GeeCee Ventures"
       ],
-      "trimmed": [
-        "Fluidomat"
-      ]
+      "trimmed": []
     },
     {
       "id": "atim-kabra",
@@ -531,49 +505,46 @@
       "status": "tracked",
       "new_positions": [],
       "exited": [],
-      "added": [
-        "Rubfila Intl"
-      ],
-      "trimmed": [
-        "Centum Electronics"
-      ]
+      "added": [],
+      "trimmed": []
     },
     {
       "id": "dheeraj-kumar-lohia",
       "status": "tracked",
       "new_positions": [
+        "Aditya Consumer Mktg",
+        "BEW Engineering",
+        "Cadsys",
+        "Digikore Studios",
         "Frog Innovations",
+        "Hanman Fit",
+        "Homesfy Realty",
         "Indian Emulsifiers",
         "Lohia Corp",
         "Mahalaxmi Rubtech",
+        "Milton Industries",
+        "Mohini Health",
         "Praveg",
-        "Prima Innovation",
-        "Total Transport"
+        "Superhouse",
+        "delaPlex"
       ],
       "exited": [],
       "added": [
-        "BEW Engineering",
         "Deep Polymers",
         "Gujarat Terce",
-        "Homesfy Realty",
         "Kerala Ayurveda",
         "Lancor Holdings",
-        "Liberty Shoes",
-        "Linc",
         "Panchsheel Organics",
-        "Prima Plastics",
+        "Prima Innovation",
         "Shree Pacetronix",
-        "Universal Autofoundry",
-        "Veto Switchgears"
+        "Universal Autofoundry"
       ],
       "trimmed": [
-        "EPIC Energy",
         "HCKK Ventures",
         "Jeevan Scientific",
         "Kwality Pharma",
-        "Lincoln Pharma",
-        "TAAL Tech",
-        "delaPlex"
+        "Modern Dairies",
+        "TAAL Tech"
       ]
     },
     {
@@ -582,10 +553,7 @@
       "new_positions": [],
       "exited": [],
       "added": [],
-      "trimmed": [
-        "Religare Enterprises",
-        "Welspun Enterprises"
-      ]
+      "trimmed": []
     },
     {
       "id": "dipak-kanayalal-shah",
@@ -593,7 +561,6 @@
       "new_positions": [],
       "exited": [],
       "added": [
-        "Gujarat Apollo Ind",
         "Indo Borax",
         "Majestic Auto",
         "Omax Autos"
@@ -647,21 +614,17 @@
       "id": "hitesh-satishchandra-doshi",
       "status": "tracked",
       "new_positions": [
-        "Fine Organic Industries",
         "Genesys International",
         "Huhtamaki India",
         "Ramco Industries",
-        "Schneider Electric President Systems",
         "Wheels India"
       ],
       "exited": [],
       "added": [
-        "Banswara Syntex",
         "Dai Ichi Karkaria",
         "Uni Abex Alloy Products"
       ],
       "trimmed": [
-        "Aditya Birla Real Estate",
         "EID Parry India"
       ]
     },
@@ -705,12 +668,12 @@
     {
       "id": "mahendra-girdharilal",
       "status": "tracked",
-      "new_positions": [],
+      "new_positions": [
+        "Riddhi Steel & Tube"
+      ],
       "exited": [],
       "added": [],
-      "trimmed": [
-        "Rishi Laser"
-      ]
+      "trimmed": []
     },
     {
       "id": "minal-bharat-patel",
@@ -731,7 +694,8 @@
       "new_positions": [
         "Anawil Wire Engineering",
         "Apsis Aerocom",
-        "Arisinfra Solutions",
+        "Concord Control",
+        "E to E Transportation",
         "ESDS Software Solution",
         "Innomet Advanced Materials",
         "Manipal Payment and Identity",
@@ -739,29 +703,26 @@
         "Purple Style Labs",
         "Recode Studios",
         "Safety Controls Devices",
-        "Tega Industries"
+        "Sahasra Electronic Solutions",
+        "Solarium Green Energy",
+        "Tega Industries",
+        "True Colors",
+        "Unified Data Tech Solutions",
+        "Yaap Digital",
+        "Zelio EMobility"
       ],
       "exited": [],
       "added": [
-        "Laxmi Finance",
-        "Lux Industries",
-        "Prakash Industries",
-        "Sahasra Electronic Solutions",
-        "Valor Estate",
-        "Yaap Digital"
+        "Arisinfra Solutions",
+        "Prakash Industries"
       ],
       "trimmed": [
         "Autoriders Intl",
-        "Concord Control",
         "Hirect",
         "Intellect Design Arena",
         "KRN Heat Exchanger",
         "Oriental Rail",
-        "Osel Devices",
-        "Raymond Lifestyle",
-        "Strides Pharma",
-        "Vasa Denticity",
-        "Vidhi Specialty Food"
+        "Vasa Denticity"
       ]
     },
     {
@@ -770,65 +731,62 @@
       "new_positions": [],
       "exited": [],
       "added": [],
-      "trimmed": [
-        "Lakshmi Machine Works"
-      ]
+      "trimmed": []
     },
     {
       "id": "porinju-v-veliyath",
       "status": "tracked",
       "new_positions": [
+        "RPSG Ventures",
         "Veegaland Developers"
       ],
       "exited": [],
       "added": [
-        "AeonX Digital",
-        "Apollo Sindoori Hotels",
-        "R K Swamy"
+        "AeonX Digital"
       ],
       "trimmed": [
         "Aurum Proptech",
         "Kerala Ayurveda",
-        "Orient Bell",
-        "RPSG Ventures"
+        "Orient Bell"
       ]
     },
     {
       "id": "raj-kumar-lohia",
       "status": "tracked",
       "new_positions": [
+        "Aditya Consumer Mktg",
+        "BEW Engineering",
+        "Cadsys",
+        "Digikore Studios",
         "Frog Innovations",
+        "Hanman Fit",
+        "Homesfy Realty",
         "Indian Emulsifiers",
         "Lohia Corp",
         "Mahalaxmi Rubtech",
+        "Milton Industries",
+        "Mohini Health",
         "Praveg",
-        "Prima Innovation",
-        "Total Transport"
+        "Superhouse",
+        "delaPlex"
       ],
       "exited": [],
       "added": [
-        "BEW Engineering",
         "Deep Polymers",
         "Gujarat Terce",
-        "Homesfy Realty",
         "Kerala Ayurveda",
         "Lancor Holdings",
-        "Liberty Shoes",
-        "Linc",
         "Panchsheel Organics",
-        "Prima Plastics",
+        "Prima Innovation",
         "Shree Pacetronix",
-        "Universal Autofoundry",
-        "Veto Switchgears"
+        "Universal Autofoundry"
       ],
       "trimmed": [
-        "EPIC Energy",
         "HCKK Ventures",
         "Jeevan Scientific",
         "Kwality Pharma",
-        "Lincoln Pharma",
-        "TAAL Tech",
-        "delaPlex"
+        "Modern Dairies",
+        "TAAL Tech"
       ]
     },
     {
@@ -837,11 +795,7 @@
       "new_positions": [],
       "exited": [],
       "added": [],
-      "trimmed": [
-        "Baazar Style Retail",
-        "Canara Bank",
-        "Star Health"
-      ]
+      "trimmed": []
     },
     {
       "id": "rekha-jhunjhunwala",
@@ -849,11 +803,7 @@
       "new_positions": [],
       "exited": [],
       "added": [],
-      "trimmed": [
-        "Baazar Style Retail",
-        "Canara Bank",
-        "Star Health"
-      ]
+      "trimmed": []
     },
     {
       "id": "ricky-ishwardas-kirpalani",
@@ -877,18 +827,13 @@
       "id": "sanjay-gupta",
       "status": "tracked",
       "new_positions": [
-        "La Tim Metal & Industries",
-        "SG Finserve",
-        "SG Mart"
+        "La Tim Metal & Industries"
       ],
       "exited": [],
       "added": [
-        "Paragon Finance"
+        "SG Mart"
       ],
-      "trimmed": [
-        "AVG Logistics",
-        "Krypton Industries"
-      ]
+      "trimmed": []
     },
     {
       "id": "sanjeev-vinodchandra-parekh",
@@ -905,12 +850,10 @@
       "exited": [],
       "added": [
         "AK Capital Services",
-        "Kanoria Chemicals",
-        "PDS"
+        "Kanoria Chemicals"
       ],
       "trimmed": [
-        "Datamatics Global",
-        "Emkay Global"
+        "Datamatics Global"
       ]
     },
     {
@@ -919,14 +862,14 @@
       "new_positions": [],
       "exited": [],
       "added": [],
-      "trimmed": [
-        "Gayatri Projects"
-      ]
+      "trimmed": []
     },
     {
       "id": "sharad-kanayalal-shah",
       "status": "tracked",
-      "new_positions": [],
+      "new_positions": [
+        "Apcotex Industries"
+      ],
       "exited": [],
       "added": [
         "Amrutanjan Health Care",
@@ -934,22 +877,14 @@
         "Majestic Auto"
       ],
       "trimmed": [
-        "Arrow Greentech",
-        "Diamines & Chemicals",
-        "Indo National",
-        "Jost's Engineering",
-        "Kilitch Drugs",
-        "Omax Autos"
+        "Arrow Greentech"
       ]
     },
     {
       "id": "shaunak-jagdish-shah",
       "status": "tracked",
       "new_positions": [
-        "Datamatics Global",
-        "Jayshree Chemicals",
-        "Mantra Capital",
-        "Xelpmoc Design"
+        "Datamatics Global"
       ],
       "exited": [],
       "added": [],
@@ -972,7 +907,9 @@
     {
       "id": "sunil-kumar",
       "status": "tracked",
-      "new_positions": [],
+      "new_positions": [
+        "Acetech ECommerce"
+      ],
       "exited": [],
       "added": [],
       "trimmed": []
@@ -982,7 +919,7 @@
       "status": "tracked",
       "new_positions": [
         "ESDS Software Solution",
-        "V-Marc"
+        "Naman Industries Proxima"
       ],
       "exited": [],
       "added": [],
@@ -994,31 +931,28 @@
       "id": "vallabh-roopchand-bhanshali",
       "status": "tracked",
       "new_positions": [
-        "Greenlam Industries",
-        "Styrenix Performance",
+        "On Door Concepts",
         "Sunflag Iron & Steel"
       ],
       "exited": [],
       "added": [],
-      "trimmed": [
-        "On Door Concepts"
-      ]
+      "trimmed": []
     },
     {
       "id": "vanaja-sundar-iyer",
       "status": "tracked",
       "new_positions": [
         "AXISCADES Tech",
+        "Anondita Medicare",
         "ESDS Software Solution",
-        "Stylam Industries",
         "Tribhovandas Bhimji Zaveri"
       ],
       "exited": [],
       "added": [
         "Acutaas Chemicals",
-        "Anondita Medicare",
         "SML Mahindra",
-        "Xpro"
+        "Stylam Industries",
+        "Tanfac Industries"
       ],
       "trimmed": []
     },
@@ -1027,21 +961,20 @@
       "status": "tracked",
       "new_positions": [
         "Ashutosh Fibre",
-        "Eimco Elecon",
+        "Exato Technologies",
         "Iware Supplychain Services",
+        "Mahamaya Lifesciences",
         "Sattrix Information",
+        "TAC Infosec",
         "Zaggle Prepaid Ocean"
       ],
       "exited": [],
       "added": [
-        "Exato Technologies",
-        "TAC Infosec",
         "Websol Energy"
       ],
       "trimmed": [
         "Affordable Robotic",
-        "Innovators Facade Sys",
-        "SPML Infra"
+        "Vaibhav Global"
       ]
     },
     {
@@ -1057,12 +990,8 @@
       "status": "tracked",
       "new_positions": [],
       "exited": [],
-      "added": [
-        "Panama Petrochem"
-      ],
-      "trimmed": [
-        "Vadivarhe Speciality"
-      ]
+      "added": [],
+      "trimmed": []
     },
     {
       "id": "mohnish-pabrai",
@@ -1076,9 +1005,9 @@
       "id": "radhakishan-damani",
       "status": "tracked",
       "new_positions": [
+        "Advani Hotels",
         "Horizon Industrial Parks",
-        "National Stock Exchange",
-        "Sundaram Finance"
+        "National Stock Exchange"
       ],
       "exited": [],
       "added": [],
@@ -1088,22 +1017,17 @@
       "id": "sunil-singhania",
       "status": "tracked",
       "new_positions": [
-        "Afcom Holdings",
         "Dhabriya Polywood",
         "Paramount Comm",
         "Sejal Glass",
-        "Stylam Industries",
-        "TTK Healthcare",
         "Technocraft Industries"
       ],
       "exited": [],
       "added": [],
       "trimmed": [
-        "DCM Shriram Industries",
         "HG Infra Engineering",
-        "IIFL Capital",
         "Indogulf Cropsciences",
-        "Rupa & Company"
+        "Stylam Industries"
       ]
     },
     {
@@ -1116,8 +1040,7 @@
       "added": [],
       "trimmed": [
         "Kalyani Cast-Tech",
-        "Remi Edelstahl Tubulars",
-        "TIL"
+        "Remi Edelstahl Tubulars"
       ]
     },
     {
@@ -1131,7 +1054,6 @@
       "trimmed": [
         "Bombay Dyeing",
         "Rashi Peripherals",
-        "SG Finserve",
         "Windsor Machines"
       ]
     },
@@ -1206,9 +1128,7 @@
       "new_positions": [],
       "exited": [],
       "added": [],
-      "trimmed": [
-        "Jio Financial"
-      ]
+      "trimmed": []
     },
     {
       "id": "govindlal-m-parikh",
@@ -1218,8 +1138,7 @@
       "added": [
         "EID Parry",
         "KCP",
-        "Ramco Industries",
-        "The Ramco Cements"
+        "Ramco Industries"
       ],
       "trimmed": []
     },
@@ -1227,7 +1146,8 @@
       "id": "government-of-singapore",
       "status": "tracked",
       "new_positions": [
-        "Bharat Forge"
+        "Bharat Forge",
+        "Info Edge"
       ],
       "exited": [],
       "added": [],
@@ -1241,11 +1161,8 @@
         "ICICI Bank",
         "IRB Infrastructure",
         "IndusInd Bank",
-        "Info Edge",
         "Larsen & Toubro",
-        "Mahindra & Mahindra",
         "NTPC",
-        "Phoenix Mills",
         "Power Grid Corp"
       ]
     },
@@ -1257,26 +1174,22 @@
       ],
       "exited": [],
       "added": [
-        "360 One WAM",
-        "Cholamandalam",
-        "HDFC AMC",
-        "IndusInd Bank",
+        "InterGlobe Aviation",
         "Kotak Mahindra Bank",
+        "Shriram Finance",
         "Varun Beverages"
       ],
       "trimmed": [
         "Apollo Hospitals",
         "Cipla",
         "Divi's Laboratories",
-        "Hero MotoCorp",
+        "Glenmark Pharma",
         "ICICI Bank",
         "ICICI Lombard",
         "Mahindra & Mahindra",
         "Multi Commodity Exchange",
         "Navin Fluorine",
-        "SRF",
-        "Shriram Finance",
-        "Sun Pharmaceutical"
+        "SRF"
       ]
     },
     {
@@ -1290,9 +1203,7 @@
     {
       "id": "gqg-partners",
       "status": "tracked",
-      "new_positions": [
-        "JSW Energy"
-      ],
+      "new_positions": [],
       "exited": [],
       "added": [],
       "trimmed": [
@@ -1301,52 +1212,38 @@
         "Adani Green Energy",
         "Adani Ports",
         "Adani Power",
-        "GMR Airports",
         "ITC",
+        "JSW Energy",
         "Patanjali Foods"
       ]
     },
     {
       "id": "smallcap-world-fund",
       "status": "tracked",
-      "new_positions": [
+      "new_positions": [],
+      "exited": [],
+      "added": [
+        "Dr Lal PathLabs",
+        "Granules India",
         "HFCL",
         "Welspun Corp"
       ],
-      "exited": [],
-      "added": [
-        "Aegis Logistics",
-        "Dr Lal PathLabs",
-        "Granules India",
-        "Max Financial Services",
-        "Shaily Engineering",
-        "Tube Investments of India"
-      ],
       "trimmed": [
-        "APL Apollo Tubes",
-        "AU Small Finance Bank",
         "Inox Wind",
-        "KEI Industries",
         "Laurus Labs",
         "Manappuram Finance",
-        "RBL Bank",
         "Ramkrishna Forgings"
       ]
     },
     {
       "id": "pi-opportunities-fund-i",
       "status": "tracked",
-      "new_positions": [
-        "Cholamandalam Financial Holdings",
-        "Jana Small Finance Bank"
-      ],
+      "new_positions": [],
       "exited": [],
       "added": [
-        "Craftsman Automation",
-        "Safari Industries"
+        "Cholamandalam Financial Holdings"
       ],
       "trimmed": [
-        "Aditya Birla Capital",
         "Usha Martin"
       ]
     },
@@ -1355,20 +1252,19 @@
       "status": "tracked",
       "new_positions": [
         "Adani Ports",
+        "Cholamandalam",
         "Kalyan Jewellers",
-        "Multi Commodity Exchange",
-        "NHPC",
         "Welspun Corp"
       ],
       "exited": [],
       "added": [
         "Lodha Developers",
+        "Max Healthcare",
+        "Multi Commodity Exchange",
+        "NHPC",
         "Shriram Finance"
       ],
       "trimmed": [
-        "APL Apollo Tubes",
-        "AU Small Finance Bank",
-        "Cholamandalam",
         "Laurus Labs"
       ]
     },
@@ -1376,19 +1272,21 @@
       "id": "nalanda-india-fund",
       "status": "tracked",
       "new_positions": [
-        "AIA Engineering",
         "Havells India",
-        "IndiaMART InterMESH",
         "Info Edge",
-        "Jyothy Labs",
         "MRF",
         "Page Industries",
         "Sundaram Finance",
         "Thermax"
       ],
       "exited": [],
-      "added": [],
-      "trimmed": []
+      "added": [
+        "IndiaMART InterMESH",
+        "Jyothy Labs"
+      ],
+      "trimmed": [
+        "AIA Engineering"
+      ]
     },
     {
       "id": "amansa-holdings",
@@ -1399,7 +1297,6 @@
         "Fortis Healthcare",
         "GMM Pfaudler",
         "Glenmark Pharma",
-        "Intellect Design Arena",
         "One97 Communications",
         "SRF",
         "Sammaan Capital",
@@ -1409,7 +1306,9 @@
       ],
       "exited": [],
       "added": [],
-      "trimmed": []
+      "trimmed": [
+        "Intellect Design Arena"
+      ]
     },
     {
       "id": "oppenheimer-developing-markets",
@@ -1425,9 +1324,7 @@
       "new_positions": [],
       "exited": [],
       "added": [],
-      "trimmed": [
-        "Bluestone Jewellery"
-      ]
+      "trimmed": []
     },
     {
       "id": "international-finance-corporation",
@@ -1447,10 +1344,8 @@
       "exited": [],
       "added": [],
       "trimmed": [
-        "Amber Enterprises",
         "Gokaldas Exports",
         "PVR INOX",
-        "Pearl Global",
         "Pricol",
         "TD Power Systems"
       ]
@@ -1463,9 +1358,6 @@
       ],
       "exited": [],
       "added": [
-        "Aptus Value Housing",
-        "Dr Agarwals Eye Hospital",
-        "Hariom Pipe",
         "Hatsun Agro Products",
         "Safari Industries",
         "Vasa Denticity",
@@ -1473,6 +1365,7 @@
       ],
       "trimmed": [
         "HLE Glascoat",
+        "LE Travenues Tech",
         "Neuland Laboratories",
         "SBFC Finance",
         "Yasho Industries"
@@ -1492,12 +1385,9 @@
       "new_positions": [],
       "exited": [],
       "added": [
-        "Endurance Technologies",
         "Godrej Properties"
       ],
       "trimmed": [
-        "Max Healthcare",
-        "PNB Housing Finance",
         "Sona BLW Precision"
       ]
     },
@@ -1506,19 +1396,13 @@
       "status": "tracked",
       "new_positions": [],
       "exited": [],
-      "added": [
-        "5paisa Capital"
-      ],
-      "trimmed": [
-        "IIFL Capital"
-      ]
+      "added": [],
+      "trimmed": []
     },
     {
       "id": "mit",
       "status": "tracked",
-      "new_positions": [
-        "WPIL"
-      ],
+      "new_positions": [],
       "exited": [],
       "added": [
         "Globus Spirits",
@@ -1540,21 +1424,98 @@
       ],
       "exited": [],
       "added": [
-        "Aavas Financiers",
-        "DOMS Industries",
         "Strides Pharma"
       ],
       "trimmed": [
         "ASK Automotive",
         "Azad Engineering",
         "Crompton Greaves",
-        "Data Patterns",
         "Galaxy Surfactants",
-        "Indigo Paints",
         "International Gemological Institute",
         "Paras Defence",
         "Samhi Hotels"
       ]
+    },
+    {
+      "id": "nomura-india-investment-fund-mother-fund",
+      "status": "tracked",
+      "new_positions": [
+        "Capri Global Capital"
+      ],
+      "exited": [],
+      "added": [
+        "Fedbank Financial",
+        "Five-Star Business Finance"
+      ],
+      "trimmed": [
+        "AU SF Bank",
+        "BlackBuck",
+        "Krishna Institute",
+        "Lemon Tree Hotels",
+        "Signatureglobal"
+      ]
+    },
+    {
+      "id": "europacific-growth-fund",
+      "status": "tracked",
+      "new_positions": [],
+      "trimmed": [],
+      "exited": [],
+      "added": []
+    },
+    {
+      "id": "baron-emerging-markets-fund",
+      "status": "tracked",
+      "new_positions": [
+        "Astra Microwave"
+      ],
+      "exited": [],
+      "added": [],
+      "trimmed": [
+        "JM Financial"
+      ]
+    },
+    {
+      "id": "fidelity-puritan-trust",
+      "status": "tracked",
+      "new_positions": [],
+      "exited": [],
+      "added": [],
+      "trimmed": [
+        "Redington"
+      ]
+    },
+    {
+      "id": "matthews-pacific-tiger-fund",
+      "status": "tracked",
+      "new_positions": [],
+      "trimmed": [],
+      "exited": [],
+      "added": []
+    },
+    {
+      "id": "eastspring-investments-india-infrastructure-equity-open-limi",
+      "status": "tracked",
+      "new_positions": [],
+      "exited": [],
+      "added": [],
+      "trimmed": []
+    },
+    {
+      "id": "stichting-depositary-apg-emerging-markets-equity-pool",
+      "status": "tracked",
+      "new_positions": [],
+      "exited": [],
+      "added": [],
+      "trimmed": []
+    },
+    {
+      "id": "jupiter-south-asia-investment-company-limited",
+      "status": "tracked",
+      "new_positions": [],
+      "trimmed": [],
+      "exited": [],
+      "added": []
     }
   ],
   "list_changes": {
