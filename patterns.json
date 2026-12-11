@@ -50323,24 +50323,16 @@
     },
     "investors": [
       {
-        "id": "amal-parikh",
-        "name": "Amal Parikh",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 100,
-        "n_holdings": 4,
-        "avg_tenure_q": 12.0,
-        "replicable_pct": 100
-      },
-      {
         "id": "gqg-partners",
         "name": "GQG Partners",
         "type": "fii",
         "invclass": "active",
         "shadow_score": 100,
         "n_holdings": 9,
+        "marquee": true,
         "avg_tenure_q": 13.9,
-        "replicable_pct": 100
+        "replicable_pct": 100,
+        "aum_cr": 38538.91
       },
       {
         "id": "nalanda-india-fund",
@@ -50349,278 +50341,82 @@
         "invclass": "active",
         "shadow_score": 100,
         "n_holdings": 9,
+        "marquee": true,
         "avg_tenure_q": 12.7,
-        "replicable_pct": 100
-      },
-      {
-        "id": "ajay-upadhyaya",
-        "name": "Ajay Upadhyaya",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 98,
-        "n_holdings": 15,
-        "avg_tenure_q": 12.9,
-        "replicable_pct": 93
-      },
-      {
-        "id": "ashish-dhawan",
-        "name": "Ashish Dhawan",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 95,
-        "n_holdings": 14,
-        "avg_tenure_q": 13.0,
-        "replicable_pct": 79
-      },
-      {
-        "id": "new-world-fund",
-        "name": "New World Fund Inc",
-        "type": "fii",
-        "invclass": "active",
-        "shadow_score": 95,
-        "n_holdings": 12,
-        "avg_tenure_q": 10.1,
-        "replicable_pct": 100
-      },
-      {
-        "id": "sanjeev-vinodchandra-parekh",
-        "name": "Sanjeev Vinodchandra Parekh",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 94,
-        "n_holdings": 4,
-        "avg_tenure_q": 19.2,
-        "replicable_pct": 75
-      },
-      {
-        "id": "ramesh-damani",
-        "name": "Ramesh Damani",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 94,
-        "n_holdings": 4,
-        "avg_tenure_q": 12.8,
-        "replicable_pct": 75
-      },
-      {
-        "id": "govindlal-m-parikh",
-        "name": "Govindlal M Parikh",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 94,
-        "n_holdings": 9,
-        "avg_tenure_q": 14.0,
-        "replicable_pct": 78
-      },
-      {
-        "id": "nomura-india-investment-fund-mother-fund",
-        "name": "Nomura India Investment Fund Mother Fund",
-        "type": "fii",
-        "invclass": "active",
-        "shadow_score": 94,
-        "n_holdings": 12,
-        "avg_tenure_q": 9.6,
-        "replicable_pct": 100
+        "replicable_pct": 100,
+        "aum_cr": 26448.05
       },
       {
         "id": "radhakishan-damani",
         "name": "Radhakishan Damani",
         "type": "individual",
         "invclass": "active",
-        "shadow_score": 93,
+        "shadow_score": 95,
         "n_holdings": 14,
+        "marquee": true,
         "avg_tenure_q": 15.6,
-        "replicable_pct": 71
-      },
-      {
-        "id": "pi-opportunities-fund-i",
-        "name": "Pi Opportunities Fund I",
-        "type": "fii",
-        "invclass": "active",
-        "shadow_score": 93,
-        "n_holdings": 13,
-        "avg_tenure_q": 10.2,
-        "replicable_pct": 92
-      },
-      {
-        "id": "eastspring-investments-india-infrastructure-equity-open-limi",
-        "name": "Eastspring Investments India Infrastructure Equity Open Limi",
-        "type": "fii",
-        "invclass": "active",
-        "shadow_score": 92,
-        "n_holdings": 6,
-        "avg_tenure_q": 8.8,
-        "replicable_pct": 100
-      },
-      {
-        "id": "anuj-anantrai-sheth",
-        "name": "Anuj Anantrai Sheth and Associates",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 90,
-        "n_holdings": 5,
-        "avg_tenure_q": 17.8,
-        "replicable_pct": 60
-      },
-      {
-        "id": "nemish-s-shah",
-        "name": "Nemish S Shah",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 90,
-        "n_holdings": 5,
-        "avg_tenure_q": 19.6,
-        "replicable_pct": 60
-      },
-      {
-        "id": "girish-gulati",
-        "name": "Girish Gulati",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 89,
-        "n_holdings": 11,
-        "avg_tenure_q": 14.7,
-        "replicable_pct": 55
-      },
-      {
-        "id": "dilipkumar-lakhi",
-        "name": "Dilipkumar Lakhi",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 88,
-        "n_holdings": 10,
-        "avg_tenure_q": 17.2,
-        "replicable_pct": 50
-      },
-      {
-        "id": "dipak-kanayalal-shah",
-        "name": "Dipak Kanayalal Shah",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 88,
-        "n_holdings": 10,
-        "avg_tenure_q": 15.3,
-        "replicable_pct": 50
-      },
-      {
-        "id": "porinju-v-veliyath",
-        "name": "Porinju V Veliyath",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 88,
-        "n_holdings": 10,
-        "avg_tenure_q": 13.9,
-        "replicable_pct": 50
+        "replicable_pct": 71,
+        "aum_cr": 169699.63
       },
       {
         "id": "rakesh-jhunjhunwala",
         "name": "Rakesh Jhunjhunwala and Associates",
         "type": "individual",
         "invclass": "active",
-        "shadow_score": 88,
+        "shadow_score": 92,
         "n_holdings": 25,
+        "marquee": true,
         "avg_tenure_q": 19.4,
-        "replicable_pct": 100
+        "replicable_pct": 100,
+        "aum_cr": 62119.41
       },
       {
         "id": "rekha-jhunjhunwala",
         "name": "Rekha Jhunjhunwala",
         "type": "individual",
         "invclass": "active",
-        "shadow_score": 88,
+        "shadow_score": 92,
         "n_holdings": 26,
+        "marquee": true,
         "avg_tenure_q": 16.6,
-        "replicable_pct": 100
-      },
-      {
-        "id": "vinodchandra-mansukhlal-parekh",
-        "name": "Vinodchandra Mansukhlal Parekh and Associates",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 88,
-        "n_holdings": 8,
-        "avg_tenure_q": 17.9,
-        "replicable_pct": 50
-      },
-      {
-        "id": "mit",
-        "name": "Massachusetts Institute Of Technology",
-        "type": "fii",
-        "invclass": "active",
-        "shadow_score": 88,
-        "n_holdings": 19,
-        "avg_tenure_q": 17.8,
-        "replicable_pct": 100
-      },
-      {
-        "id": "baron-emerging-markets-fund",
-        "name": "Baron Emerging Markets Fund",
-        "type": "fii",
-        "invclass": "active",
-        "shadow_score": 88,
-        "n_holdings": 4,
-        "avg_tenure_q": 7.0,
-        "replicable_pct": 100
-      },
-      {
-        "id": "sunil-singhania",
-        "name": "Sunil Singhania",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 87,
-        "n_holdings": 26,
-        "avg_tenure_q": 12.2,
-        "replicable_pct": 96
-      },
-      {
-        "id": "sharad-kanayalal-shah",
-        "name": "Sharad Kanayalal Shah and Associates",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 86,
-        "n_holdings": 11,
-        "avg_tenure_q": 18.3,
-        "replicable_pct": 45
-      },
-      {
-        "id": "shivani-tejas-trivedi",
-        "name": "Shivani Tejas Trivedi",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 86,
-        "n_holdings": 9,
-        "avg_tenure_q": 15.1,
-        "replicable_pct": 44
-      },
-      {
-        "id": "smallcap-world-fund",
-        "name": "Smallcap World Fund Inc",
-        "type": "fii",
-        "invclass": "active",
-        "shadow_score": 86,
-        "n_holdings": 18,
-        "avg_tenure_q": 11.3,
-        "replicable_pct": 100
+        "replicable_pct": 100,
+        "aum_cr": 46764.48
       },
       {
         "id": "amansa-holdings",
         "name": "Amansa Holdings Private Limited",
         "type": "fii",
         "invclass": "active",
-        "shadow_score": 86,
+        "shadow_score": 89,
         "n_holdings": 12,
+        "marquee": true,
         "avg_tenure_q": 6.3,
-        "replicable_pct": 100
+        "replicable_pct": 100,
+        "aum_cr": 14212.98
       },
       {
-        "id": "malabar-investments",
-        "name": "Malabar Investments",
-        "type": "fii",
+        "id": "ashish-dhawan",
+        "name": "Ashish Dhawan",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 87,
+        "n_holdings": 14,
+        "marquee": true,
+        "avg_tenure_q": 13.0,
+        "replicable_pct": 79,
+        "aum_cr": 2159.92
+      },
+      {
+        "id": "ramesh-damani",
+        "name": "Ramesh Damani",
+        "type": "individual",
         "invclass": "active",
         "shadow_score": 86,
-        "n_holdings": 21,
-        "avg_tenure_q": 13.4,
-        "replicable_pct": 90
+        "n_holdings": 4,
+        "marquee": true,
+        "avg_tenure_q": 12.8,
+        "replicable_pct": 75,
+        "aum_cr": 67.05
       },
       {
         "id": "akash-bhanshali",
@@ -50629,178 +50425,106 @@
         "invclass": "active",
         "shadow_score": 85,
         "n_holdings": 16,
+        "marquee": true,
         "avg_tenure_q": 14.9,
-        "replicable_pct": 88
+        "replicable_pct": 88,
+        "aum_cr": 9128.26
       },
       {
-        "id": "lincoln-p-coelho",
-        "name": "Lincoln P Coelho",
+        "id": "nemish-s-shah",
+        "name": "Nemish S Shah",
         "type": "individual",
         "invclass": "active",
         "shadow_score": 85,
         "n_holdings": 5,
-        "avg_tenure_q": 19.8,
-        "replicable_pct": 40
+        "marquee": true,
+        "avg_tenure_q": 19.6,
+        "replicable_pct": 60,
+        "aum_cr": 3884.6
       },
       {
-        "id": "satpal-khattar",
-        "name": "Satpal Khattar",
-        "type": "individual",
+        "id": "malabar-investments",
+        "name": "Malabar Investments",
+        "type": "fii",
         "invclass": "active",
-        "shadow_score": 85,
-        "n_holdings": 5,
-        "avg_tenure_q": 20.4,
-        "replicable_pct": 40
+        "shadow_score": 84,
+        "n_holdings": 21,
+        "marquee": true,
+        "avg_tenure_q": 13.4,
+        "replicable_pct": 90,
+        "aum_cr": 5592.19
       },
       {
-        "id": "bharat-jayantilal-patel",
-        "name": "Bharat Jayantilal Patel and Associates",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 83,
-        "n_holdings": 9,
-        "avg_tenure_q": 19.1,
-        "replicable_pct": 33
-      },
-      {
-        "id": "hitesh-satishchandra-doshi",
-        "name": "Hitesh Satishchandra Doshi",
+        "id": "sunil-singhania",
+        "name": "Sunil Singhania",
         "type": "individual",
         "invclass": "active",
         "shadow_score": 83,
-        "n_holdings": 12,
-        "avg_tenure_q": 9.5,
-        "replicable_pct": 58
+        "n_holdings": 26,
+        "marquee": true,
+        "avg_tenure_q": 12.2,
+        "replicable_pct": 96,
+        "aum_cr": 2169.44
       },
       {
-        "id": "minal-bharat-patel",
-        "name": "Minal Bharat Patel",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 83,
-        "n_holdings": 9,
-        "avg_tenure_q": 17.7,
-        "replicable_pct": 33
-      },
-      {
-        "id": "dolly-khanna",
-        "name": "Dolly Khanna",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 82,
-        "n_holdings": 5,
-        "avg_tenure_q": 8.6,
-        "replicable_pct": 60
-      },
-      {
-        "id": "hitesh-ramji-javeri",
-        "name": "Hitesh Ramji Javeri and Associates",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 82,
-        "n_holdings": 11,
-        "avg_tenure_q": 20.8,
-        "replicable_pct": 27
-      },
-      {
-        "id": "sanjiv-dhireshbhai-shah",
-        "name": "Sanjiv Dhireshbhai Shah",
+        "id": "dilipkumar-lakhi",
+        "name": "Dilipkumar Lakhi",
         "type": "individual",
         "invclass": "active",
         "shadow_score": 82,
         "n_holdings": 10,
-        "avg_tenure_q": 14.2,
-        "replicable_pct": 30
+        "marquee": true,
+        "avg_tenure_q": 17.2,
+        "replicable_pct": 50,
+        "aum_cr": 1258.92
       },
       {
-        "id": "suresh-kumar-agarwal",
-        "name": "Suresh Kumar Agarwal",
+        "id": "porinju-v-veliyath",
+        "name": "Porinju V Veliyath",
         "type": "individual",
         "invclass": "active",
         "shadow_score": 82,
-        "n_holdings": 7,
-        "avg_tenure_q": 7.6,
-        "replicable_pct": 71
-      },
-      {
-        "id": "harsha-hitesh-javeri",
-        "name": "Harsha Hitesh Javeri",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 81,
-        "n_holdings": 8,
-        "avg_tenure_q": 19.8,
-        "replicable_pct": 25
-      },
-      {
-        "id": "sanjay-gupta",
-        "name": "Sanjay Gupta",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 81,
-        "n_holdings": 13,
-        "avg_tenure_q": 12.3,
-        "replicable_pct": 23
-      },
-      {
-        "id": "ashok-kumar-jain",
-        "name": "Ashok Kumar Jain",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 80,
-        "n_holdings": 11,
-        "avg_tenure_q": 14.9,
-        "replicable_pct": 18
-      },
-      {
-        "id": "vallabh-roopchand-bhanshali",
-        "name": "Vallabh Roopchand Bhanshali",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 80,
-        "n_holdings": 4,
-        "avg_tenure_q": 6.5,
-        "replicable_pct": 75
-      },
-      {
-        "id": "vanaja-sundar-iyer",
-        "name": "Vanaja Sundar Iyer",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 80,
-        "n_holdings": 11,
-        "avg_tenure_q": 6.9,
-        "replicable_pct": 73
+        "n_holdings": 10,
+        "marquee": true,
+        "avg_tenure_q": 13.9,
+        "replicable_pct": 50,
+        "aum_cr": 259.99
       },
       {
         "id": "steadview-capital-mauritius",
         "name": "Steadview Capital Mauritius Limited",
         "type": "fii",
         "invclass": "active",
-        "shadow_score": 80,
+        "shadow_score": 82,
         "n_holdings": 5,
+        "marquee": true,
         "avg_tenure_q": 4.2,
-        "replicable_pct": 100
+        "replicable_pct": 100,
+        "aum_cr": 6980.39
       },
       {
-        "id": "sangeetha-s",
-        "name": "Sangeetha S",
+        "id": "dolly-khanna",
+        "name": "Dolly Khanna",
         "type": "individual",
         "invclass": "active",
-        "shadow_score": 79,
-        "n_holdings": 12,
-        "avg_tenure_q": 20.7,
-        "replicable_pct": 17
+        "shadow_score": 78,
+        "n_holdings": 5,
+        "marquee": true,
+        "avg_tenure_q": 8.6,
+        "replicable_pct": 60,
+        "aum_cr": 322.01
       },
       {
         "id": "ashish-kacholia",
         "name": "Ashish Kacholia",
         "type": "individual",
         "invclass": "active",
-        "shadow_score": 78,
+        "shadow_score": 77,
         "n_holdings": 29,
+        "marquee": true,
         "avg_tenure_q": 11.8,
-        "replicable_pct": 62
+        "replicable_pct": 62,
+        "aum_cr": 2901.5
       },
       {
         "id": "madhusudan-kela",
@@ -50809,228 +50533,646 @@
         "invclass": "active",
         "shadow_score": 77,
         "n_holdings": 20,
+        "marquee": true,
         "avg_tenure_q": 10.0,
-        "replicable_pct": 75
-      },
-      {
-        "id": "mahendra-girdharilal",
-        "name": "Mahendra Girdharilal",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 75,
-        "n_holdings": 11,
-        "avg_tenure_q": 12.5,
-        "replicable_pct": 0
-      },
-      {
-        "id": "amit-gupta",
-        "name": "Amit Gupta",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 71,
-        "n_holdings": 10,
-        "avg_tenure_q": 8.5,
-        "replicable_pct": 20
-      },
-      {
-        "id": "vijay-kishanlal-kedia",
-        "name": "Vijay Kishanlal Kedia",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 71,
-        "n_holdings": 26,
-        "avg_tenure_q": 9.8,
-        "replicable_pct": 54
-      },
-      {
-        "id": "nikhil-vora",
-        "name": "Nikhil Vora",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 68,
-        "n_holdings": 7,
-        "avg_tenure_q": 6.4,
-        "replicable_pct": 29
+        "replicable_pct": 75,
+        "aum_cr": 2518.23
       },
       {
         "id": "mukul-agrawal",
         "name": "Mukul Agrawal",
         "type": "individual",
         "invclass": "active",
-        "shadow_score": 66,
+        "shadow_score": 72,
         "n_holdings": 81,
+        "marquee": true,
         "avg_tenure_q": 10.1,
-        "replicable_pct": 72
+        "replicable_pct": 72,
+        "aum_cr": 9263.62
+      },
+      {
+        "id": "vijay-kishanlal-kedia",
+        "name": "Vijay Kishanlal Kedia",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 72,
+        "n_holdings": 26,
+        "marquee": true,
+        "avg_tenure_q": 9.8,
+        "replicable_pct": 54,
+        "aum_cr": 1415.35
       },
       {
         "id": "anil-kumar-goel",
         "name": "Anil Kumar Goel and Associates",
         "type": "individual",
         "invclass": "active",
-        "shadow_score": 64,
+        "shadow_score": 67,
         "n_holdings": 31,
+        "marquee": true,
         "avg_tenure_q": 17.7,
-        "replicable_pct": 45
-      },
-      {
-        "id": "hiten-anantrai-sheth",
-        "name": "Hiten Anantrai Sheth",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 64,
-        "n_holdings": 2,
-        "avg_tenure_q": 16.5,
-        "replicable_pct": 100
-      },
-      {
-        "id": "keswani-haresh",
-        "name": "Keswani Haresh",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 64,
-        "n_holdings": 2,
-        "avg_tenure_q": 20.5,
-        "replicable_pct": 100
-      },
-      {
-        "id": "lata-bhanshali",
-        "name": "Lata Bhanshali",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 64,
-        "n_holdings": 2,
-        "avg_tenure_q": 14.0,
-        "replicable_pct": 100
-      },
-      {
-        "id": "ricky-ishwardas-kirpalani",
-        "name": "Ricky Ishwardas Kirpalani",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 64,
-        "n_holdings": 3,
-        "avg_tenure_q": 21.0,
-        "replicable_pct": 100
-      },
-      {
-        "id": "premji",
-        "name": "Premji and Associates",
-        "type": "individual",
-        "invclass": "promoter",
-        "shadow_score": 64,
-        "n_holdings": 1,
-        "avg_tenure_q": 21.0,
-        "replicable_pct": 100
-      },
-      {
-        "id": "mukesh-ambani",
-        "name": "Mukesh Ambani and Family",
-        "type": "individual",
-        "invclass": "promoter",
-        "shadow_score": 64,
-        "n_holdings": 2,
-        "avg_tenure_q": 17.0,
-        "replicable_pct": 100
-      },
-      {
-        "id": "fidelity-puritan-trust",
-        "name": "Fidelity Puritan Trust",
-        "type": "fii",
-        "invclass": "active",
-        "shadow_score": 64,
-        "n_holdings": 1,
-        "avg_tenure_q": 21.0,
-        "replicable_pct": 100
-      },
-      {
-        "id": "shaunak-jagdish-shah",
-        "name": "Shaunak Jagdish Shah",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 60,
-        "n_holdings": 6,
-        "avg_tenure_q": 4.5,
-        "replicable_pct": 17
-      },
-      {
-        "id": "dheeraj-kumar-lohia",
-        "name": "Dheeraj Kumar Lohia and Associates",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 55,
-        "n_holdings": 67,
-        "avg_tenure_q": 12.3,
-        "replicable_pct": 12
-      },
-      {
-        "id": "raj-kumar-lohia",
-        "name": "Raj Kumar Lohia",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 55,
-        "n_holdings": 67,
-        "avg_tenure_q": 12.3,
-        "replicable_pct": 12
+        "replicable_pct": 45,
+        "aum_cr": 2765.35
       },
       {
         "id": "bhavook-tripathi",
         "name": "Bhavook Tripathi",
         "type": "individual",
         "invclass": "active",
-        "shadow_score": 52,
+        "shadow_score": 65,
         "n_holdings": 3,
+        "marquee": true,
         "avg_tenure_q": 10.3,
-        "replicable_pct": 67
+        "replicable_pct": 67,
+        "aum_cr": 1112.53
+      },
+      {
+        "id": "new-world-fund",
+        "name": "New World Fund Inc",
+        "type": "fii",
+        "invclass": "active",
+        "shadow_score": 67,
+        "n_holdings": 12,
+        "marquee": false,
+        "avg_tenure_q": 10.1,
+        "replicable_pct": 100,
+        "aum_cr": 32243.99
+      },
+      {
+        "id": "pi-opportunities-fund-i",
+        "name": "Pi Opportunities Fund I",
+        "type": "fii",
+        "invclass": "active",
+        "shadow_score": 66,
+        "n_holdings": 13,
+        "marquee": false,
+        "avg_tenure_q": 10.2,
+        "replicable_pct": 92,
+        "aum_cr": 33519.97
+      },
+      {
+        "id": "smallcap-world-fund",
+        "name": "Smallcap World Fund Inc",
+        "type": "fii",
+        "invclass": "active",
+        "shadow_score": 61,
+        "n_holdings": 18,
+        "marquee": false,
+        "avg_tenure_q": 11.3,
+        "replicable_pct": 100,
+        "aum_cr": 36310.62
+      },
+      {
+        "id": "ajay-upadhyaya",
+        "name": "Ajay Upadhyaya",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 60,
+        "n_holdings": 15,
+        "marquee": false,
+        "avg_tenure_q": 12.9,
+        "replicable_pct": 93,
+        "aum_cr": 1367.46
+      },
+      {
+        "id": "amal-parikh",
+        "name": "Amal Parikh",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 60,
+        "n_holdings": 4,
+        "marquee": false,
+        "avg_tenure_q": 12.0,
+        "replicable_pct": 100,
+        "aum_cr": 377.08
+      },
+      {
+        "id": "govindlal-m-parikh",
+        "name": "Govindlal M Parikh",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 57,
+        "n_holdings": 9,
+        "marquee": false,
+        "avg_tenure_q": 14.0,
+        "replicable_pct": 78,
+        "aum_cr": 1681.43
+      },
+      {
+        "id": "sanjeev-vinodchandra-parekh",
+        "name": "Sanjeev Vinodchandra Parekh",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 56,
+        "n_holdings": 4,
+        "marquee": false,
+        "avg_tenure_q": 19.2,
+        "replicable_pct": 75,
+        "aum_cr": 126.47
+      },
+      {
+        "id": "nomura-india-investment-fund-mother-fund",
+        "name": "Nomura India Investment Fund Mother Fund",
+        "type": "fii",
+        "invclass": "active",
+        "shadow_score": 56,
+        "n_holdings": 12,
+        "marquee": false,
+        "avg_tenure_q": 9.6,
+        "replicable_pct": 100,
+        "aum_cr": null
+      },
+      {
+        "id": "mit",
+        "name": "Massachusetts Institute Of Technology",
+        "type": "fii",
+        "invclass": "active",
+        "shadow_score": 55,
+        "n_holdings": 19,
+        "marquee": false,
+        "avg_tenure_q": 17.8,
+        "replicable_pct": 100,
+        "aum_cr": 4234.52
+      },
+      {
+        "id": "eastspring-investments-india-infrastructure-equity-open-limi",
+        "name": "Eastspring Investments India Infrastructure Equity Open Limi",
+        "type": "fii",
+        "invclass": "active",
+        "shadow_score": 55,
+        "n_holdings": 6,
+        "marquee": false,
+        "avg_tenure_q": 8.8,
+        "replicable_pct": 100,
+        "aum_cr": null
+      },
+      {
+        "id": "anuj-anantrai-sheth",
+        "name": "Anuj Anantrai Sheth and Associates",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 54,
+        "n_holdings": 5,
+        "marquee": false,
+        "avg_tenure_q": 17.8,
+        "replicable_pct": 60,
+        "aum_cr": 1805.71
+      },
+      {
+        "id": "dipak-kanayalal-shah",
+        "name": "Dipak Kanayalal Shah",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 52,
+        "n_holdings": 10,
+        "marquee": false,
+        "avg_tenure_q": 15.3,
+        "replicable_pct": 50,
+        "aum_cr": 202.89
+      },
+      {
+        "id": "vinodchandra-mansukhlal-parekh",
+        "name": "Vinodchandra Mansukhlal Parekh and Associates",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 52,
+        "n_holdings": 8,
+        "marquee": false,
+        "avg_tenure_q": 17.9,
+        "replicable_pct": 50,
+        "aum_cr": 244.35
+      },
+      {
+        "id": "girish-gulati",
+        "name": "Girish Gulati",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 52,
+        "n_holdings": 11,
+        "marquee": false,
+        "avg_tenure_q": 14.7,
+        "replicable_pct": 55,
+        "aum_cr": 450.56
+      },
+      {
+        "id": "premji",
+        "name": "Premji and Associates",
+        "type": "individual",
+        "invclass": "promoter",
+        "shadow_score": 52,
+        "n_holdings": 1,
+        "marquee": false,
+        "avg_tenure_q": 21.0,
+        "replicable_pct": 100,
+        "aum_cr": 146708.95
+      },
+      {
+        "id": "mukesh-ambani",
+        "name": "Mukesh Ambani and Family",
+        "type": "individual",
+        "invclass": "promoter",
+        "shadow_score": 52,
+        "n_holdings": 2,
+        "marquee": false,
+        "avg_tenure_q": 17.0,
+        "replicable_pct": 100,
+        "aum_cr": 359913.76
+      },
+      {
+        "id": "baron-emerging-markets-fund",
+        "name": "Baron Emerging Markets Fund",
+        "type": "fii",
+        "invclass": "active",
+        "shadow_score": 52,
+        "n_holdings": 4,
+        "marquee": false,
+        "avg_tenure_q": 7.0,
+        "replicable_pct": 100,
+        "aum_cr": null
+      },
+      {
+        "id": "sharad-kanayalal-shah",
+        "name": "Sharad Kanayalal Shah and Associates",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 51,
+        "n_holdings": 11,
+        "marquee": false,
+        "avg_tenure_q": 18.3,
+        "replicable_pct": 45,
+        "aum_cr": 367.5
+      },
+      {
+        "id": "shivani-tejas-trivedi",
+        "name": "Shivani Tejas Trivedi",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 51,
+        "n_holdings": 9,
+        "marquee": false,
+        "avg_tenure_q": 15.1,
+        "replicable_pct": 44,
+        "aum_cr": 381.09
+      },
+      {
+        "id": "hitesh-satishchandra-doshi",
+        "name": "Hitesh Satishchandra Doshi",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 50,
+        "n_holdings": 12,
+        "marquee": false,
+        "avg_tenure_q": 9.5,
+        "replicable_pct": 58,
+        "aum_cr": 894.17
+      },
+      {
+        "id": "lincoln-p-coelho",
+        "name": "Lincoln P Coelho",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 50,
+        "n_holdings": 5,
+        "marquee": false,
+        "avg_tenure_q": 19.8,
+        "replicable_pct": 40,
+        "aum_cr": 121.64
+      },
+      {
+        "id": "satpal-khattar",
+        "name": "Satpal Khattar",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 50,
+        "n_holdings": 5,
+        "marquee": false,
+        "avg_tenure_q": 20.4,
+        "replicable_pct": 40,
+        "aum_cr": 166.35
+      },
+      {
+        "id": "bharat-jayantilal-patel",
+        "name": "Bharat Jayantilal Patel and Associates",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 49,
+        "n_holdings": 9,
+        "marquee": false,
+        "avg_tenure_q": 19.1,
+        "replicable_pct": 33,
+        "aum_cr": 381.61
+      },
+      {
+        "id": "minal-bharat-patel",
+        "name": "Minal Bharat Patel",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 49,
+        "n_holdings": 9,
+        "marquee": false,
+        "avg_tenure_q": 17.7,
+        "replicable_pct": 33,
+        "aum_cr": 299.52
+      },
+      {
+        "id": "sanjay-gupta",
+        "name": "Sanjay Gupta",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 49,
+        "n_holdings": 13,
+        "marquee": false,
+        "avg_tenure_q": 12.3,
+        "replicable_pct": 23,
+        "aum_cr": 3823.18
+      },
+      {
+        "id": "suresh-kumar-agarwal",
+        "name": "Suresh Kumar Agarwal",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 49,
+        "n_holdings": 7,
+        "marquee": false,
+        "avg_tenure_q": 7.6,
+        "replicable_pct": 71,
+        "aum_cr": 648.73
+      },
+      {
+        "id": "hitesh-ramji-javeri",
+        "name": "Hitesh Ramji Javeri and Associates",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 48,
+        "n_holdings": 11,
+        "marquee": false,
+        "avg_tenure_q": 20.8,
+        "replicable_pct": 27,
+        "aum_cr": 741.18
+      },
+      {
+        "id": "sanjiv-dhireshbhai-shah",
+        "name": "Sanjiv Dhireshbhai Shah",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 48,
+        "n_holdings": 10,
+        "marquee": false,
+        "avg_tenure_q": 14.2,
+        "replicable_pct": 30,
+        "aum_cr": 739.0
+      },
+      {
+        "id": "vallabh-roopchand-bhanshali",
+        "name": "Vallabh Roopchand Bhanshali",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 48,
+        "n_holdings": 4,
+        "marquee": false,
+        "avg_tenure_q": 6.5,
+        "replicable_pct": 75,
+        "aum_cr": 187.09
+      },
+      {
+        "id": "vanaja-sundar-iyer",
+        "name": "Vanaja Sundar Iyer",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 48,
+        "n_holdings": 11,
+        "marquee": false,
+        "avg_tenure_q": 6.9,
+        "replicable_pct": 73,
+        "aum_cr": 1543.64
+      },
+      {
+        "id": "harsha-hitesh-javeri",
+        "name": "Harsha Hitesh Javeri",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 47,
+        "n_holdings": 8,
+        "marquee": false,
+        "avg_tenure_q": 19.8,
+        "replicable_pct": 25,
+        "aum_cr": 104.32
+      },
+      {
+        "id": "ashok-kumar-jain",
+        "name": "Ashok Kumar Jain",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 46,
+        "n_holdings": 11,
+        "marquee": false,
+        "avg_tenure_q": 14.9,
+        "replicable_pct": 18,
+        "aum_cr": 486.99
+      },
+      {
+        "id": "sangeetha-s",
+        "name": "Sangeetha S",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 46,
+        "n_holdings": 12,
+        "marquee": false,
+        "avg_tenure_q": 20.7,
+        "replicable_pct": 17,
+        "aum_cr": 483.06
+      },
+      {
+        "id": "hiten-anantrai-sheth",
+        "name": "Hiten Anantrai Sheth",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 43,
+        "n_holdings": 2,
+        "marquee": false,
+        "avg_tenure_q": 16.5,
+        "replicable_pct": 100,
+        "aum_cr": 839.69
+      },
+      {
+        "id": "keswani-haresh",
+        "name": "Keswani Haresh",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 43,
+        "n_holdings": 2,
+        "marquee": false,
+        "avg_tenure_q": 20.5,
+        "replicable_pct": 100,
+        "aum_cr": 566.55
+      },
+      {
+        "id": "lata-bhanshali",
+        "name": "Lata Bhanshali",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 43,
+        "n_holdings": 2,
+        "marquee": false,
+        "avg_tenure_q": 14.0,
+        "replicable_pct": 100,
+        "aum_cr": 561.39
+      },
+      {
+        "id": "mahendra-girdharilal",
+        "name": "Mahendra Girdharilal",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 43,
+        "n_holdings": 11,
+        "marquee": false,
+        "avg_tenure_q": 12.5,
+        "replicable_pct": 0,
+        "aum_cr": 311.76
+      },
+      {
+        "id": "ricky-ishwardas-kirpalani",
+        "name": "Ricky Ishwardas Kirpalani",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 43,
+        "n_holdings": 3,
+        "marquee": false,
+        "avg_tenure_q": 21.0,
+        "replicable_pct": 100,
+        "aum_cr": 573.84
+      },
+      {
+        "id": "fidelity-puritan-trust",
+        "name": "Fidelity Puritan Trust",
+        "type": "fii",
+        "invclass": "active",
+        "shadow_score": 43,
+        "n_holdings": 1,
+        "marquee": false,
+        "avg_tenure_q": 21.0,
+        "replicable_pct": 100,
+        "aum_cr": null
+      },
+      {
+        "id": "amit-gupta",
+        "name": "Amit Gupta",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 41,
+        "n_holdings": 10,
+        "marquee": false,
+        "avg_tenure_q": 8.5,
+        "replicable_pct": 20,
+        "aum_cr": 168.21
+      },
+      {
+        "id": "nikhil-vora",
+        "name": "Nikhil Vora",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 40,
+        "n_holdings": 7,
+        "marquee": false,
+        "avg_tenure_q": 6.4,
+        "replicable_pct": 29,
+        "aum_cr": 335.99
+      },
+      {
+        "id": "shaunak-jagdish-shah",
+        "name": "Shaunak Jagdish Shah",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 35,
+        "n_holdings": 6,
+        "marquee": false,
+        "avg_tenure_q": 4.5,
+        "replicable_pct": 17,
+        "aum_cr": 176.69
       },
       {
         "id": "shankar-sharma",
         "name": "Shankar Sharma",
         "type": "individual",
         "invclass": "active",
-        "shadow_score": 48,
+        "shadow_score": 32,
         "n_holdings": 2,
+        "marquee": false,
         "avg_tenure_q": 10.5,
-        "replicable_pct": 50
-      },
-      {
-        "id": "atim-kabra",
-        "name": "Atim Kabra",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 47,
-        "n_holdings": 3,
-        "avg_tenure_q": 14.0,
-        "replicable_pct": 33
-      },
-      {
-        "id": "sunil-kumar",
-        "name": "Sunil Kumar",
-        "type": "individual",
-        "invclass": "active",
-        "shadow_score": 47,
-        "n_holdings": 3,
-        "avg_tenure_q": 12.7,
-        "replicable_pct": 33
+        "replicable_pct": 50,
+        "aum_cr": 96.02
       },
       {
         "id": "urjita-master",
         "name": "Urjita Master",
         "type": "individual",
         "invclass": "active",
-        "shadow_score": 46,
+        "shadow_score": 32,
         "n_holdings": 1,
+        "marquee": false,
         "avg_tenure_q": 5.0,
-        "replicable_pct": 100
+        "replicable_pct": 100,
+        "aum_cr": 41.51
+      },
+      {
+        "id": "atim-kabra",
+        "name": "Atim Kabra",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 31,
+        "n_holdings": 3,
+        "marquee": false,
+        "avg_tenure_q": 14.0,
+        "replicable_pct": 33,
+        "aum_cr": 535.51
+      },
+      {
+        "id": "dheeraj-kumar-lohia",
+        "name": "Dheeraj Kumar Lohia and Associates",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 31,
+        "n_holdings": 67,
+        "marquee": false,
+        "avg_tenure_q": 12.3,
+        "replicable_pct": 12,
+        "aum_cr": 2355.04
+      },
+      {
+        "id": "raj-kumar-lohia",
+        "name": "Raj Kumar Lohia",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 31,
+        "n_holdings": 67,
+        "marquee": false,
+        "avg_tenure_q": 12.3,
+        "replicable_pct": 12,
+        "aum_cr": 2355.04
+      },
+      {
+        "id": "sunil-kumar",
+        "name": "Sunil Kumar",
+        "type": "individual",
+        "invclass": "active",
+        "shadow_score": 31,
+        "n_holdings": 3,
+        "marquee": false,
+        "avg_tenure_q": 12.7,
+        "replicable_pct": 33,
+        "aum_cr": 91.96
       },
       {
         "id": "madhukar-sheth",
         "name": "Madhukar Sheth",
         "type": "individual",
         "invclass": "active",
-        "shadow_score": 39,
+        "shadow_score": 26,
         "n_holdings": 3,
+        "marquee": false,
         "avg_tenure_q": 18.0,
-        "replicable_pct": 0
+        "replicable_pct": 0,
+        "aum_cr": 80.49
       },
       {
         "id": "mohnish-pabrai",
@@ -51038,7 +51180,8 @@
         "type": "individual",
         "invclass": "active",
         "shadow_score": null,
-        "n_holdings": 0
+        "n_holdings": 0,
+        "marquee": true
       },
       {
         "id": "jayesh-patel",
@@ -51046,7 +51189,8 @@
         "type": "individual",
         "invclass": "active",
         "shadow_score": null,
-        "n_holdings": 0
+        "n_holdings": 0,
+        "marquee": false
       },
       {
         "id": "government-of-singapore",
@@ -51054,7 +51198,8 @@
         "type": "fii",
         "invclass": "sovereign",
         "shadow_score": null,
-        "n_holdings": 17
+        "n_holdings": 17,
+        "marquee": false
       },
       {
         "id": "government-pension-fund-global",
@@ -51062,7 +51207,8 @@
         "type": "fii",
         "invclass": "sovereign",
         "shadow_score": null,
-        "n_holdings": 23
+        "n_holdings": 23,
+        "marquee": false
       },
       {
         "id": "vanguard-fund",
@@ -51070,7 +51216,8 @@
         "type": "fii",
         "invclass": "passive",
         "shadow_score": null,
-        "n_holdings": 0
+        "n_holdings": 0,
+        "marquee": false
       },
       {
         "id": "master-capital-services",
@@ -51078,7 +51225,8 @@
         "type": "fii",
         "invclass": "passive",
         "shadow_score": null,
-        "n_holdings": 0
+        "n_holdings": 0,
+        "marquee": false
       },
       {
         "id": "oppenheimer-developing-markets",
@@ -51086,7 +51234,8 @@
         "type": "fii",
         "invclass": "passive",
         "shadow_score": null,
-        "n_holdings": 0
+        "n_holdings": 0,
+        "marquee": false
       },
       {
         "id": "international-finance-corporation",
@@ -51094,7 +51243,8 @@
         "type": "fii",
         "invclass": "sovereign",
         "shadow_score": null,
-        "n_holdings": 11
+        "n_holdings": 11,
+        "marquee": false
       },
       {
         "id": "goldman-sachs-india",
@@ -51102,7 +51252,8 @@
         "type": "fii",
         "invclass": "passive",
         "shadow_score": null,
-        "n_holdings": 15
+        "n_holdings": 15,
+        "marquee": false
       },
       {
         "id": "jwalamukhi-investment-holdings",
@@ -51110,7 +51261,8 @@
         "type": "fii",
         "invclass": "passive",
         "shadow_score": null,
-        "n_holdings": 0
+        "n_holdings": 0,
+        "marquee": false
       },
       {
         "id": "monetary-authority-of-singapore",
@@ -51118,7 +51270,8 @@
         "type": "fii",
         "invclass": "sovereign",
         "shadow_score": null,
-        "n_holdings": 9
+        "n_holdings": 9,
+        "marquee": false
       },
       {
         "id": "bank-muscat-india-fund",
@@ -51126,7 +51279,8 @@
         "type": "fii",
         "invclass": "passive",
         "shadow_score": null,
-        "n_holdings": 7
+        "n_holdings": 7,
+        "marquee": false
       },
       {
         "id": "abu-dhabi-investment-authority",
@@ -51134,7 +51288,8 @@
         "type": "fii",
         "invclass": "sovereign",
         "shadow_score": null,
-        "n_holdings": 20
+        "n_holdings": 20,
+        "marquee": false
       },
       {
         "id": "europacific-growth-fund",
@@ -51142,7 +51297,8 @@
         "type": "fii",
         "invclass": "active",
         "shadow_score": null,
-        "n_holdings": 0
+        "n_holdings": 0,
+        "marquee": false
       },
       {
         "id": "matthews-pacific-tiger-fund",
@@ -51150,7 +51306,8 @@
         "type": "fii",
         "invclass": "active",
         "shadow_score": null,
-        "n_holdings": 0
+        "n_holdings": 0,
+        "marquee": false
       },
       {
         "id": "stichting-depositary-apg-emerging-markets-equity-pool",
@@ -51158,7 +51315,8 @@
         "type": "fii",
         "invclass": "sovereign",
         "shadow_score": null,
-        "n_holdings": 1
+        "n_holdings": 1,
+        "marquee": false
       },
       {
         "id": "jupiter-south-asia-investment-company-limited",
@@ -51166,7 +51324,8 @@
         "type": "fii",
         "invclass": "active",
         "shadow_score": null,
-        "n_holdings": 0
+        "n_holdings": 0,
+        "marquee": false
       }
     ],
     "clone_basket": [
