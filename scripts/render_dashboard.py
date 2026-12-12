@@ -11,14 +11,14 @@ TEMPLATE = r'''<!DOCTYPE html>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Superstar Investor Tracker</title>
 <style>
-:root{color-scheme:dark;--bg:#06090f;--panel:#0c1118;--panel2:#0f1620;--line:#1b2531;--line2:#141c26;--ink:#d7e0ea;--dim:#7f8fa3;--acc:#3fb950;--acc2:#58a6ff;--amb:#d29922;--red:#f85149;--mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Liberation Mono",monospace}
+:root{color-scheme:dark;--bg:#111822;--panel:#1a222e;--panel2:#1e2733;--line:#2b3744;--line2:#232d39;--ink:#e6edf5;--dim:#a2b0c2;--acc:#56d364;--acc2:#79b8ff;--amb:#e3b341;--red:#ff7b72;--mono:ui-monospace,"SF Mono","JetBrains Mono",Menlo,Consolas,"Liberation Mono",monospace;--sans:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 *{box-sizing:border-box}
-body{margin:0;font-family:var(--mono);background:var(--bg);color:var(--ink);line-height:1.5;font-size:13px;-webkit-font-smoothing:antialiased}
+body{margin:0;font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.6;font-size:14.5px;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1340px;margin:0 auto;padding:16px 18px 70px}
-h1{font-size:16px;margin:0 0 2px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#fff}
-h2{font-size:12px;margin:22px 0 8px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--acc)}
-h3{font-size:12px;margin:0 0 8px;font-weight:600;letter-spacing:.06em;color:var(--ink)}
-.muted{color:var(--dim);font-size:11.5px}.sm{font-size:11.5px}
+h1{font-size:18px;margin:0 0 2px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+h2{font-size:13px;margin:24px 0 9px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--acc)}
+h3{font-size:13.5px;margin:0 0 8px;font-weight:600;letter-spacing:.03em;color:var(--ink)}
+.muted{color:var(--dim);font-size:12.5px}.sm{font-size:12.5px}
 a.lnk{color:var(--acc2);text-decoration:none;cursor:pointer}a.lnk:hover{text-decoration:underline}
 nav{display:flex;gap:0;flex-wrap:wrap;margin:14px 0 0;border-bottom:1px solid var(--line)}
 nav button{background:transparent;border:0;border-bottom:2px solid transparent;color:var(--dim);padding:8px 14px;cursor:pointer;font-family:var(--mono);font-size:11.5px;letter-spacing:.08em;text-transform:uppercase}
@@ -30,21 +30,23 @@ nav button.active{color:var(--acc);border-bottom-color:var(--acc);font-weight:60
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:8px;margin:12px 0}
 .kpi{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:11px 13px}
 .kpi.clk{cursor:pointer}.kpi.clk:hover{border-color:var(--acc2)}
-.kpi-v{font-size:19px;font-weight:650;margin-bottom:1px;color:#fff;font-variant-numeric:tabular-nums}
+.kpi-v{font-size:20px;font-weight:650;margin-bottom:1px;color:var(--ink);font-variant-numeric:tabular-nums;font-family:var(--mono)}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:15px;margin:10px 0}
 .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:10px}
-table{width:100%;border-collapse:collapse;font-size:12px;font-variant-numeric:tabular-nums}
-th{text-align:left;color:var(--dim);font-weight:600;padding:7px 7px;border-bottom:1px solid var(--line);white-space:nowrap;font-size:10.5px;letter-spacing:.06em;text-transform:uppercase;position:sticky;top:0;background:var(--panel)}
+table{width:100%;border-collapse:collapse;font-size:13px;font-variant-numeric:tabular-nums}
+th{text-align:left;color:var(--dim);font-weight:600;padding:8px 8px;border-bottom:1px solid var(--line);white-space:nowrap;font-size:11px;letter-spacing:.05em;text-transform:uppercase;position:sticky;top:0;background:var(--panel)}
 th.sortable{cursor:pointer;user-select:none}th.sortable:hover{color:var(--ink)}
 th .caret{opacity:.5;font-size:9px;margin-left:2px}
-td{padding:6px 7px;border-bottom:1px solid var(--line2);vertical-align:middle}
+td{padding:8px 8px;border-bottom:1px solid var(--line2);vertical-align:middle}
 td.num,th.num{text-align:right;white-space:nowrap}
+td.num{font-family:var(--mono);font-size:12.5px}
 tr.hi:hover{background:#121b27}
 .light{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;vertical-align:middle}
 .chip{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:4px 11px;font-size:11px;margin:2px;cursor:pointer;background:var(--panel2);color:var(--ink);font-family:var(--mono)}
 .chip:hover{border-color:var(--acc)}
 .up{color:var(--acc)}.dn{color:var(--red)}.fl{color:var(--amb)}
 .ace{color:var(--amb);font-weight:700}
+.wl{cursor:pointer;color:var(--amb);margin-right:6px;font-size:14px;user-select:none}.wl:hover{filter:brightness(1.3)}
 .hm{display:inline-flex;gap:2px}.hm i{width:14px;height:15px;border-radius:2px;display:inline-block}
 .controls{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0;align-items:center}
 input,select{background:var(--panel2);border:1px solid var(--line);color:var(--ink);border-radius:4px;padding:7px 10px;font-size:12px;font-family:var(--mono)}
@@ -110,6 +112,13 @@ var sigLabel={"new":"New position",added:"Added",hold:"Unchanged",trimmed:"Trimm
 var invById={};SNAP.investors.forEach(function(i){invById[i.id]=i;});
 function iL(id){return '<a class="lnk" href="#inv/'+id+'">'+esc(invById[id]?invById[id].name:id)+'</a>';}
 function sL(tk,nm){return '<a class="lnk" href="#stk/'+encodeURIComponent(tk)+'">'+esc(nm||tk)+'</a>';}
+// ---- shortlist (per-viewer, localStorage) ----
+function wlLoad(){try{return JSON.parse(localStorage.getItem("ss_shortlist")||"[]");}catch(e){return [];}}
+var WL=wlLoad();
+function wlSave(){try{localStorage.setItem("ss_shortlist",JSON.stringify(WL));}catch(e){}}
+function wlHas(tk){return WL.indexOf(tk)>=0;}
+function wlToggle(ev,tk){if(ev){ev.preventDefault();ev.stopPropagation();}var i=WL.indexOf(tk);if(i>=0)WL.splice(i,1);else WL.push(tk);wlSave();route();}
+function wlBtn(tk){return '<span class="wl" onclick="wlToggle(event,\''+esc(tk)+'\')" title="Add / remove from shortlist">'+(wlHas(tk)?"★":"☆")+'</span>';}
 function cL(s){return '<a class="lnk" href="#sec/'+encodeURIComponent(s)+'">'+esc(s)+'</a>';}
 function tkOf(o){return o.ticker||String(o.stock||"").toUpperCase().replace(/ /g,"-");}
 
@@ -284,16 +293,19 @@ V.investors=function(preType){
   var sel=function(v,lbl){return '<option value="'+v+'"'+(v===preType?' selected':'')+'>'+lbl+'</option>';};
   var intro=preType==="fii"
     ? "<b>Foreign institutions.</b><ul><li>Active managers (GQG, Nalanda, Amansa) are clone-grade; sovereign and passive/index funds move markets but are not pickable name-by-name, see the Shadow tab classes.</li><li><b>Depth</b>: Full = every stock plus quarterly history; Summary = top holdings only.</li></ul>"
+    : preType==="dii"
+    ? "<b>Domestic institutions (DIIs).</b><ul><li>AMC groups (SBI, HDFC, ICICI, Kotak, Axis, Birla, Franklin), insurers (GIC, New India) and domestic funds (Abakkus, Enam, Plutus, SUUTI). They are the dominant domestic flow; FII-vs-DII divergence is a classic signal.</li><li>Most run broad books, so treat them as flow, not name-by-name clones.</li></ul>"
     : preType==="individual"
     ? "<b>Individual aces.</b><ul><li>The marquee names (Kedia, Kacholia, Mukul Agrawal, Dolly Khanna, the Jhunjhunwalas, Singhania, Kela) are the most shadow-worthy, ranked on the Shadow tab.</li><li>Click any name for full holdings and quarter-by-quarter history.</li></ul>"
     : "<b>Who to look at.</b><ul><li><b>Depth</b>: Full = every stock plus quarterly history; Summary = top holdings only.</li><li>Click a name for the complete picture.</li></ul>";
   return helpBox(intro)+
   '<div class="controls"><input id="iq" placeholder="Search name\u2026" oninput="rInv()" style="min-width:210px">'+
-  '<select id="itype" onchange="rInv()">'+sel("all","Individuals and FIIs")+sel("individual","Individuals only")+sel("fii","FIIs only")+'</select>'+
+  '<select id="itype" onchange="rInv()">'+sel("all","All types")+sel("individual","Individuals only")+sel("fii","FIIs only")+sel("dii","DIIs only")+'</select>'+
   '<select id="isort" onchange="rInv()"><option value="value">Sort by portfolio value</option><option value="chg">Sort by quarterly change</option><option value="stocks">Sort by number of stocks</option><option value="name">Sort by name</option></select>'+
   '</div><div id="itbl"></div><script>rInv()<\/script>';};
 V.individuals=function(){return V.investors("individual");};
 V.fiis=function(){return V.investors("fii");};
+V.diis=function(){return V.investors("dii");};
 
 V.inv=function(id){
   var i=invById[id];if(!i)return "<p>Unknown investor.</p>";
@@ -302,7 +314,7 @@ V.inv=function(id){
   // anchor-aware new/exited counts
   var nNew=0,nExit=0;
   if(full)i.holdings.forEach(function(x){var a=atA(x.history);if(a.sig==="new")nNew++;else if(a.sig==="exited")nExit++;});
-  h+='<div class="card"><h2 style="margin:0 0 6px">'+esc(i.name)+'<span class="tag">'+(i.type==="fii"?"Foreign institution":"Individual")+'</span></h2>'+
+  h+='<div class="card"><h2 style="margin:0 0 6px">'+esc(i.name)+'<span class="tag">'+(i.type==="fii"?"Foreign institution":i.type==="dii"?"Domestic institution":"Individual")+'</span></h2>'+
     (i.bio?'<p class="muted" style="margin:0 0 8px">'+esc(i.bio)+'</p>':"")+
     '<div class="kpis" style="margin:8px 0 0">'+
     '<div class="kpi"><div class="kpi-v">'+cr(pv)+'</div><div class="muted">disclosed value</div></div>'+
@@ -396,7 +408,7 @@ V.stk=function(tk){
   var cv=convByTk[tk],ind=s.owners.filter(function(o){return o.type!=="fii";}),fii=s.owners.filter(function(o){return o.type==="fii";});
   var mx=Math.max.apply(null,[0].concat(s.owners.map(function(o){return o.holding_pct||0;})));
   var h='<a class="lnk back" href="#stocks">\u2190 All stocks</a>';
-  h+='<div class="card"><h2 style="margin:0 0 4px">'+esc(s.name)+(s.sector?'<span class="tag">'+cL(s.sector)+'</span>':"")+
+  h+='<div class="card"><h2 style="margin:0 0 4px">'+wlBtn(tk)+esc(s.name)+(s.sector?'<span class="tag">'+cL(s.sector)+'</span>':"")+
    (cv?' <span class="badge b-'+cv.band+'">Conviction '+cv.score+'</span>':"")+'</h2><div class="kpis" style="margin:8px 0 0">'+
    '<div class="kpi"><div class="kpi-v">'+s.owners.length+'</div><div class="muted">superstar owners</div></div>'+
    '<div class="kpi"><div class="kpi-v">'+ind.length+" / "+fii.length+'</div><div class="muted">individuals / FIIs</div></div>'+
@@ -411,7 +423,7 @@ V.stk=function(tk){
    s.owners.slice().map(function(o){var a=o.history&&o.history.length?atA(o.history):{cur:o.holding_pct,sig:o.signal,qoq:o.qoq};return {o:o,a:a};})
     .sort(function(p,q){return (q.a.cur||0)-(p.a.cur||0);}).map(function(pair){var o=pair.o,a=pair.a;
     return '<tr class="hi"><td>'+dot(sigC[a.sig])+iL(o.id)+(o.summaryOnly?' <span class="muted sm">(summary)</span>':"")+'</td>'+
-    '<td class="sm">'+(o.type==="fii"?"FII":"Individual")+'</td><td class="sm">'+esc(sigLabel[a.sig]||"")+'</td>'+
+    '<td class="sm">'+(o.type==="fii"?"FII":o.type==="dii"?"DII":"Individual")+'</td><td class="sm">'+esc(sigLabel[a.sig]||"")+'</td>'+
     '<td class="num">'+(a.cur==null?"\u2014":a.cur)+'</td><td class="num">'+(o.weight==null?"\u2014":o.weight)+'</td>'+
     '<td class="num">'+pc(a.qoq)+'</td><td>'+heat(o.history)+'</td></tr>';}).join("")+
    '</table></div><script>cons("'+esc(tk)+'")<\/script>';
@@ -439,7 +451,7 @@ V.sec=function(name){
    '<div class="kpi"><div class="kpi-v">'+stks.length+'</div><div class="muted">named stocks</div></div></div>';
   h+='<div class="grid2"><div class="card"><h3>Investors in this sector</h3><p class="muted" style="margin:0 0 6px">Ranked by capital allocated. The last column is the share of that investor\u2019s own book.</p>'+
    '<table><tr><th>Investor</th><th>Type</th><th class="num">Allocation</th><th class="num">Of their book</th></tr>'+
-   invs.map(function(v){return '<tr class="hi"><td>'+iL(v.id)+'</td><td class="sm">'+(v.type==="fii"?"FII":"Ind")+'</td><td class="num">'+
+   invs.map(function(v){return '<tr class="hi"><td>'+iL(v.id)+'</td><td class="sm">'+(v.type==="fii"?"FII":v.type==="dii"?"DII":"Ind")+'</td><td class="num">'+
     cr(v.val)+'</td><td class="num">'+v.pct+'%</td></tr>';}).join("")+'</table></div>';
   h+='<div class="card"><h3>Stocks in this sector</h3>';
   h+=stks.length?('<table><tr><th>Stock</th><th class="num">Owners</th><th>Conviction</th></tr>'+
@@ -498,7 +510,8 @@ V.shadow=function(){
      '<span>'+dot(G)+'Active pickers (clone-grade): <b>'+(cls.active||0)+'</b></span> &nbsp; '+
      '<span>'+dot(A)+'Sovereign / institutional (watch flow): <b>'+(cls.sovereign||0)+'</b></span><br>'+
      '<span>'+dot(NEU)+'Passive / custody (ignore): <b>'+(cls.passive||0)+'</b></span> &nbsp; '+
-     '<span>'+dot(R)+'Promoter (watch stake changes): <b>'+(cls.promoter||0)+'</b></span></p></div>';
+     '<span>'+dot(R)+'Promoter (watch stake changes): <b>'+(cls.promoter||0)+'</b></span> &nbsp; '+
+     '<span>'+dot(A)+'DII / domestic (watch flow, FII-vs-DII): <b>'+(cls.dii||0)+'</b></span></p></div>';
   var iv=(SH.investors||[]).filter(function(r){return r.shadow_score!=null;});
   h+='<h2>Most shadow-worthy investors</h2><div class="card"><p class="muted" style="margin:0 0 8px">Score rewards a real concentrated book (5-20 names), long holding tenure, and liquid replicable names. A single disclosed stake is not a strategy.</p>'+
    '<table><tr><th>Investor</th><th>Class</th><th class="num">Holdings</th><th class="num">AUM cr</th><th class="num">Avg tenure (Q)</th><th class="num">Replicable</th><th class="num">Shadow score</th></tr>'+
@@ -510,7 +523,7 @@ V.shadow=function(){
      var lag=b.lag_return_pct==null?'—':(b.lag_return_pct>0?'+':'')+b.lag_return_pct+'%';
      var y=b.ret_1y_pct==null?'—':(b.ret_1y_pct>0?'+':'')+b.ret_1y_pct+'%';
      var lt=b.liquidity||'—';var lc=lt=='easy'?G:(lt=='moderate'?A:R);
-     return '<tr class="hi"><td>'+sL(b.ticker,b.stock)+'</td><td class="num">'+b.consensus+'</td><td class="num">'+b.agg_holding_pct+'</td><td class="num">'+arrow+'</td><td class="num">'+lag+'</td><td class="num">'+y+'</td><td class="num">'+(b.adv_cr==null?'—':b.adv_cr)+'</td><td>'+dot(lc)+lt+'</td></tr>';}).join("")+'</table></div>';
+     return '<tr class="hi"><td>'+wlBtn(b.ticker)+sL(b.ticker,b.stock)+'</td><td class="num">'+b.consensus+'</td><td class="num">'+b.agg_holding_pct+'</td><td class="num">'+arrow+'</td><td class="num">'+lag+'</td><td class="num">'+y+'</td><td class="num">'+(b.adv_cr==null?'—':b.adv_cr)+'</td><td>'+dot(lc)+lt+'</td></tr>';}).join("")+'</table></div>';
   var pm=SH.promoter_moves||[];
   if(pm.length)h+='<h2>Promoter stake changes (last 3Q)</h2><div class="card"><p class="muted" style="margin:0 0 8px">A promoter adding to or trimming their own company is insider conviction or concern. Static holdings are omitted.</p>'+
    pm.map(function(m){return '<div>'+dot(m.direction=='increasing'?G:R)+iL(m.investor)+' '+m.direction+' '+sL(m.ticker,m.stock)+' <span class="muted">'+(m.net_change_3q>0?'+':'')+m.net_change_3q+'pp → '+m.now_pct+'%</span></div>';}).join("")+'</div>';
@@ -531,6 +544,17 @@ V.screener=function(){
    '<label title="Consecutive quarters of stake increase">Min streak <input type="number" id="f_st" value="0" style="width:56px" oninput="rScr()"></label>'+
    '<label><input type="checkbox" id="f_xt" onchange="rScr()"> individual + FII only</label></div>'+
   '<div id="scrtbl"></div><script>rScr()<\/script>';};
+
+V.shortlist=function(){
+  if(!WL.length)return helpBox("<b>Shortlist.</b> Click the ☆ next to any stock (in Stocks, the Shadow basket, or a stock page) to add it here to study. Saved in this browser only.");
+  var oc={};SNAP.investors.forEach(function(iv){(iv.holdings||[]).forEach(function(h){if(h.holding_pct!=null){oc[h.ticker]=(oc[h.ticker]||0)+1;}});});
+  var Q=SNAP.meta.quarters,lq=Q[Q.length-1];
+  var rows=WL.map(function(tk){var s=SNAP.stocks[tk]||{},pr=(s.prices||{}),L=s.liquidity||{};
+    return {tk:tk,name:(s.name||tk),sector:(s.sector||""),cmp:pr[lq],owners:(oc[tk]||0),adv:L.adv_cr,liq:L.tier};});
+  var h=helpBox("<b>Shortlist</b> — "+WL.length+" stock(s), saved in this browser. Star again to remove. Click any header to sort.");
+  h+='<div class="card"><table><tr><th>Stock</th><th>Sector</th><th class="num">Superstar owners</th><th class="num">CMP</th><th class="num">ADV cr</th><th>Liquidity</th><th class="nosort"></th></tr>'+
+   rows.map(function(r){return '<tr class="hi"><td>'+wlBtn(r.tk)+sL(r.tk,r.name)+'</td><td class="sm">'+esc(r.sector||"—")+'</td><td class="num">'+r.owners+'</td><td class="num">'+(r.cmp!=null?r.cmp:"—")+'</td><td class="num">'+(r.adv!=null?r.adv:"—")+'</td><td>'+(r.liq||"—")+'</td><td class="num"><span class="chip" onclick="wlToggle(event,\''+esc(r.tk)+'\')">remove</span></td></tr>';}).join("")+'</table></div>';
+  return h;};
 
 V.guide=function(){
   return '<h2>How to use this dashboard</h2>'+
@@ -584,7 +608,7 @@ window.rInv=function(){
     so==="chg"?(b.value_change_pct==null?-999:b.value_change_pct)-(a.value_change_pct==null?-999:a.value_change_pct):
     so==="stocks"?(b.num_stocks||0)-(a.num_stocks||0):(b.portfolio_value_cr||0)-(a.portfolio_value_cr||0);});
   document.getElementById("itbl").innerHTML='<div class="card" style="overflow-x:auto"><table><tr><th>Investor</th><th>Type</th><th class="num">Portfolio value</th><th class="num">QoQ</th><th class="num">Stocks</th><th>Top sector</th><th>Depth</th></tr>'+
-   L.map(function(i){return '<tr class="hi"><td>'+iL(i.id)+'</td><td class="sm">'+(i.type==="fii"?"FII":"Individual")+'</td>'+
+   L.map(function(i){return '<tr class="hi"><td>'+iL(i.id)+'</td><td class="sm">'+(i.type==="fii"?"FII":i.type==="dii"?"DII":"Individual")+'</td>'+
     '<td class="num">'+cr(i.portfolio_value_cr)+'</td><td class="num">'+pc(i.value_change_pct)+'</td>'+
     '<td class="num">'+(i.num_stocks!=null?i.num_stocks:(i.holdings||[]).length)+'</td>'+
     '<td class="sm muted">'+((i.top_sectors||[])[0]?esc(i.top_sectors[0].name)+" "+i.top_sectors[0].pct+"%":"\u2014")+'</td>'+
@@ -653,7 +677,7 @@ window.rScr=function(){
    rows+'</table>'+(rows?"":'<p class="muted">Nothing passes these filters. Try the Reset preset.</p>')+'</div>'+
    '<p class="muted">'+L.length+' stock(s) pass. Bands: <span class="badge b-HIGH">70+ high</span> <span class="badge b-WATCH">45\u201369 watch</span> <span class="badge b-LOW">under 45 low</span>. Scores stay low while only summary-depth data is loaded, because stake size, streaks and holding duration cannot be measured without full history.</p>';};
 
-var TABS=[["overview","Overview"],["shadow","Shadow"],["individuals","Individuals"],["fiis","FIIs"],["stocks","Stocks"],["sectors","Sectors"],["patterns","Patterns"],["screener","Screener"],["guide","Guide"]];
+var TABS=[["overview","Overview"],["shadow","Shadow"],["individuals","Individuals"],["fiis","FIIs"],["diis","DIIs"],["stocks","Stocks"],["sectors","Sectors"],["patterns","Patterns"],["screener","Screener"],["shortlist","Shortlist"],["guide","Guide"]];
 function makeSortable(root){
   var tbls=root.querySelectorAll("table");
   for(var t=0;t<tbls.length;t++){(function(tb){
@@ -682,7 +706,7 @@ function route(){
   var sc=document.getElementById("view").querySelectorAll("script");
   for(var i=0;i<sc.length;i++)eval(sc[i].textContent);
   try{makeSortable(document.getElementById("view"));}catch(e){}
-  var act=v==="inv"?(invById[arg]&&invById[arg].type==="fii"?"fiis":"individuals"):v==="stk"?"stocks":v==="sec"?"sectors":v;
+  var act=v==="inv"?(invById[arg]?(invById[arg].type==="fii"?"fiis":invById[arg].type==="dii"?"diis":"individuals"):"individuals"):v==="stk"?"stocks":v==="sec"?"sectors":v;
   document.getElementById("nav").innerHTML=TABS.map(function(t){return '<button class="'+(t[0]===act?"active":"")+
     '" onclick="go(\''+t[0]+'\')">'+t[1]+'</button>';}).join("");
   window.scrollTo(0,0);}
