@@ -1,10 +1,98 @@
 {
   "meta": {
     "previous": "?",
-    "current": "2026-12-11"
+    "current": "2026-12-12"
   },
   "consensus": {
     "bought": [
+      {
+        "stock": "Bharat Forge",
+        "investors": [
+          "axis-group-portfolio",
+          "government-of-singapore",
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 5
+      },
+      {
+        "stock": "InterGlobe Aviation",
+        "investors": [
+          "axis-group-portfolio",
+          "government-pension-fund-global",
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 5
+      },
+      {
+        "stock": "One97 Communications",
+        "investors": [
+          "amansa-holdings",
+          "axis-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 5
+      },
+      {
+        "stock": "Axis Bank",
+        "investors": [
+          "birla-group-portfolio",
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 5
+      },
+      {
+        "stock": "SEDEMAC Mechatronics",
+        "investors": [
+          "birla-group-portfolio",
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 5
+      },
+      {
+        "stock": "Delhivery",
+        "investors": [
+          "canara-group-portfolio",
+          "franklin-india-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 5
+      },
+      {
+        "stock": "PNB Housing Finance",
+        "investors": [
+          "axis-group-portfolio",
+          "birla-group-portfolio",
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 5
+      },
+      {
+        "stock": "PB Fintech",
+        "investors": [
+          "axis-group-portfolio",
+          "birla-group-portfolio",
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 5
+      },
       {
         "stock": "ESDS Software Solution",
         "investors": [
@@ -16,6 +104,195 @@
         "count": 4
       },
       {
+        "stock": "Lohia Corp",
+        "investors": [
+          "canara-group-portfolio",
+          "dheeraj-kumar-lohia",
+          "kotak-mahindra-group-portfolio",
+          "raj-kumar-lohia"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Kotak Mahindra Bank",
+        "investors": [
+          "government-pension-fund-global",
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Max Healthcare",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "new-world-fund"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Fortis Healthcare",
+        "investors": [
+          "amansa-holdings",
+          "axis-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Rubicon Research",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Mphasis",
+        "investors": [
+          "axis-group-portfolio",
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Biocon",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Vishal Mega Mart",
+        "investors": [
+          "axis-group-portfolio",
+          "canara-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "360 One Wam",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "TBO Tek",
+        "investors": [
+          "axis-group-portfolio",
+          "franklin-india-group-portfolio",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Federal Bank",
+        "investors": [
+          "birla-group-portfolio",
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Swiggy",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "HDFC Bank",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Brigade Enterprises",
+        "investors": [
+          "birla-group-portfolio",
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Jubilant Ingrevia",
+        "investors": [
+          "axis-group-portfolio",
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Gland Pharma",
+        "investors": [
+          "axis-group-portfolio",
+          "canara-group-portfolio",
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Capillary Technologies",
+        "investors": [
+          "axis-group-portfolio",
+          "birla-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Ujjivan Small Finance",
+        "investors": [
+          "axis-group-portfolio",
+          "birla-group-portfolio",
+          "canara-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Hero Motors",
+        "investors": [
+          "amit-gupta",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
         "stock": "BEW Engineering",
         "investors": [
           "ashish-kacholia",
@@ -25,10 +302,395 @@
         "count": 3
       },
       {
-        "stock": "Inflame Appliances",
+        "stock": "Purple Style Labs",
         "investors": [
-          "ashish-kacholia",
-          "nikhil-vora"
+          "birla-group-portfolio",
+          "icici-group-portfolio",
+          "mukul-agrawal"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "National Stock Exchange",
+        "investors": [
+          "general-insurance-corporation-of-india-portfolio",
+          "radhakishan-damani",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Info Edge",
+        "investors": [
+          "government-of-singapore",
+          "nalanda-india-fund",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Multi Commodity Exchange",
+        "investors": [
+          "icici-group-portfolio",
+          "new-world-fund",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Cholamandalam",
+        "investors": [
+          "hdfc-group-portfolio",
+          "new-world-fund",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Page Industries",
+        "investors": [
+          "axis-group-portfolio",
+          "nalanda-india-fund",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Sundaram Finance",
+        "investors": [
+          "axis-group-portfolio",
+          "nalanda-india-fund",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Thermax",
+        "investors": [
+          "kotak-mahindra-group-portfolio",
+          "nalanda-india-fund",
+          "sundaram-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Cohance Lifesciences",
+        "investors": [
+          "amansa-holdings",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "SRF",
+        "investors": [
+          "amansa-holdings",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Five-Star Business Finance",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "nomura-india-investment-fund-mother-fund"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Tenneco Clean Air",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "City Union Bank",
+        "investors": [
+          "canara-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Arvind",
+        "investors": [
+          "birla-group-portfolio",
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Healthcare Global",
+        "investors": [
+          "axis-group-portfolio",
+          "franklin-india-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Cholamandalam Fin",
+        "investors": [
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Apollo Tyres",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Eicher Motors",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Firstsource Solutions",
+        "investors": [
+          "birla-group-portfolio",
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Voltas",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Crompton Greaves",
+        "investors": [
+          "axis-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Jubilant Foodworks",
+        "investors": [
+          "canara-group-portfolio",
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Navin Fluorine",
+        "investors": [
+          "axis-group-portfolio",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Granules",
+        "investors": [
+          "birla-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Persistent Systems",
+        "investors": [
+          "birla-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "GE T&D",
+        "investors": [
+          "axis-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "DOMS Industries",
+        "investors": [
+          "birla-group-portfolio",
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "ICICI Lombard",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "LIC Housing Finance",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Apollo Hospitals",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Devyani Intl",
+        "investors": [
+          "axis-group-portfolio",
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "WeWork Management",
+        "investors": [
+          "canara-group-portfolio",
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Kanohar Electricals",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "CreditAccess Grameen",
+        "investors": [
+          "axis-group-portfolio",
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Pine Labs",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Metropolis Healthcare",
+        "investors": [
+          "birla-group-portfolio",
+          "franklin-india-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Kirloskar Oil Engines",
+        "investors": [
+          "axis-group-portfolio",
+          "icici-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Lenskart Solutions",
+        "investors": [
+          "canara-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "MTAR Technologies",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Sagility",
+        "investors": [
+          "axis-group-portfolio",
+          "canara-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "TD Power Systems",
+        "investors": [
+          "axis-group-portfolio",
+          "birla-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Camlin Fine Sciences",
+        "investors": [
+          "ajay-upadhyaya",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Credent Connect N Care",
+        "investors": [
+          "abakkus-fund-portfolio",
+          "amit-gupta"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Equitas Small Finance Bank",
+        "investors": [
+          "ashish-dhawan",
+          "sundaram-group-portfolio"
         ],
         "count": 2
       },
@@ -41,23 +703,15 @@
         "count": 2
       },
       {
+        "stock": "Inflame Appliances",
+        "investors": [
+          "ashish-kacholia",
+          "nikhil-vora"
+        ],
+        "count": 2
+      },
+      {
         "stock": "Frog Innovations",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Digikore Studios",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Cadsys",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -81,23 +735,7 @@
         "count": 2
       },
       {
-        "stock": "Panchsheel Organics",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Gujarat Terce",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Prima Innovation",
+        "stock": "Lancor Holdings",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -113,54 +751,6 @@
         "count": 2
       },
       {
-        "stock": "Homesfy Realty",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Lancor Holdings",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Mohini Health",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "delaPlex",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Kerala Ayurveda",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Superhouse",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
         "stock": "Hanman Fit",
         "investors": [
           "dheeraj-kumar-lohia",
@@ -169,7 +759,31 @@
         "count": 2
       },
       {
-        "stock": "Lohia Corp",
+        "stock": "Panchsheel Organics",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Homesfy Realty",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Shree Pacetronix",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Superhouse",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -193,14 +807,6 @@
         "count": 2
       },
       {
-        "stock": "Shree Pacetronix",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
         "stock": "Indian Emulsifiers",
         "investors": [
           "dheeraj-kumar-lohia",
@@ -209,7 +815,63 @@
         "count": 2
       },
       {
+        "stock": "Mohini Health",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Cadsys",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Gujarat Terce",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Prima Innovation",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Kerala Ayurveda",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
         "stock": "Mahalaxmi Rubtech",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Digikore Studios",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "delaPlex",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -233,10 +895,74 @@
         "count": 2
       },
       {
-        "stock": "Info Edge",
+        "stock": "Anawil Wire Engineering",
         "investors": [
-          "government-of-singapore",
-          "nalanda-india-fund"
+          "abakkus-fund-portfolio",
+          "mukul-agrawal"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Poojaa Precision Engg",
+        "investors": [
+          "abakkus-fund-portfolio",
+          "mukul-agrawal"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "On Door Concepts",
+        "investors": [
+          "enam-securities-pvt-ltd-portfolio",
+          "vallabh-roopchand-bhanshali"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "AXISCADES Tech",
+        "investors": [
+          "kotak-mahindra-group-portfolio",
+          "vanaja-sundar-iyer"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Horizon Industrial Parks",
+        "investors": [
+          "radhakishan-damani",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Paramount Comm",
+        "investors": [
+          "abakkus-fund-portfolio",
+          "sunil-singhania"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Dhabriya Polywood",
+        "investors": [
+          "abakkus-fund-portfolio",
+          "sunil-singhania"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "MV Electrosystems",
+        "investors": [
+          "kotak-mahindra-group-portfolio",
+          "madhusudan-kela"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Varun Beverages",
+        "investors": [
+          "government-pension-fund-global",
+          "sbi-group-portfolio"
         ],
         "count": 2
       },
@@ -255,25 +981,1346 @@
           "smallcap-world-fund"
         ],
         "count": 2
+      },
+      {
+        "stock": "NHPC",
+        "investors": [
+          "new-world-fund",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Adani Ports",
+        "investors": [
+          "new-world-fund",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "MRF",
+        "investors": [
+          "nalanda-india-fund",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "GMM Pfaudler",
+        "investors": [
+          "amansa-holdings",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "V-Mart Retail",
+        "investors": [
+          "amansa-holdings",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Sundram Fasteners",
+        "investors": [
+          "amansa-holdings",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Safari Industries",
+        "investors": [
+          "malabar-investments",
+          "sundaram-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Medi Assist Healthcare",
+        "investors": [
+          "mit",
+          "sundaram-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "EPL",
+        "investors": [
+          "abu-dhabi-investment-authority",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Jupiter Life Line",
+        "investors": [
+          "abu-dhabi-investment-authority",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Astra Microwave",
+        "investors": [
+          "baron-emerging-markets-fund",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "UltraTech Cement",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Elevate Campuses",
+        "investors": [
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Container Corp",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "GSPL Transmission",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Mahindra Lifespace",
+        "investors": [
+          "axis-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Samvardhana Motherson",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Wheels",
+        "investors": [
+          "birla-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Havells",
+        "investors": [
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Motherson Sumi Wiring",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Dhoot Transmission",
+        "investors": [
+          "axis-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Gaja Alternative Asset",
+        "investors": [
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Dr. Lal Pathlabs",
+        "investors": [
+          "birla-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Avenue Supermarts",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Triveni Turbine",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Sun Pharmaceutical",
+        "investors": [
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Craftsman Automation",
+        "investors": [
+          "axis-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "L&T Finance",
+        "investors": [
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Vedanta Aluminium Metal",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "OneSource Specialty Pharma",
+        "investors": [
+          "axis-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "SBI Cards and Payment",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Coforge",
+        "investors": [
+          "axis-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Clean Max Enviro Energy",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "CESC",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Amagi Media Labs",
+        "investors": [
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Hindustan Unilever",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "BSE",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Cipla",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "CG Power & Industrial",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Astral",
+        "investors": [
+          "birla-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Engineers India",
+        "investors": [
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Manappuram Finance",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "South Ind Bank",
+        "investors": [
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Jindal Saw",
+        "investors": [
+          "canara-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Syngene Intl",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Bharat Petroleum",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Blue Star",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "National Aluminium",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "IndusInd Bank",
+        "investors": [
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Bandhan Bank",
+        "investors": [
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Amber Enterprises",
+        "investors": [
+          "axis-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Cummins",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Life Insurance Corp",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Muthoot Finance",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Thangamayil Jewellery",
+        "investors": [
+          "canara-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Balkrishna Industries",
+        "investors": [
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "United Spirits",
+        "investors": [
+          "birla-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Mrs. Bectors Food",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Mastek",
+        "investors": [
+          "birla-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Mahindra & Mahindra",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Rainbow Childrens Medicare",
+        "investors": [
+          "axis-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Home First Finance",
+        "investors": [
+          "birla-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Hexaware Technologies",
+        "investors": [
+          "birla-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Titagarh Rail Systems",
+        "investors": [
+          "axis-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Godrej Consumer Products",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "AIA Engineering",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "LE Travenues Tech",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "UTI Asset Management",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "ideaForge Technology",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Lumino Industries",
+        "investors": [
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Hindustan Petroleum",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "PVR INOX",
+        "investors": [
+          "canara-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "SBFC Finance",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Garware Technical Fibres",
+        "investors": [
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Sanofi Consumer Healthcare",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "SBI",
+        "investors": [
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Archean Chemical",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Ceigall",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "HDFC Life Insurance",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Blue Dart Express",
+        "investors": [
+          "canara-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Repco Home Finance",
+        "investors": [
+          "birla-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "BEML",
+        "investors": [
+          "abakkus-fund-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Glass Wall Systems",
+        "investors": [
+          "abakkus-fund-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Trent",
+        "investors": [
+          "birla-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Gokaldas Exports",
+        "investors": [
+          "birla-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Arvind Fashions",
+        "investors": [
+          "abakkus-fund-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "ICRA",
+        "investors": [
+          "general-insurance-corporation-of-india-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "KEI Industries",
+        "investors": [
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "PG Electroplast",
+        "investors": [
+          "axis-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Max Financial",
+        "investors": [
+          "canara-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Go Digit Insurance",
+        "investors": [
+          "birla-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "RateGain Travel",
+        "investors": [
+          "icici-group-portfolio",
+          "plutus-wealth-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Hindalco Industries",
+        "investors": [
+          "birla-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Dr Agarwals Health Care",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Neogen Chemicals",
+        "investors": [
+          "axis-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Bikaji Foods",
+        "investors": [
+          "birla-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Angel One",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "APL Apollo Tubes",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Keystone Realtors",
+        "investors": [
+          "birla-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Krishna Institute",
+        "investors": [
+          "axis-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "V-Guard Industries",
+        "investors": [
+          "birla-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Sapphire Foods",
+        "investors": [
+          "kotak-mahindra-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Time Technoplast",
+        "investors": [
+          "axis-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Thyrocare Tech",
+        "investors": [
+          "birla-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Emcure Pharma",
+        "investors": [
+          "birla-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "KFIN Technologies",
+        "investors": [
+          "axis-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "IndoMIM",
+        "investors": [
+          "axis-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "ZF Commercial",
+        "investors": [
+          "abakkus-fund-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Torrent Pharma",
+        "investors": [
+          "axis-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Radico Khaitan",
+        "investors": [
+          "axis-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "RBL Bank",
+        "investors": [
+          "axis-group-portfolio",
+          "franklin-india-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Ather Energy",
+        "investors": [
+          "axis-group-portfolio",
+          "birla-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Leap",
+        "investors": [
+          "axis-group-portfolio",
+          "birla-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Shaily Engineering",
+        "investors": [
+          "birla-group-portfolio",
+          "franklin-india-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Milky Mist Dairy Food",
+        "investors": [
+          "birla-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Aavas Financiers",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 2
       }
     ],
     "sold": [
       {
+        "stock": "Sudarshan Chemical",
+        "investors": [
+          "akash-bhanshali",
+          "axis-group-portfolio",
+          "enam-securities-pvt-ltd-portfolio",
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio",
+          "lata-bhanshali"
+        ],
+        "count": 6
+      },
+      {
+        "stock": "Eternal",
+        "investors": [
+          "axis-group-portfolio",
+          "birla-group-portfolio",
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 6
+      },
+      {
+        "stock": "Rolex Rings",
+        "investors": [
+          "axis-group-portfolio",
+          "canara-group-portfolio",
+          "franklin-india-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 5
+      },
+      {
         "stock": "Ramkrishna Forgings",
         "investors": [
+          "enam-securities-pvt-ltd-portfolio",
           "lata-bhanshali",
           "mit",
           "smallcap-world-fund"
         ],
+        "count": 4
+      },
+      {
+        "stock": "PVR INOX",
+        "investors": [
+          "goldman-sachs-india",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Sona BLW Precision",
+        "investors": [
+          "birla-group-portfolio",
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "monetary-authority-of-singapore"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Crompton Greaves",
+        "investors": [
+          "abu-dhabi-investment-authority",
+          "canara-group-portfolio",
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "AU SF Bank",
+        "investors": [
+          "birla-group-portfolio",
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "nomura-india-investment-fund-mother-fund"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "SJS Enterprises",
+        "investors": [
+          "axis-group-portfolio",
+          "birla-group-portfolio",
+          "hdfc-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 4
+      },
+      {
+        "stock": "Centum Electronics",
+        "investors": [
+          "hdfc-group-portfolio",
+          "minal-bharat-patel",
+          "shivani-tejas-trivedi"
+        ],
         "count": 3
       },
       {
-        "stock": "Sudarshan Chemical",
+        "stock": "Intellect Design Arena",
         "investors": [
-          "akash-bhanshali",
-          "lata-bhanshali"
+          "amansa-holdings",
+          "franklin-india-group-portfolio",
+          "mukul-agrawal"
         ],
-        "count": 2
+        "count": 3
+      },
+      {
+        "stock": "HG Infra Engineering",
+        "investors": [
+          "abakkus-fund-portfolio",
+          "birla-group-portfolio",
+          "sunil-singhania"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Stylam Industries",
+        "investors": [
+          "abakkus-fund-portfolio",
+          "birla-group-portfolio",
+          "sunil-singhania"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "ICICI Bank",
+        "investors": [
+          "government-of-singapore",
+          "government-pension-fund-global",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "IndusInd Bank",
+        "investors": [
+          "government-of-singapore",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Divi's Laboratories",
+        "investors": [
+          "government-of-singapore",
+          "government-pension-fund-global",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "NTPC",
+        "investors": [
+          "government-of-singapore",
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Multi Commodity Exchange",
+        "investors": [
+          "axis-group-portfolio",
+          "canara-group-portfolio",
+          "government-pension-fund-global"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "AIA Engineering",
+        "investors": [
+          "icici-group-portfolio",
+          "nalanda-india-fund",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Equitas Small Finance Bank",
+        "investors": [
+          "canara-group-portfolio",
+          "international-finance-corporation",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Tech Mahindra",
+        "investors": [
+          "birla-group-portfolio",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Acutaas Chemicals",
+        "investors": [
+          "axis-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Hexaware Technologies",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "PB Fintech",
+        "investors": [
+          "canara-group-portfolio",
+          "franklin-india-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Innova Captab",
+        "investors": [
+          "canara-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Westlife Foodworld",
+        "investors": [
+          "canara-group-portfolio",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Max Financial",
+        "investors": [
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Carborundum Universal",
+        "investors": [
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Ipca Laboratories",
+        "investors": [
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Bharat Forge",
+        "investors": [
+          "birla-group-portfolio",
+          "sbi-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "TeamLease Services",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Aster DM Quality Care",
+        "investors": [
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Kalpataru Projects",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Maruti Suzuki",
+        "investors": [
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "City Union Bank",
+        "investors": [
+          "axis-group-portfolio",
+          "birla-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Gateway Distriparks",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Can Fin Homes",
+        "investors": [
+          "axis-group-portfolio",
+          "canara-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Ajanta Pharma",
+        "investors": [
+          "canara-group-portfolio",
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Whirlpool",
+        "investors": [
+          "birla-group-portfolio",
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Apar Industries",
+        "investors": [
+          "axis-group-portfolio",
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Cyient",
+        "investors": [
+          "birla-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "PI Industries",
+        "investors": [
+          "axis-group-portfolio",
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Coforge",
+        "investors": [
+          "birla-group-portfolio",
+          "icici-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 3
+      },
+      {
+        "stock": "Brigade Enterprises",
+        "investors": [
+          "axis-group-portfolio",
+          "franklin-india-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 3
       },
       {
         "stock": "Yasho Industries",
@@ -284,31 +2331,7 @@
         "count": 2
       },
       {
-        "stock": "TAAL Tech",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
         "stock": "HCKK Ventures",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Jeevan Scientific",
-        "investors": [
-          "dheeraj-kumar-lohia",
-          "raj-kumar-lohia"
-        ],
-        "count": 2
-      },
-      {
-        "stock": "Kwality Pharma",
         "investors": [
           "dheeraj-kumar-lohia",
           "raj-kumar-lohia"
@@ -324,18 +2347,26 @@
         "count": 2
       },
       {
-        "stock": "Centum Electronics",
+        "stock": "Jeevan Scientific",
         "investors": [
-          "minal-bharat-patel",
-          "shivani-tejas-trivedi"
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
         ],
         "count": 2
       },
       {
-        "stock": "Intellect Design Arena",
+        "stock": "TAAL Tech",
         "investors": [
-          "amansa-holdings",
-          "mukul-agrawal"
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Kwality Pharma",
+        "investors": [
+          "dheeraj-kumar-lohia",
+          "raj-kumar-lohia"
         ],
         "count": 2
       },
@@ -348,18 +2379,82 @@
         "count": 2
       },
       {
-        "stock": "Divi's Laboratories",
+        "stock": "Indogulf Cropsciences",
+        "investors": [
+          "abakkus-fund-portfolio",
+          "sunil-singhania"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Windsor Machines",
+        "investors": [
+          "madhusudan-kela",
+          "plutus-wealth-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Hindalco Industries",
         "investors": [
           "government-of-singapore",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Navin Fluorine",
+        "investors": [
+          "birla-group-portfolio",
           "government-pension-fund-global"
         ],
         "count": 2
       },
       {
-        "stock": "ICICI Bank",
+        "stock": "Glenmark Pharma",
         "investors": [
-          "government-of-singapore",
+          "government-pension-fund-global",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Cipla",
+        "investors": [
+          "government-pension-fund-global",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Apollo Hospitals",
+        "investors": [
+          "birla-group-portfolio",
           "government-pension-fund-global"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Mahindra & Mahindra",
+        "investors": [
+          "axis-group-portfolio",
+          "government-pension-fund-global"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "ICICI Lombard",
+        "investors": [
+          "government-pension-fund-global",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "JSW Energy",
+        "investors": [
+          "gqg-partners",
+          "sbi-group-portfolio"
         ],
         "count": 2
       },
@@ -368,6 +2463,750 @@
         "investors": [
           "new-world-fund",
           "smallcap-world-fund"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Pricol",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "goldman-sachs-india"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Neuland Laboratories",
+        "investors": [
+          "icici-group-portfolio",
+          "malabar-investments"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "SBFC Finance",
+        "investors": [
+          "birla-group-portfolio",
+          "malabar-investments"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Galaxy Surfactants",
+        "investors": [
+          "abu-dhabi-investment-authority",
+          "axis-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Samhi Hotels",
+        "investors": [
+          "abu-dhabi-investment-authority",
+          "birla-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "ASK Automotive",
+        "investors": [
+          "abu-dhabi-investment-authority",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Azad Engineering",
+        "investors": [
+          "abu-dhabi-investment-authority",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Krishna Institute",
+        "investors": [
+          "nomura-india-investment-fund-mother-fund",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Lemon Tree Hotels",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "nomura-india-investment-fund-mother-fund"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "BlackBuck",
+        "investors": [
+          "icici-group-portfolio",
+          "nomura-india-investment-fund-mother-fund"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "JM Financial",
+        "investors": [
+          "baron-emerging-markets-fund",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Redington",
+        "investors": [
+          "fidelity-puritan-trust",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Supreme Industries",
+        "investors": [
+          "axis-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "V-Guard Industries",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Ashok Leyland",
+        "investors": [
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Sanofi",
+        "investors": [
+          "birla-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "ONGC",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Shriram Finance",
+        "investors": [
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Schaeffler",
+        "investors": [
+          "axis-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Bajaj Finserv",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Tata Steel",
+        "investors": [
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Dixon Technologies",
+        "investors": [
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Gland Pharma",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Vedant Fashions",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Abbott",
+        "investors": [
+          "canara-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "DLF",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Alkem Laboratories",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "SBI Life Insurance",
+        "investors": [
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "ACME Solar Holdings",
+        "investors": [
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "NIIT Learning",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Lupin",
+        "investors": [
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Aptus Value Housing",
+        "investors": [
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "SKF Industrial",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Timken",
+        "investors": [
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Afcons Infrastructure",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Oberoi Realty",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Kajaria Ceramics",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Petronet LNG",
+        "investors": [
+          "kotak-mahindra-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Emami",
+        "investors": [
+          "hdfc-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Aavas Financiers",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Nuvoco Vistas",
+        "investors": [
+          "icici-group-portfolio",
+          "sbi-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Eris Lifesciences",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "FSN E-Commerce",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Cyient DLM",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "BSE",
+        "investors": [
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "OnEMI Technology Solutions",
+        "investors": [
+          "hdfc-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Sapphire Foods",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "RHI Magnesita",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Delhivery",
+        "investors": [
+          "axis-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Bajaj Electricals",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Kirloskar Pneumatic",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Voltamp Transformers",
+        "investors": [
+          "axis-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Tamil Nadu Newsprint",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "The Ramco Cements",
+        "investors": [
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Infosys",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Medi Assist Healthcare",
+        "investors": [
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Finolex Cables",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Tube Investments",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "hdfc-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Bharat Electronics",
+        "investors": [
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Ashoka Buildcon",
+        "investors": [
+          "hdfc-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Zensar Technologies",
+        "investors": [
+          "hdfc-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Deepak Nitrite",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Mahindra Lifespace",
+        "investors": [
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "KPIT Technologies",
+        "investors": [
+          "canara-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Vijaya Diagnostic Centre",
+        "investors": [
+          "axis-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Rainbow Childrens Medicare",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Vinati Organics",
+        "investors": [
+          "birla-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Cholamandalam",
+        "investors": [
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Honasa Consumer",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Chemplast Sanmar",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Birlasoft",
+        "investors": [
+          "axis-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Hero MotoCorp",
+        "investors": [
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "United Spirits",
+        "investors": [
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "R R Kabel",
+        "investors": [
+          "birla-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Amagi Media Labs",
+        "investors": [
+          "birla-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Sobha",
+        "investors": [
+          "birla-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Heidelberg Cement",
+        "investors": [
+          "axis-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Akums Drugs & Pharma",
+        "investors": [
+          "franklin-india-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Minda Corporation",
+        "investors": [
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Affle 3I",
+        "investors": [
+          "icici-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Computer Age Mgmt",
+        "investors": [
+          "canara-group-portfolio",
+          "icici-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Blue Dart Express",
+        "investors": [
+          "icici-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Venus Pipes & Tubes",
+        "investors": [
+          "kotak-mahindra-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Global Health",
+        "investors": [
+          "canara-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "India Shelter Finance",
+        "investors": [
+          "axis-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "UNO Minda",
+        "investors": [
+          "canara-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Solar Industries",
+        "investors": [
+          "axis-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "JK Cement",
+        "investors": [
+          "birla-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Blue Star",
+        "investors": [
+          "axis-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Pitti Engineering",
+        "investors": [
+          "birla-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Sansera Engineering",
+        "investors": [
+          "axis-group-portfolio",
+          "kotak-mahindra-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "RateGain Travel",
+        "investors": [
+          "axis-group-portfolio",
+          "sundaram-group-portfolio"
+        ],
+        "count": 2
+      },
+      {
+        "stock": "Welspun Corp",
+        "investors": [
+          "axis-group-portfolio",
+          "birla-group-portfolio"
         ],
         "count": 2
       }
@@ -1516,6 +4355,1469 @@
       "trimmed": [],
       "exited": [],
       "added": []
+    },
+    {
+      "id": "sbi-group-portfolio",
+      "status": "tracked",
+      "new_positions": [
+        "Allied Blenders",
+        "Apollo Tyres",
+        "Arvind",
+        "Asset Reconstruction Company",
+        "Biocon",
+        "Central Depository",
+        "Concord Biotech",
+        "Container Corp",
+        "Corona Remedies",
+        "Crompton Greaves",
+        "Deepak Nitrite",
+        "Dhoot Transmission",
+        "Elevate Campuses",
+        "Endurance Tech",
+        "Engineers India",
+        "Foseco",
+        "GSPL Transmission",
+        "Gaja Alternative Asset",
+        "Havells",
+        "Healthcare Global",
+        "Heg",
+        "Horizon Industrial Parks",
+        "IDFC First Bank",
+        "Identical Brains Studios",
+        "Indus Towers",
+        "Kusumgar",
+        "L&T Finance",
+        "Laurus Labs",
+        "Life Insurance Corp",
+        "National Aluminium",
+        "National Stock Exchange",
+        "PNC Infratech",
+        "RHI Magnesita",
+        "Rubicon Research",
+        "SBI Funds Management",
+        "SRF",
+        "SS Retail",
+        "Sun TV Network",
+        "Triveni Turbine",
+        "West Coast Paper",
+        "Wheels",
+        "Wockhardt"
+      ],
+      "exited": [],
+      "added": [
+        "360 One Wam",
+        "Adani Enterprises",
+        "Adani Ports",
+        "Aequs",
+        "Amagi Media Labs",
+        "Amber Enterprises",
+        "Andhra Paper",
+        "Astral",
+        "Avenue Supermarts",
+        "Axis Bank",
+        "BSE",
+        "Bajaj Finance",
+        "Balkrishna Industries",
+        "Bandhan Bank",
+        "Bank of Baroda",
+        "Bharat Petroleum",
+        "BlackBuck",
+        "Blue Star",
+        "Brigade Enterprises",
+        "CESC",
+        "CG Power & Industrial",
+        "Cholamandalam",
+        "Cholamandalam Fin",
+        "Cipla",
+        "City Union Bank",
+        "Clean Max Enviro Energy",
+        "Coforge",
+        "Cohance Lifesciences",
+        "Craftsman Automation",
+        "Cummins",
+        "DOMS Industries",
+        "Dalmia Bharat",
+        "Deepak Fertilisers",
+        "Delhivery",
+        "Dr. Lal Pathlabs",
+        "Eicher Motors",
+        "Elgi Equipments",
+        "Exide Industries",
+        "Federal Bank",
+        "Firstsource Solutions",
+        "Fortis Healthcare",
+        "GE T&D",
+        "Granules",
+        "HCL Technologies",
+        "HDB Financial Services",
+        "HDFC Bank",
+        "Hindustan Unilever",
+        "India Shelter Finance",
+        "Indraprastha Gas",
+        "IndusInd Bank",
+        "Info Edge",
+        "Infosys",
+        "InterGlobe Aviation",
+        "JK Cement",
+        "Jindal Saw",
+        "Jubilant Foodworks",
+        "Kotak Mahindra Bank",
+        "Lemon Tree Hotels",
+        "Lumax Auto Tech",
+        "MRF",
+        "Mahindra Lifespace",
+        "Manappuram Finance",
+        "Motherson Sumi Wiring",
+        "Mphasis",
+        "Multi Commodity Exchange",
+        "Muthoot Finance",
+        "NHPC",
+        "Navin Fluorine",
+        "One97 Communications",
+        "OneSource Specialty Pharma",
+        "PI Industries",
+        "PNB Housing Finance",
+        "Page Industries",
+        "Paradeep Phosphates",
+        "Persistent Systems",
+        "Power Mech Projects",
+        "Premier Energies",
+        "SBI Cards and Payment",
+        "SEDEMAC Mechatronics",
+        "Samvardhana Motherson",
+        "Sheela Foam",
+        "Shilpa Medicare",
+        "Solar Industries",
+        "Sona BLW Precision",
+        "South Ind Bank",
+        "Sudeep Pharma",
+        "Sun Pharmaceutical",
+        "Sundaram Finance",
+        "Sundram Fasteners",
+        "Swiggy",
+        "Syngene Intl",
+        "TBO Tek",
+        "Tata Consumer",
+        "Tata Motors CV",
+        "Tata Motors PV",
+        "Tenneco Clean Air",
+        "Thangamayil Jewellery",
+        "The Ramco Cements",
+        "Titan Company",
+        "Torrent Power",
+        "UltraTech Cement",
+        "United Breweries",
+        "Urban Company",
+        "Varun Beverages",
+        "Vedanta Aluminium Metal",
+        "Vishal Mega Mart",
+        "Voltas"
+      ],
+      "trimmed": [
+        "ACME Solar Holdings",
+        "AIA Engineering",
+        "ASK Automotive",
+        "Aavas Financiers",
+        "Abbott",
+        "Acutaas Chemicals",
+        "Adani Energy",
+        "Aether Industries",
+        "Afcons Infrastructure",
+        "Ajax Engineering",
+        "Alicon Castalloy",
+        "Alkem Laboratories",
+        "Aptus Value Housing",
+        "Archean Chemical",
+        "Ashok Leyland",
+        "Aster DM Quality Care",
+        "Ather Energy",
+        "Bajaj Finserv",
+        "Balrampur Chini",
+        "Belrise Industries",
+        "Bharat Forge",
+        "Bharat Heavy Electricals",
+        "Bluestone Jewellery",
+        "Bosch Home Comfort",
+        "Brigade Hotel Ventures",
+        "CCL Products",
+        "Carborundum Universal",
+        "Colgate-Palmolive",
+        "Crisil",
+        "DAM Capital Advisors",
+        "DLF",
+        "Divi's Laboratories",
+        "Dixon Technologies",
+        "Dodla Dairy",
+        "Dr. Reddy's Labs",
+        "Electronics Mart",
+        "Elin Electronics",
+        "Emami",
+        "Equitas Small Finance Bank",
+        "Esab",
+        "Eternal",
+        "Fedbank Financial",
+        "GAIL",
+        "Garware Technical Fibres",
+        "Gland Pharma",
+        "Grasim Industries",
+        "Grindwell Norton",
+        "Happy Forgings",
+        "Hardwyn",
+        "Hexaware Technologies",
+        "Hindalco Industries",
+        "Honeywell Automation",
+        "ICICI Bank",
+        "ICICI Life Insurance",
+        "ICICI Lombard",
+        "Innova Captab",
+        "Ipca Laboratories",
+        "JSW Cement",
+        "JSW Energy",
+        "JSW Infrastructure",
+        "Jindal Steel",
+        "Jupiter Life Line",
+        "Kajaria Ceramics",
+        "Kalpataru",
+        "Kalpataru Projects",
+        "Kennametal",
+        "Keystone Realtors",
+        "Kingfa Science",
+        "Krishna Institute",
+        "L&T Technology",
+        "Lenskart Solutions",
+        "Lupin",
+        "M&M Financial",
+        "Mankind Pharma",
+        "Maruti Suzuki",
+        "Max Financial",
+        "Meesho",
+        "NIIT Learning",
+        "NMDC",
+        "Neogen Chemicals",
+        "Nephrocare Health Services",
+        "Nuvoco Vistas",
+        "ONGC",
+        "Oberoi Realty",
+        "PB Fintech",
+        "PVR INOX",
+        "Paisalo Digital",
+        "Pakka",
+        "Petronet LNG",
+        "Pine Labs",
+        "Prism Johnson",
+        "Privi Speciality",
+        "Punjab National Bank",
+        "Rallis",
+        "Relaxo Footwears",
+        "Reliance Industries",
+        "SBI",
+        "SBI Life Insurance",
+        "SKF Industrial",
+        "Sai Silks Kalamandir",
+        "Sanathan Textiles",
+        "Sanofi",
+        "Savita Oil Tech",
+        "Schaeffler",
+        "Shree Cements",
+        "Shriram Finance",
+        "Star Cement",
+        "Strides Pharma",
+        "Supreme Industries",
+        "Syrma SGS Technology",
+        "Tata Steel",
+        "TeamLease Services",
+        "Tech Mahindra",
+        "Thermax",
+        "Timken",
+        "Trent",
+        "V-Guard Industries",
+        "VST Industries",
+        "Vedant Fashions",
+        "Welspun Living",
+        "Westlife Foodworld",
+        "Wonderla Holidays",
+        "ZF Commercial"
+      ]
+    },
+    {
+      "id": "hdfc-group-portfolio",
+      "status": "tracked",
+      "new_positions": [
+        "360 One Wam",
+        "Amagi Media Labs",
+        "Brigade Enterprises",
+        "CMS Info Systems",
+        "DCB Bank",
+        "Diamond Power",
+        "Elevate Campuses",
+        "Entero Healthcare",
+        "Gaja Alternative Asset",
+        "Garware Technical Fibres",
+        "Glass Wall Systems",
+        "HEG Advanced Materials",
+        "Jupiter Life Line",
+        "Kanohar Electricals",
+        "Lumino Industries",
+        "Mahindra & Mahindra",
+        "Mrs. Bectors Food",
+        "Rubicon Research",
+        "SBFC Finance",
+        "Shiprocket",
+        "Spectrum Electrical",
+        "Tenneco Clean Air",
+        "Usha Martin",
+        "Vedant Fashions",
+        "ideaForge Technology"
+      ],
+      "exited": [],
+      "added": [
+        "AIA Engineering",
+        "Aadhar Housing",
+        "Alkem Laboratories",
+        "Apollo Hospitals",
+        "Apollo Tyres",
+        "Archean Chemical",
+        "Arvind",
+        "Astra Microwave",
+        "Axis Bank",
+        "Aye Finance",
+        "BEML",
+        "Balkrishna Industries",
+        "Bandhan Bank",
+        "Bharat Forge",
+        "Biocon",
+        "Blue Dart Express",
+        "Ceigall",
+        "Chalet Hotels",
+        "Cholamandalam",
+        "Cholamandalam Fin",
+        "Coromandel",
+        "CreditAccess Grameen",
+        "DOMS Industries",
+        "Dabur",
+        "Devyani Intl",
+        "Dhanuka Agritech",
+        "Divi's Laboratories",
+        "Dodla Dairy",
+        "Eicher Motors",
+        "FIEM Industries",
+        "Federal Bank",
+        "Firstsource Solutions",
+        "Gland Pharma",
+        "Godrej Consumer Products",
+        "HDFC Bank",
+        "HDFC Life Insurance",
+        "Havells",
+        "Hero MotoCorp",
+        "Hexaware Technologies",
+        "Hindustan Petroleum",
+        "Home First Finance",
+        "Honasa Consumer",
+        "ICICI Lombard",
+        "Indigo Paints",
+        "IndusInd Bank",
+        "InterGlobe Aviation",
+        "JK Tyre & Industries",
+        "JSW Dulux",
+        "Jubilant Foodworks",
+        "Jubilant Ingrevia",
+        "Kotak Mahindra Bank",
+        "L&T",
+        "LE Travenues Tech",
+        "LIC Housing Finance",
+        "Lumax Industries",
+        "M B Engineering",
+        "M&M Financial",
+        "Maruti Suzuki",
+        "Mastek",
+        "Max Healthcare",
+        "Mphasis",
+        "Neuland Laboratories",
+        "Nippon Life Asset Mgmt",
+        "Nuvoco Vistas",
+        "PB Fintech",
+        "PNB Housing Finance",
+        "PVR INOX",
+        "Pearl Global",
+        "Power Finance",
+        "Power Grid Corp",
+        "Praj Industries",
+        "Rainbow Childrens Medicare",
+        "Repco Home Finance",
+        "SBI",
+        "SEDEMAC Mechatronics",
+        "Sanofi Consumer Healthcare",
+        "Sharda Cropchem",
+        "Shoppers Stop",
+        "Sun Pharmaceutical",
+        "Swiggy",
+        "Titagarh Rail Systems",
+        "UTI Asset Management",
+        "United Spirits",
+        "Varroc Engineering",
+        "Vesuvius",
+        "Vijaya Diagnostic Centre",
+        "Voltas",
+        "Wakefit Innovations",
+        "WeWork Management",
+        "eClerx Services"
+      ],
+      "trimmed": [
+        "AU SF Bank",
+        "Ajanta Pharma",
+        "Anthem Biosciences",
+        "Apar Industries",
+        "Ashoka Buildcon",
+        "Aster DM Quality Care",
+        "BSE",
+        "Baazar Style Retail",
+        "Bajaj Auto",
+        "Bajaj Consumer Care",
+        "Bajaj Electricals",
+        "Bank of Baroda",
+        "Bharat Electronics",
+        "Bikaji Foods",
+        "Can Fin Homes",
+        "Canara HSBC Life Insurance",
+        "Centum Electronics",
+        "Cipla",
+        "City Union Bank",
+        "Crompton Greaves",
+        "Cummins",
+        "Cyient DLM",
+        "DB Corp",
+        "Data Patterns",
+        "Delhivery",
+        "Dynamatic Tech",
+        "Emami",
+        "Eris Lifesciences",
+        "Escorts Kubota",
+        "Eternal",
+        "FSN E-Commerce",
+        "Finolex Cables",
+        "Fortis Healthcare",
+        "Fusion Micro Finance",
+        "Gabriel",
+        "Gateway Distriparks",
+        "Glenmark Pharma",
+        "Godavari Biorefineries",
+        "Greenlam Industries",
+        "Greenply Industries",
+        "Infosys",
+        "Ipca Laboratories",
+        "JSW Steel",
+        "Jagran Prakashan",
+        "KEC International",
+        "Kalpataru Projects",
+        "Karnataka Bank",
+        "Karur Vysya Bank",
+        "Kaynes Technology",
+        "Kirloskar Pneumatic",
+        "Krsnaa Diagnostics",
+        "La Opala RG",
+        "Lupin",
+        "Mahindra Resorts",
+        "Max Financial",
+        "Medi Assist Healthcare",
+        "NRB Bearings",
+        "NTPC",
+        "Navneet Education",
+        "OnEMI Technology Solutions",
+        "PNC Infratech",
+        "Piramal Pharma",
+        "Popular Vehicles",
+        "RHI Magnesita",
+        "Redington",
+        "SBI Life Insurance",
+        "SJS Enterprises",
+        "Sapphire Foods",
+        "Sona BLW Precision",
+        "Sudarshan Chemical",
+        "Sundram Fasteners",
+        "Symphony",
+        "TCI Express",
+        "Tamil Nadu Newsprint",
+        "Tata Steel",
+        "Tega Industries",
+        "The Anup Engineering",
+        "The Ramco Cements",
+        "Timken",
+        "Torrent Pharma",
+        "Tube Investments",
+        "Unichem Laboratories",
+        "Vardhman Textiles",
+        "Vishal Mega Mart",
+        "Voltamp Transformers",
+        "Whirlpool",
+        "Zee Entertainment",
+        "Zensar Technologies"
+      ]
+    },
+    {
+      "id": "icici-group-portfolio",
+      "status": "tracked",
+      "new_positions": [
+        "ABB",
+        "Ashok Leyland",
+        "BSE",
+        "Bharat Forge",
+        "Biocon",
+        "CARE Ratings",
+        "CG Power & Industrial",
+        "Clean Max Enviro Energy",
+        "Coal India",
+        "Cohance Lifesciences",
+        "Container Corp",
+        "CreditAccess Grameen",
+        "Devyani Intl",
+        "Dr Agarwals Health Care",
+        "GSPL Transmission",
+        "Go Digit Insurance",
+        "Gokaldas Exports",
+        "Harsha Engineers",
+        "Hero Motors",
+        "Kanohar Electricals",
+        "Kirloskar Oil Engines",
+        "LIC Housing Finance",
+        "Lenskart Solutions",
+        "Life Insurance Corp",
+        "Max Financial",
+        "Metropolis Healthcare",
+        "Muthoot Finance",
+        "Navin Fluorine",
+        "Neogen Chemicals",
+        "PCBL",
+        "Physicswallah",
+        "Polycab",
+        "Prudent Corporate",
+        "Purple Style Labs",
+        "Rubicon Research",
+        "Shadowfax Technologies",
+        "Symbiotec Pharmalab",
+        "TBO Tek",
+        "Tilaknagar Industries",
+        "Varmora Granito",
+        "Vodafone Idea"
+      ],
+      "exited": [],
+      "added": [
+        "360 One Wam",
+        "ACC",
+        "APL Apollo Tubes",
+        "AWL Agri Business",
+        "Aditya Birla Lifestyle Brands",
+        "Alembic Pharma",
+        "Angel One",
+        "Apar Industries",
+        "Apollo Hospitals",
+        "Apollo Tyres",
+        "Archean Chemical",
+        "Arvind Fashions",
+        "AstraZeneca Pharma",
+        "Atul",
+        "Avenue Supermarts",
+        "Axis Bank",
+        "Bharat Electronics",
+        "Bharat Petroleum",
+        "Bharti Airtel",
+        "Bikaji Foods",
+        "Blue Jet Healthcare",
+        "Blue Star",
+        "Brainbees Solutions",
+        "CESC",
+        "CIE Automotive",
+        "CSB Bank",
+        "Camlin Fine Sciences",
+        "Can Fin Homes",
+        "Canara HSBC Life Insurance",
+        "Capillary Technologies",
+        "Ceigall",
+        "Cipla",
+        "Cummins",
+        "EIH",
+        "EPL",
+        "Eicher Motors",
+        "Ethos",
+        "FDC",
+        "GMM Pfaudler",
+        "Godrej Consumer Products",
+        "Grindwell Norton",
+        "HDFC Bank",
+        "HDFC Life Insurance",
+        "Hindalco Industries",
+        "Hindustan Foods",
+        "Hindustan Petroleum",
+        "Hindustan Unilever",
+        "ICICI Life Insurance",
+        "ICICI Lombard",
+        "ICRA",
+        "Indegene",
+        "Indian Energy Exchange",
+        "Indiqube Spaces",
+        "JK Lakshmi Cement",
+        "JSW Cement",
+        "Jindal Stainless",
+        "Jindal Steel",
+        "KEC International",
+        "KEI Industries",
+        "Keystone Realtors",
+        "Kotak Mahindra Bank",
+        "Mahindra & Mahindra",
+        "Manappuram Finance",
+        "Max Healthcare",
+        "Medplus Health",
+        "Motherson Sumi Wiring",
+        "Mphasis",
+        "Multi Commodity Exchange",
+        "National Aluminium",
+        "PB Fintech",
+        "PDS",
+        "PG Electroplast",
+        "PNB Housing Finance",
+        "Pine Labs",
+        "Pondy Oxides & Chem",
+        "Powerica",
+        "Prestige Estates",
+        "Pricol",
+        "RateGain Travel",
+        "Redtape",
+        "Reliance Industries",
+        "SBI Cards and Payment",
+        "SEDEMAC Mechatronics",
+        "Samvardhana Motherson",
+        "Sanofi Consumer Healthcare",
+        "Saregama",
+        "Satin Creditcare",
+        "Sharda Motor",
+        "Shree Cements",
+        "Studds Accessories",
+        "Swiggy",
+        "Syngene Intl",
+        "Tata Communications",
+        "Tata Steel",
+        "Techno Electric",
+        "Travel Food Services",
+        "Trent",
+        "Triveni Turbine",
+        "UTI Asset Management",
+        "UltraTech Cement",
+        "Universal Cables",
+        "V-Mart Retail",
+        "VIP Industries",
+        "Vedanta Aluminium Metal",
+        "Voltamp Transformers",
+        "Voltas",
+        "WeWork Management"
+      ],
+      "trimmed": [
+        "AIA Engineering",
+        "Aarti Industries",
+        "Aavas Financiers",
+        "Afcons Infrastructure",
+        "Affle 3I",
+        "Akums Drugs & Pharma",
+        "Alkem Laboratories",
+        "Amagi Media Labs",
+        "Ambuja Cements",
+        "Automotive Axles",
+        "Azad Engineering",
+        "Bajaj Electricals",
+        "Bajaj Finserv",
+        "Balkrishna Industries",
+        "Birla Corporation",
+        "Birlasoft",
+        "BlackBuck",
+        "Blue Dart Express",
+        "Brigade Enterprises",
+        "Britannia Industries",
+        "C.E. Info Systems",
+        "CMS Info Systems",
+        "Carborundum Universal",
+        "Central Bank",
+        "Chemplast Sanmar",
+        "Cholamandalam",
+        "Coforge",
+        "Computer Age Mgmt",
+        "Cyient",
+        "DLF",
+        "Deepak Fertilisers",
+        "Deepak Nitrite",
+        "Divgi Torqtransfer",
+        "Emmvee Photovoltaic Power",
+        "Eternal",
+        "FSN E-Commerce",
+        "Gateway Distriparks",
+        "General Insurance",
+        "Gland Pharma",
+        "Gufic BioSciences",
+        "Gujarat Energy",
+        "Gujarat Narmada",
+        "Gujarat Pipavav Port",
+        "Gujarat State Fertilizer",
+        "Gulf Oil Lubricants",
+        "HDB Financial Services",
+        "Heidelberg Cement",
+        "Hero MotoCorp",
+        "Hexaware Technologies",
+        "Hikal",
+        "Hindustan Aeronautics",
+        "Home First Finance",
+        "Honasa Consumer",
+        "Hyundai Motor",
+        "IDFC First Bank",
+        "IndiaMART InterMESH",
+        "Indian Hotels Company",
+        "Indian Railway Catering",
+        "Indoco Remedies",
+        "IndusInd Bank",
+        "Info Edge",
+        "Infosys",
+        "Ingersoll-Rand",
+        "Inox",
+        "InterGlobe Aviation",
+        "International Gemological",
+        "Ivalue Infosolutions",
+        "JM Financial",
+        "Jaiprakash Power",
+        "Jubilant Foodworks",
+        "Juniper Hotels",
+        "Jyoti CNC Automation",
+        "KPIT Technologies",
+        "KSB",
+        "Kabsons Industries",
+        "Kalpataru Projects",
+        "L&T",
+        "Landmark Cars",
+        "Laxmi Dental",
+        "Laxmi Organic Ind",
+        "Leela Palaces Hotels Resorts",
+        "MSP Steel & Power",
+        "Mahindra Lifespace",
+        "Maruti Suzuki",
+        "Mastek",
+        "Minda Corporation",
+        "NCC",
+        "NIIT Learning",
+        "NOCIL",
+        "Neuland Laboratories",
+        "Nuvoco Vistas",
+        "ONGC",
+        "Oberoi Realty",
+        "Oil India",
+        "Orient Electric",
+        "PI Industries",
+        "PVR INOX",
+        "Page Industries",
+        "Paradeep Phosphates",
+        "Pfizer",
+        "Phoenix Mills",
+        "Power Mech Projects",
+        "Procter & Gamble Hygiene",
+        "R R Kabel",
+        "RHI Magnesita",
+        "Rainbow Childrens Medicare",
+        "Rajshree Sugars & Chem",
+        "Ratnamani Metals & Tubes",
+        "Restaurant Brands Asia",
+        "Rolex Rings",
+        "SKF",
+        "Sagar Cements",
+        "Sagility",
+        "Sapphire Foods",
+        "Senco Gold",
+        "Shilpa Medicare",
+        "Shree Renuka Sugars",
+        "Sobha",
+        "Sona BLW Precision",
+        "Sonata Software",
+        "Star Health",
+        "Sun Pharmaceutical",
+        "TVS Holdings",
+        "Tamil Nadu Newsprint",
+        "Tata Chemicals",
+        "Tata Motors CV",
+        "Tata Motors PV",
+        "TeamLease Services",
+        "Tech Mahindra",
+        "Thyrocare Tech",
+        "UPL",
+        "United Breweries",
+        "United Spirits",
+        "V-Guard Industries",
+        "Vedant Fashions",
+        "Vedanta",
+        "Vesuvius",
+        "Vijaya Diagnostic Centre",
+        "Vinati Organics",
+        "Westlife Foodworld",
+        "Windlas Biotech",
+        "Zensar Technologies"
+      ]
+    },
+    {
+      "id": "kotak-mahindra-group-portfolio",
+      "status": "tracked",
+      "new_positions": [
+        "AXISCADES Tech",
+        "Amara Raja Energy",
+        "Apollo Hospitals",
+        "Delhivery",
+        "Fonebox Retail",
+        "Gland Pharma",
+        "Groww",
+        "Gujarat Themis",
+        "Hero Motors",
+        "IndoMIM",
+        "Kanohar Electricals",
+        "Lohia Corp",
+        "Lumino Industries",
+        "MTAR Technologies",
+        "MV Electrosystems",
+        "Max Healthcare",
+        "Molbio Diagnostics",
+        "PB Fintech",
+        "Pine Labs",
+        "Plada Infotech",
+        "Prasol Chemicals",
+        "Rossell Techsys",
+        "Tempsens Instruments",
+        "Thyrocare Tech",
+        "Time Technoplast",
+        "Torrent Pharma",
+        "Viyash Scientific"
+      ],
+      "exited": [],
+      "added": [
+        "Aditya Infotech",
+        "Avanti Feeds",
+        "Axis Bank",
+        "Balrampur Chini",
+        "Bank of Maharashtra",
+        "Bharat Forge",
+        "Bharti Hexacom",
+        "Biocon",
+        "Brigade Enterprises",
+        "Capillary Technologies",
+        "City Union Bank",
+        "Crisil",
+        "Crompton Greaves",
+        "Emcure Pharma",
+        "Engineers India",
+        "Federal Bank",
+        "Five-Star Business Finance",
+        "Fortis Healthcare",
+        "GE T&D",
+        "Garware Technical Fibres",
+        "Granules",
+        "HDFC Bank",
+        "ICICI Bank",
+        "ICICI Lombard",
+        "India Cements",
+        "Indian Bank",
+        "InterGlobe Aviation",
+        "Jammu & Kashmir Bank",
+        "Jana Small Finance",
+        "Jubilant Ingrevia",
+        "Jyoti CNC Automation",
+        "KEI Industries",
+        "KFIN Technologies",
+        "Kajaria Ceramics",
+        "Krishna Institute",
+        "Kross",
+        "L&T Finance",
+        "LIC Housing Finance",
+        "Lenskart Solutions",
+        "Max Estates",
+        "Metro Brands",
+        "Oberoi Realty",
+        "One97 Communications",
+        "Oracle Fin Serv",
+        "Persistent Systems",
+        "Piramal Finance",
+        "Poonawalla Fincorp",
+        "Quadrant Future Tek",
+        "Reliance Chemotex",
+        "Rubicon Research",
+        "SBI",
+        "SRF",
+        "Sagility",
+        "Sapphire Foods",
+        "Schaeffler",
+        "South Ind Bank",
+        "Suraksha Diagnostic",
+        "Swiggy",
+        "Tata Technologies",
+        "Thermax",
+        "Ujjivan Small Finance",
+        "United Foodbrands",
+        "V-Guard Industries",
+        "Vishal Mega Mart",
+        "Whirlpool",
+        "ZF Commercial"
+      ],
+      "trimmed": [
+        "360 One Wam",
+        "ACME Solar Holdings",
+        "AU SF Bank",
+        "Acutaas Chemicals",
+        "Ajanta Pharma",
+        "Apar Industries",
+        "Apollo Tyres",
+        "Aptus Value Housing",
+        "Ashok Leyland",
+        "Ashoka Buildcon",
+        "Aster DM Quality Care",
+        "BSE",
+        "Bandhan Bank",
+        "Bharat Electronics",
+        "Blue Dart Express",
+        "Blue Star",
+        "Carborundum Universal",
+        "Cholamandalam",
+        "Concord Enviro Systems",
+        "Cyient",
+        "DEE Development",
+        "Dalmia Bharat",
+        "Dixon Technologies",
+        "Eternal",
+        "Filatex",
+        "GPT Infraprojects",
+        "Global Health",
+        "Hero MotoCorp",
+        "Hindustan Petroleum",
+        "India Shelter Finance",
+        "Indus Towers",
+        "IndusInd Bank",
+        "Innova Captab",
+        "Ipca Laboratories",
+        "JK Cement",
+        "JNK",
+        "Jubilant Pharmova",
+        "Linde",
+        "MRF",
+        "Mahindra Lifespace",
+        "Maruti Suzuki",
+        "Max Financial",
+        "Medi Assist Healthcare",
+        "Minda Corporation",
+        "Mphasis",
+        "NTPC",
+        "Orchid Pharma",
+        "PI Industries",
+        "PVR INOX",
+        "Park Medi World",
+        "Petronet LNG",
+        "Pitti Engineering",
+        "Power Finance",
+        "Radico Khaitan",
+        "Rolex Rings",
+        "Sansera Engineering",
+        "Shoppers Stop",
+        "Shriram Finance",
+        "Solar Industries",
+        "Sun TV Network",
+        "The Ramco Cements",
+        "UNO Minda",
+        "UltraTech Cement",
+        "United Spirits",
+        "Venus Pipes & Tubes",
+        "Voltas",
+        "Zydus Lifesciences"
+      ]
+    },
+    {
+      "id": "axis-group-portfolio",
+      "status": "tracked",
+      "new_positions": [
+        "Bharat Forge",
+        "Cyient",
+        "Cyient DLM",
+        "Devyani Intl",
+        "Dhoot Transmission",
+        "FSN E-Commerce",
+        "Gland Pharma",
+        "IndoMIM",
+        "Leap",
+        "Mphasis",
+        "One97 Communications",
+        "Titagarh Rail Systems",
+        "Torrent Pharma",
+        "Vinsys IT Services"
+      ],
+      "exited": [],
+      "added": [
+        "Amber Enterprises",
+        "Anthem Biosciences",
+        "Ather Energy",
+        "Azad Engineering",
+        "Capillary Technologies",
+        "Coforge",
+        "Computer Age Mgmt",
+        "Craftsman Automation",
+        "CreditAccess Grameen",
+        "Crompton Greaves",
+        "Fortis Healthcare",
+        "GE T&D",
+        "Healthcare Global",
+        "Indian Hotels Company",
+        "InterGlobe Aviation",
+        "Ipca Laboratories",
+        "Jubilant Ingrevia",
+        "KFIN Technologies",
+        "Karur Vysya Bank",
+        "Kaynes Technology",
+        "Kirloskar Oil Engines",
+        "Krishna Institute",
+        "Mahindra Lifespace",
+        "Navin Fluorine",
+        "Neogen Chemicals",
+        "OneSource Specialty Pharma",
+        "PB Fintech",
+        "PG Electroplast",
+        "PNB Housing Finance",
+        "Page Industries",
+        "Phoenix Mills",
+        "RBL Bank",
+        "Radico Khaitan",
+        "Rainbow Childrens Medicare",
+        "Sagility",
+        "Sai Life Science",
+        "Shreeji Global FMCG",
+        "Sundaram Finance",
+        "TBO Tek",
+        "TD Power Systems",
+        "Time Technoplast",
+        "Ujjivan Small Finance",
+        "Vishal Mega Mart"
+      ],
+      "trimmed": [
+        "Acutaas Chemicals",
+        "Apar Industries",
+        "Arvind Fashions",
+        "Avalon Technologies",
+        "Birlasoft",
+        "Blue Star",
+        "Brigade Enterprises",
+        "CG Power & Industrial",
+        "Can Fin Homes",
+        "Cholamandalam Fin",
+        "City Union Bank",
+        "Coromandel",
+        "DOMS Industries",
+        "Delhivery",
+        "Eternal",
+        "Federal Bank",
+        "Fine Organic",
+        "Galaxy Surfactants",
+        "Heidelberg Cement",
+        "India Shelter Finance",
+        "Mahindra & Mahindra",
+        "Multi Commodity Exchange",
+        "PI Industries",
+        "Pidilite Industries",
+        "RateGain Travel",
+        "Rolex Rings",
+        "SJS Enterprises",
+        "Sansera Engineering",
+        "Schaeffler",
+        "Solar Industries",
+        "Sudarshan Chemical",
+        "Sudeep Pharma",
+        "Supreme Industries",
+        "TVS Motor Company",
+        "Tenneco Clean Air",
+        "Torrent Power",
+        "Vijaya Diagnostic Centre",
+        "Voltamp Transformers",
+        "Welspun Corp"
+      ]
+    },
+    {
+      "id": "birla-group-portfolio",
+      "status": "tracked",
+      "new_positions": [
+        "Aditya Vision",
+        "Axis Bank",
+        "Brigade Enterprises",
+        "Britannia Industries",
+        "Carborundum Universal",
+        "DOMS Industries",
+        "Dynamatic Tech",
+        "Fusion Micro Finance",
+        "Kalpataru Projects",
+        "Kirloskar Brothers",
+        "Leap",
+        "Mankind Pharma",
+        "Mastek",
+        "Milky Mist Dairy Food",
+        "PB Fintech",
+        "Purple Style Labs",
+        "Trent",
+        "Wheels"
+      ],
+      "exited": [],
+      "added": [
+        "Aptus Value Housing",
+        "Arvind",
+        "Astral",
+        "Ather Energy",
+        "Bikaji Foods",
+        "Capillary Technologies",
+        "Dr. Lal Pathlabs",
+        "Emcure Pharma",
+        "Federal Bank",
+        "Firstsource Solutions",
+        "GMR Airports",
+        "Go Digit Insurance",
+        "Gokaldas Exports",
+        "Granules",
+        "Hexaware Technologies",
+        "Hindalco Industries",
+        "Home First Finance",
+        "Keystone Realtors",
+        "Meesho",
+        "Metropolis Healthcare",
+        "PNB Housing Finance",
+        "Persistent Systems",
+        "Repco Home Finance",
+        "SEDEMAC Mechatronics",
+        "Shaily Engineering",
+        "Sonata Software",
+        "Sterling and Wilson",
+        "TD Power Systems",
+        "Thyrocare Tech",
+        "Ujjivan Small Finance",
+        "United Spirits",
+        "V-Guard Industries"
+      ],
+      "trimmed": [
+        "ABREL",
+        "AU SF Bank",
+        "Amagi Media Labs",
+        "Angel One",
+        "Apollo Hospitals",
+        "Atul",
+        "Bank of Maharashtra",
+        "Bharat Forge",
+        "City Union Bank",
+        "Coforge",
+        "Cyient",
+        "Eternal",
+        "HG Infra Engineering",
+        "Hindustan Foods",
+        "Indiqube Spaces",
+        "JK Cement",
+        "M B Engineering",
+        "Mahanagar Gas",
+        "Navin Fluorine",
+        "Pitti Engineering",
+        "R R Kabel",
+        "SBFC Finance",
+        "SJS Enterprises",
+        "Samhi Hotels",
+        "Sanofi",
+        "Sanofi Consumer Healthcare",
+        "Senores Pharmaceuticals",
+        "Sobha",
+        "Sona BLW Precision",
+        "Stylam Industries",
+        "Sumitomo Chemical",
+        "Tech Mahindra",
+        "Uniparts",
+        "Vinati Organics",
+        "WeWork Management",
+        "Welspun Corp",
+        "Western Carriers",
+        "Whirlpool"
+      ]
+    },
+    {
+      "id": "franklin-india-group-portfolio",
+      "status": "tracked",
+      "new_positions": [
+        "Aavas Financiers",
+        "Delhivery",
+        "Five-Star Business Finance",
+        "Healthcare Global",
+        "LE Travenues Tech",
+        "RBL Bank",
+        "SBFC Finance",
+        "SEDEMAC Mechatronics",
+        "Shaily Engineering",
+        "TBO Tek",
+        "Tenneco Clean Air",
+        "ideaForge Technology"
+      ],
+      "exited": [],
+      "added": [
+        "360 One Wam",
+        "AIA Engineering",
+        "APL Apollo Tubes",
+        "Ajax Engineering",
+        "Angel One",
+        "C.E. Info Systems",
+        "Data Patterns",
+        "Dr Agarwals Health Care",
+        "Emmvee Photovoltaic Power",
+        "Jubilant Ingrevia",
+        "MTAR Technologies",
+        "Metropolis Healthcare",
+        "Mrs. Bectors Food",
+        "Pine Labs",
+        "Seshaasai Technologies",
+        "Timken",
+        "Zensar Technologies"
+      ],
+      "trimmed": [
+        "Akums Drugs & Pharma",
+        "Brigade Enterprises",
+        "CESC",
+        "Chemplast Sanmar",
+        "Crompton Greaves",
+        "Cyient DLM",
+        "Deepak Nitrite",
+        "Eris Lifesciences",
+        "Finolex Cables",
+        "Gateway Distriparks",
+        "Go Fashion",
+        "Greenpanel Industries",
+        "Hexaware Technologies",
+        "Honasa Consumer",
+        "Intellect Design Arena",
+        "Kajaria Ceramics",
+        "Kalyan Jewellers",
+        "Kirloskar Oil Engines",
+        "Kirloskar Pneumatic",
+        "Lemon Tree Hotels",
+        "Motherson Sumi Wiring",
+        "PB Fintech",
+        "PG Electroplast",
+        "PNB Housing Finance",
+        "Pricol",
+        "Rainbow Childrens Medicare",
+        "Rolex Rings",
+        "SKF Industrial",
+        "Sudarshan Chemical",
+        "TeamLease Services",
+        "Tube Investments",
+        "Ujjivan Small Finance",
+        "V-Mart Retail",
+        "Whirlpool"
+      ]
+    },
+    {
+      "id": "sundaram-group-portfolio",
+      "status": "tracked",
+      "new_positions": [
+        "Apex Ecotech",
+        "Avance Technologies",
+        "Ceat",
+        "Cholamandalam Fin",
+        "Clean Science",
+        "Ellenbarrie Industrial Gases",
+        "Force Motors",
+        "Kirloskar Ferrous",
+        "Methodhub Software",
+        "Milky Mist Dairy Food",
+        "One97 Communications",
+        "Radico Khaitan",
+        "Thermax"
+      ],
+      "exited": [],
+      "added": [
+        "Aavas Financiers",
+        "Delhivery",
+        "Equitas Small Finance Bank",
+        "Fractal Analytics",
+        "Greenpanel Industries",
+        "Kirloskar Oil Engines",
+        "MTAR Technologies",
+        "Medi Assist Healthcare",
+        "Palred Technologies",
+        "Safari Industries",
+        "Sapphire Foods",
+        "TD Power Systems"
+      ],
+      "trimmed": [
+        "Affle 3I",
+        "Bharat Forge",
+        "Coforge",
+        "Craftsman Automation",
+        "DCB Bank",
+        "Five-Star Business Finance",
+        "Mrs. Bectors Food",
+        "OnEMI Technology Solutions",
+        "RPP Infra Projects",
+        "RateGain Travel",
+        "SJS Enterprises",
+        "Venus Pipes & Tubes",
+        "Wheels"
+      ]
+    },
+    {
+      "id": "canara-group-portfolio",
+      "status": "tracked",
+      "new_positions": [
+        "Dixon Technologies",
+        "Gland Pharma",
+        "Jindal Saw",
+        "Lenskart Solutions",
+        "Lohia Corp",
+        "PVR INOX"
+      ],
+      "exited": [],
+      "added": [
+        "ASK Automotive",
+        "Affle 3I",
+        "Birlasoft",
+        "Blue Dart Express",
+        "City Union Bank",
+        "Delhivery",
+        "Jubilant Foodworks",
+        "Max Financial",
+        "Sagility",
+        "Thangamayil Jewellery",
+        "Ujjivan Small Finance",
+        "Vishal Mega Mart",
+        "WeWork Management"
+      ],
+      "trimmed": [
+        "Abbott",
+        "Aditya Vision",
+        "Ahluwalia Contracts",
+        "Ajanta Pharma",
+        "Amber Enterprises",
+        "Awfis Space Solutions",
+        "Bata",
+        "Can Fin Homes",
+        "Computer Age Mgmt",
+        "Crompton Greaves",
+        "EIH",
+        "Equitas Small Finance Bank",
+        "Global Health",
+        "ICRA",
+        "Innova Captab",
+        "Jyothy Labs",
+        "KEI Industries",
+        "KPIT Technologies",
+        "Multi Commodity Exchange",
+        "PB Fintech",
+        "Rolex Rings",
+        "Subros",
+        "UNO Minda",
+        "Westlife Foodworld"
+      ]
+    },
+    {
+      "id": "general-insurance-corporation-of-india-portfolio",
+      "status": "tracked",
+      "new_positions": [
+        "National Stock Exchange"
+      ],
+      "exited": [],
+      "added": [
+        "ICRA",
+        "Procter & Gamble Hygiene"
+      ],
+      "trimmed": []
+    },
+    {
+      "id": "the-new-india-assurance-company-limited-portfolio",
+      "status": "tracked",
+      "new_positions": [],
+      "exited": [],
+      "added": [
+        "Greaves Cotton"
+      ],
+      "trimmed": [
+        "Bosch",
+        "Ceat"
+      ]
+    },
+    {
+      "id": "abakkus-fund-portfolio",
+      "status": "tracked",
+      "new_positions": [
+        "Adroit Industries",
+        "Aether Industries",
+        "Anawil Wire Engineering",
+        "BEML",
+        "BaiKakaji Polymers",
+        "Caliber Mining and Logistics",
+        "Credent Connect N Care",
+        "Dhabriya Polywood",
+        "Edelweiss Financial",
+        "Glass Wall Systems",
+        "Inox",
+        "Kirloskar Pneumatic",
+        "Leela Palaces Hotels Resorts",
+        "Maharaja Speedex",
+        "Paramount Comm",
+        "Poojaa Precision Engg",
+        "QLine Biotech",
+        "ZF Commercial"
+      ],
+      "exited": [],
+      "added": [
+        "Arvind Fashions",
+        "Heritage Foods"
+      ],
+      "trimmed": [
+        "HG Infra Engineering",
+        "Indogulf Cropsciences",
+        "Rupa & Company",
+        "Stylam Industries",
+        "Technocraft Industries"
+      ]
+    },
+    {
+      "id": "enam-securities-pvt-ltd-portfolio",
+      "status": "tracked",
+      "new_positions": [
+        "On Door Concepts"
+      ],
+      "exited": [],
+      "added": [],
+      "trimmed": [
+        "Ramkrishna Forgings",
+        "Sudarshan Chemical"
+      ]
+    },
+    {
+      "id": "plutus-wealth-portfolio",
+      "status": "tracked",
+      "new_positions": [
+        "Kuberan Global Edu",
+        "Northern Arc Capital",
+        "Priority Jewels",
+        "Resourceful Automobile",
+        "Times Green Energy"
+      ],
+      "exited": [],
+      "added": [
+        "Nazara Technologies",
+        "RateGain Travel"
+      ],
+      "trimmed": [
+        "Choice International",
+        "Windsor Machines"
+      ]
+    },
+    {
+      "id": "president-of-india-portfolio",
+      "status": "tracked",
+      "new_positions": [
+        "KIOCL"
+      ],
+      "exited": [],
+      "added": [
+        "GAIL"
+      ],
+      "trimmed": [
+        "Cochin Shipyard",
+        "Hindustan Copper",
+        "Life Insurance Corp"
+      ]
     }
   ],
   "list_changes": {
